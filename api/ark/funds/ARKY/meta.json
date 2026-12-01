@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arky",
-  "generatedAt": "2026-11-28T08:57:09Z",
+  "generatedAt": "2026-12-01T04:59:55Z",
   "history": {
     "asOfDate": "Nov 27 2026",
     "headers": [
@@ -49,7 +49,7 @@
     "totalRows": 71
   },
   "holdings": {
-    "asOfDate": "Nov 28 2026",
+    "asOfDate": "Nov 30 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -129,7 +129,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arky",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1015?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-11-28",
+    "holdingsAsOfDate": "2026-11-30",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_ACTIVE_AUTOCALLABLE_INCOME_ETF_ARKY_HOLDINGS.csv",
     "holdingsDateBasis": "Azure Last-Modified HTTP header (ARKY CSV omits a date column)",
     "holdingsSource": "official ARKY structured-note holdings CSV",
