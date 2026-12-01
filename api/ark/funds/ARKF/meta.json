@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Nov 27 2026",
+  "asOfDate": "Nov 30 2026",
   "aum": "$727 Million",
   "aumValue": 727000000,
   "category": "Thematic Equity",
-  "closePrice": "$39.00",
-  "closePriceValue": 39,
+  "closePrice": "$38.88",
+  "closePriceValue": 38.88,
   "dataFile": "funds/ARKF/meta.json",
   "distributions": {
     "dividend": "$0.0430",
@@ -32,9 +32,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkf",
-  "generatedAt": "2026-11-28T08:56:33Z",
+  "generatedAt": "2026-12-01T17:27:40Z",
   "history": {
-    "asOfDate": "Nov 27 2026",
+    "asOfDate": "Nov 30 2026",
     "headers": [
       "Date",
       "NAV",
@@ -47,7 +47,7 @@
       "history/002.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 1966
+    "totalRows": 1967
   },
   "holdings": {
     "asOfDate": "Jan 02 2026",
@@ -92,10 +92,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Blockchain & Fintech Innovation ETF",
-  "nav": "$39.02",
-  "navValue": 39.02,
-  "premiumDiscount": "-0.0513%",
-  "premiumDiscountValue": -0.0513,
+  "nav": "$38.91",
+  "navValue": 38.91,
+  "premiumDiscount": "-0.0771%",
+  "premiumDiscountValue": -0.0771,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",

@@ -2551,8 +2551,14 @@
       "Market Price": "27.01",
       "NAV": "27.00",
       "Premium/Discount": "0.0370%"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Market Price": "27.62",
+      "NAV": "27.65",
+      "Premium/Discount": "-0.1085%"
     }
   ],
   "ticker": "ARKX",
-  "totalRows": 1424
+  "totalRows": 1425
 }

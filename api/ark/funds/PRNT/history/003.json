@@ -3643,8 +3643,14 @@
       "Market Price": "22.40",
       "NAV": "22.54",
       "Premium/Discount": "-0.6211%"
+    },
+    {
+      "Date": "Nov 30 2026",
+      "Market Price": "22.40",
+      "NAV": "22.53",
+      "Premium/Discount": "-0.5770%"
     }
   ],
   "ticker": "PRNT",
-  "totalRows": 2606
+  "totalRows": 2607
 }
