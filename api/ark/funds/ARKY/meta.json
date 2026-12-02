@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Nov 30 2026",
+  "asOfDate": "Dec 01 2026",
   "aum": "$64.6 Million",
   "aumValue": 64599999.99999999,
   "category": "Structured Income",
-  "closePrice": "$18.18",
-  "closePriceValue": 18.18,
+  "closePrice": "$18.05",
+  "closePriceValue": 18.05,
   "dataFile": "funds/ARKY/meta.json",
   "distributions": {
     "dividend": "$0.2640",
@@ -32,9 +32,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arky",
-  "generatedAt": "2026-12-02T01:11:48Z",
+  "generatedAt": "2026-12-02T12:39:26Z",
   "history": {
-    "asOfDate": "Nov 30 2026",
+    "asOfDate": "Dec 01 2026",
     "headers": [
       "Date",
       "NAV",
@@ -46,7 +46,7 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 72
+    "totalRows": 73
   },
   "holdings": {
     "asOfDate": "Dec 02 2026",
@@ -65,7 +65,7 @@
       "holdings/001.json"
     ],
     "source": "official ARKY structured-note holdings CSV",
-    "totalRows": 49
+    "totalRows": 47
   },
   "identifiers": {
     "cusip": "00214Q724",
@@ -83,8 +83,8 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 17.43,
-    "dividendYieldText": "17.43%",
+    "dividendYield": 17.55,
+    "dividendYieldText": "17.55%",
     "dividendYieldBasis": "indicated",
     "secYield": 2.84,
     "secYieldText": "2.84%",
@@ -92,10 +92,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Active Autocallable Income ETF",
-  "nav": "$18.26",
-  "navValue": 18.26,
-  "premiumDiscount": "-0.4381%",
-  "premiumDiscountValue": -0.4381,
+  "nav": "$18.63",
+  "navValue": 18.63,
+  "premiumDiscount": "-3.1133%",
+  "premiumDiscountValue": -3.1133,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
@@ -145,10 +145,10 @@
   "terValue": 0.85,
   "ticker": "ARKY",
   "yields": {
-    "dividendYield": 17.43,
+    "dividendYield": 17.55,
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated: Yahoo Finance latest distribution x inferred monthly frequency / market price",
-    "dividendYieldText": "17.43%",
+    "dividendYieldText": "17.55%",
     "secYield": 2.84,
     "secYieldKind": "ARK Invest official fund-page 30-day SEC yield",
     "secYieldText": "2.84%"

@@ -1015,8 +1015,14 @@
       "Market Price": "20.56",
       "NAV": "20.59",
       "Premium/Discount": "-0.1457%"
+    },
+    {
+      "Date": "Dec 01 2026",
+      "Market Price": "20.92",
+      "NAV": "20.93",
+      "Premium/Discount": "-0.0478%"
     }
   ],
   "ticker": "ARKI",
-  "totalRows": 168
+  "totalRows": 169
 }

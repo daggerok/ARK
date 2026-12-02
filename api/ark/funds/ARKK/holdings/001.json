@@ -14,27 +14,27 @@
     {
       "Asset Category": "Equity",
       "Identifier": "88160R101",
-      "Market Value": "$757,940,948.10",
+      "Market Value": "$763,081,454.20",
       "Name": "TESLA INC",
-      "Shares Held": "1,831,970",
+      "Shares Held": "1,797,770",
       "Ticker": "TSLA",
-      "Weight": "13.17%"
+      "Weight": "13.11%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "84615Q103",
-      "Market Value": "$527,063,210.88",
+      "Market Value": "$515,644,800.00",
       "Name": "SPACE EXPLORATION TECHN-CL A",
-      "Shares Held": "3,821,514",
+      "Shares Held": "3,750,144",
       "Ticker": "SPCX",
-      "Weight": "9.16%"
+      "Weight": "8.86%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "88023B103",
-      "Market Value": "$297,876,359.82",
+      "Market Value": "$301,883,491.08",
       "Name": "TEMPUS AI INC-CL A",
-      "Shares Held": "4,975,386",
+      "Shares Held": "4,882,476",
       "Ticker": "TEM",
       "Weight": "5.18%"
     },
@@ -45,169 +45,178 @@
       "Name": "OPENAI GROUP PBC SERIES C",
       "Shares Held": "254,476",
       "Ticker": "",
-      "Weight": "4.39%"
+      "Weight": "4.34%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "172573107",
-      "Market Value": "$201,500,365.60",
+      "Market Value": "$202,522,736.32",
       "Name": "CIRCLE INTERNET GROUP INC",
-      "Shares Held": "4,167,536",
+      "Shares Held": "4,089,716",
       "Ticker": "CRCL",
-      "Weight": "3.50%"
+      "Weight": "3.48%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "90184D100",
-      "Market Value": "$201,617,980.20",
+      "Market Value": "$195,880,560.26",
       "Name": "TWIST BIOSCIENCE CORP",
-      "Shares Held": "1,729,884",
+      "Shares Held": "1,702,421",
       "Ticker": "TWST",
-      "Weight": "3.50%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "82509L107",
-      "Market Value": "$184,636,046.82",
-      "Name": "SHOPIFY INC - CLASS A",
-      "Shares Held": "1,349,087",
-      "Ticker": "SHOP",
-      "Weight": "3.21%"
+      "Weight": "3.36%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "19260Q107",
-      "Market Value": "$182,830,164.55",
+      "Market Value": "$189,224,121.45",
       "Name": "COINBASE GLOBAL INC -CLASS A",
-      "Shares Held": "1,759,505",
+      "Shares Held": "1,726,655",
       "Ticker": "COIN",
-      "Weight": "3.18%"
+      "Weight": "3.25%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "82509L107",
+      "Market Value": "$186,509,200.56",
+      "Name": "SHOPIFY INC - CLASS A",
+      "Shares Held": "1,323,887",
+      "Ticker": "SHOP",
+      "Weight": "3.20%"
     },
     {
       "Asset Category": "Other",
       "Identifier": "03703U107",
-      "Market Value": "$174,667,843.80",
+      "Market Value": "$184,001,600.64",
       "Name": "ANTHROPIC PBC-CL A",
-      "Shares Held": "1,640,844",
+      "Shares Held": "1,661,264",
       "Ticker": "",
-      "Weight": "3.04%"
+      "Weight": "3.16%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "852234103",
-      "Market Value": "$160,331,718.96",
+      "Market Value": "$162,383,193.49",
       "Name": "BLOCK INC",
-      "Shares Held": "2,081,149",
+      "Shares Held": "2,042,299",
       "Ticker": "XYZ",
       "Weight": "2.79%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "69608A108",
-      "Market Value": "$152,819,650.26",
+      "Market Value": "$160,794,941.20",
       "Name": "PALANTIR TECHNOLOGIES INC-A",
-      "Shares Held": "907,534",
+      "Shares Held": "890,584",
       "Ticker": "PLTR",
-      "Weight": "2.66%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "770700102",
-      "Market Value": "$149,095,721.33",
-      "Name": "ROBINHOOD MARKETS INC - A",
-      "Shares Held": "2,151,143",
-      "Ticker": "HOOD",
-      "Weight": "2.59%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "023135106",
-      "Market Value": "$147,130,689.82",
-      "Name": "AMAZON.COM INC",
-      "Shares Held": "568,643",
-      "Ticker": "AMZN",
-      "Weight": "2.56%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "88025U109",
-      "Market Value": "$141,368,573.16",
-      "Name": "10X GENOMICS INC-CLASS A",
-      "Shares Held": "2,428,596",
-      "Ticker": "TXG",
-      "Weight": "2.46%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "H17182108",
-      "Market Value": "$141,625,136.80",
-      "Name": "CRISPR THERAPEUTICS AG",
-      "Shares Held": "3,263,252",
-      "Ticker": "CRSP",
-      "Weight": "2.46%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "45826J105",
-      "Market Value": "$141,791,191.50",
-      "Name": "INTELLIA THERAPEUTICS INC",
-      "Shares Held": "13,503,923",
-      "Ticker": "NTLA",
-      "Weight": "2.46%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "67066G104",
-      "Market Value": "$141,676,998.75",
-      "Name": "NVIDIA CORP",
-      "Shares Held": "928,725",
-      "Ticker": "NVDA",
-      "Weight": "2.46%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "21873S108",
-      "Market Value": "$140,725,718.76",
-      "Name": "COREWEAVE INC-CL A",
-      "Shares Held": "2,934,231",
-      "Ticker": "CRWV",
-      "Weight": "2.45%"
+      "Weight": "2.76%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "15675D103",
-      "Market Value": "$135,609,779.96",
+      "Market Value": "$156,080,737.27",
       "Name": "CEREBRAS SYSTEMS INC - A",
-      "Shares Held": "1,362,091",
+      "Shares Held": "1,336,651",
       "Ticker": "CBRS",
-      "Weight": "2.36%"
+      "Weight": "2.68%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "30303M102",
-      "Market Value": "$131,231,545.61",
-      "Name": "META PLATFORMS INC-CLASS A",
-      "Shares Held": "207,163",
-      "Ticker": "META",
-      "Weight": "2.28%"
+      "Identifier": "770700102",
+      "Market Value": "$155,853,136.59",
+      "Name": "ROBINHOOD MARKETS INC - A",
+      "Shares Held": "2,110,973",
+      "Ticker": "HOOD",
+      "Weight": "2.68%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "023135106",
+      "Market Value": "$146,469,877.04",
+      "Name": "AMAZON.COM INC",
+      "Shares Held": "558,023",
+      "Ticker": "AMZN",
+      "Weight": "2.52%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "21873S108",
+      "Market Value": "$146,936,853.63",
+      "Name": "COREWEAVE INC-CL A",
+      "Shares Held": "2,879,421",
+      "Ticker": "CRWV",
+      "Weight": "2.52%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "H17182108",
+      "Market Value": "$146,139,883.20",
+      "Name": "CRISPR THERAPEUTICS AG",
+      "Shares Held": "3,204,822",
+      "Ticker": "CRSP",
+      "Weight": "2.51%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "67066G104",
+      "Market Value": "$142,558,841.70",
+      "Name": "NVIDIA CORP",
+      "Shares Held": "911,385",
+      "Ticker": "NVDA",
+      "Weight": "2.45%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "45826J105",
+      "Market Value": "$142,087,059.78",
+      "Name": "INTELLIA THERAPEUTICS INC",
+      "Shares Held": "13,083,523",
+      "Ticker": "NTLA",
+      "Weight": "2.44%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "88025U109",
+      "Market Value": "$135,177,145.92",
+      "Name": "10X GENOMICS INC-CLASS A",
+      "Shares Held": "2,383,236",
+      "Ticker": "TXG",
+      "Weight": "2.32%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "007903107",
-      "Market Value": "$125,155,594.60",
+      "Market Value": "$133,132,907.00",
       "Name": "ADVANCED MICRO DEVICES",
-      "Shares Held": "292,570",
+      "Shares Held": "287,110",
       "Ticker": "AMD",
-      "Weight": "2.18%"
+      "Weight": "2.29%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "30303M102",
+      "Market Value": "$131,747,204.31",
+      "Name": "META PLATFORMS INC-CLASS A",
+      "Shares Held": "203,323",
+      "Ticker": "META",
+      "Weight": "2.26%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "773121108",
+      "Market Value": "$100,603,818.15",
+      "Name": "ROCKET LAB CORP",
+      "Shares Held": "1,728,885",
+      "Ticker": "RKLB",
+      "Weight": "1.73%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "07373V105",
-      "Market Value": "$97,803,828.45",
+      "Market Value": "$98,484,028.72",
       "Name": "BEAM THERAPEUTICS INC",
-      "Shares Held": "3,821,955",
+      "Shares Held": "3,761,804",
       "Ticker": "BEAM",
-      "Weight": "1.70%"
+      "Weight": "1.69%"
     },
     {
       "Asset Category": "Other",
@@ -216,195 +225,186 @@
       "Name": "KALSHI INC.",
       "Shares Held": "90,024",
       "Ticker": "",
-      "Weight": "1.67%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "773121108",
-      "Market Value": "$95,612,614.65",
-      "Name": "ROCKET LAB CORP",
-      "Shares Held": "1,761,795",
-      "Ticker": "RKLB",
-      "Weight": "1.66%"
+      "Weight": "1.65%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "18915M107",
-      "Market Value": "$82,597,788.00",
+      "Market Value": "$81,238,395.00",
       "Name": "CLOUDFLARE INC - CLASS A",
-      "Shares Held": "248,976",
+      "Shares Held": "244,326",
       "Ticker": "NET",
-      "Weight": "1.44%"
+      "Weight": "1.40%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "02079K107",
-      "Market Value": "$75,327,091.92",
+      "Market Value": "$75,147,762.40",
       "Name": "ALPHABET INC-CL C",
-      "Shares Held": "258,164",
+      "Shares Held": "253,364",
       "Ticker": "GOOG",
-      "Weight": "1.31%"
+      "Weight": "1.29%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "09175A206",
-      "Market Value": "$72,109,675.26",
+      "Market Value": "$74,705,963.01",
       "Name": "BITMINE IMMERSION TECHNOLOGI",
-      "Shares Held": "5,357,331",
+      "Shares Held": "5,257,281",
       "Ticker": "BMNR",
-      "Weight": "1.25%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "632307104",
-      "Market Value": "$70,099,249.33",
-      "Name": "NATERA INC",
-      "Shares Held": "219,067",
-      "Ticker": "NTRA",
-      "Weight": "1.22%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "00214Q724",
-      "Market Value": "$68,035,741.20",
-      "Name": "ARK ACTIVE AUTOCALL INC ETF",
-      "Shares Held": "3,742,340",
-      "Ticker": "ARKY",
-      "Weight": "1.18%"
+      "Weight": "1.28%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "G16910120",
-      "Market Value": "$67,937,681.25",
+      "Market Value": "$70,295,457.51",
       "Name": "BULLISH",
-      "Shares Held": "3,623,343",
+      "Shares Held": "3,555,663",
       "Ticker": "BLSH",
+      "Weight": "1.21%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "632307104",
+      "Market Value": "$68,795,840.00",
+      "Name": "NATERA INC",
+      "Shares Held": "214,987",
+      "Ticker": "NTRA",
       "Weight": "1.18%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "00214Q724",
+      "Market Value": "$65,446,412.00",
+      "Name": "ARK ACTIVE AUTOCALL INC ETF",
+      "Shares Held": "3,625,840",
+      "Ticker": "ARKY",
+      "Weight": "1.12%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "05605H100",
-      "Market Value": "$62,219,278.44",
+      "Market Value": "$62,692,568.07",
       "Name": "BWX TECHNOLOGIES INC",
-      "Shares Held": "519,013",
+      "Shares Held": "509,323",
       "Ticker": "BWXT",
       "Weight": "1.08%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "50077B207",
-      "Market Value": "$60,706,272.10",
-      "Name": "KRATOS DEFENSE & SECURITY",
-      "Shares Held": "1,977,403",
-      "Ticker": "KTOS",
+      "Identifier": "03945R102",
+      "Market Value": "$61,601,753.07",
+      "Name": "ARCHER AVIATION INC-A",
+      "Shares Held": "17,550,357",
+      "Ticker": "ACHR",
       "Weight": "1.06%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "81663L200",
-      "Market Value": "$60,404,762.94",
+      "Market Value": "$61,463,770.13",
       "Name": "GENEDX HOLDINGS CORP",
-      "Shares Held": "1,119,851",
+      "Shares Held": "1,098,941",
       "Ticker": "WGS",
-      "Weight": "1.05%"
+      "Weight": "1.06%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "03945R102",
-      "Market Value": "$59,555,175.21",
-      "Name": "ARCHER AVIATION INC-A",
-      "Shares Held": "17,884,437",
-      "Ticker": "ACHR",
+      "Identifier": "50077B207",
+      "Market Value": "$60,329,305.57",
+      "Name": "KRATOS DEFENSE & SECURITY",
+      "Shares Held": "1,940,473",
+      "Ticker": "KTOS",
+      "Weight": "1.04%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "75629V104",
+      "Market Value": "$60,539,826.24",
+      "Name": "RECURSION PHARMACEUTICALS-A",
+      "Shares Held": "18,180,128",
+      "Ticker": "RXRX",
       "Weight": "1.04%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "874039100",
-      "Market Value": "$58,205,633.22",
+      "Market Value": "$59,145,035.52",
       "Name": "TAIWAN SEMICONDUCTOR-SP ADR",
-      "Shares Held": "159,306",
+      "Shares Held": "156,336",
       "Ticker": "TSM",
-      "Weight": "1.01%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "75629V104",
-      "Market Value": "$56,319,581.12",
-      "Name": "RECURSION PHARMACEUTICALS-A",
-      "Shares Held": "18,526,178",
-      "Ticker": "RXRX",
-      "Weight": "0.98%"
+      "Weight": "1.02%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "92337F107",
-      "Market Value": "$53,432,165.49",
+      "Market Value": "$54,885,016.57",
       "Name": "VERACYTE INC",
-      "Shares Held": "1,950,791",
+      "Shares Held": "1,914,371",
       "Ticker": "VCYT",
-      "Weight": "0.93%"
+      "Weight": "0.94%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "98386P102",
-      "Market Value": "$43,594,693.85",
+      "Market Value": "$46,539,121.69",
       "Name": "X-ENERGY INC",
-      "Shares Held": "5,039,849",
+      "Shares Held": "4,945,709",
       "Ticker": "XE",
-      "Weight": "0.76%"
+      "Weight": "0.80%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "83406F102",
-      "Market Value": "$35,975,774.48",
+      "Market Value": "$36,273,094.60",
       "Name": "SOFI TECHNOLOGIES INC",
-      "Shares Held": "2,668,826",
+      "Shares Held": "2,618,996",
       "Ticker": "SOFI",
-      "Weight": "0.63%"
+      "Weight": "0.62%"
     },
     {
       "Asset Category": "Cash & Equivalents",
       "Identifier": "X9USDGSFT",
-      "Market Value": "$20,529,978.87",
+      "Market Value": "$14,155,066.87",
       "Name": "GOLDMAN FS TRSY OBLIG INST 468",
-      "Shares Held": "20,529,979",
+      "Shares Held": "14,155,067",
       "Ticker": "",
-      "Weight": "0.36%"
+      "Weight": "0.24%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "69404D108",
-      "Market Value": "$13,018,064.40",
+      "Market Value": "$12,387,801.60",
       "Name": "PACIFIC BIOSCIENCES OF CALIF",
-      "Shares Held": "7,889,736",
+      "Shares Held": "7,742,376",
       "Ticker": "PACB",
-      "Weight": "0.23%"
+      "Weight": "0.21%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "157085101",
-      "Market Value": "$10,300,391.38",
+      "Market Value": "$10,249,684.69",
       "Name": "CERUS CORP",
-      "Shares Held": "4,813,267",
+      "Shares Held": "4,723,357",
       "Ticker": "CERS",
       "Weight": "0.18%"
     },
     {
-      "Asset Category": "Equity",
-      "Identifier": "452327109",
-      "Market Value": "$4,682,585.15",
-      "Name": "ILLUMINA INC",
-      "Shares Held": "21,985",
-      "Ticker": "ILMN",
-      "Weight": "0.08%"
-    },
-    {
       "Asset Category": "Other",
       "Identifier": "BREADUMMY",
-      "Market Value": "$366,881.85",
+      "Market Value": "$392,779.39",
       "Name": "BRERA HOLDINGS PLC WTS",
       "Shares Held": "431,626",
       "Ticker": "",
+      "Weight": "0.01%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "452327109",
+      "Market Value": "$481,288.50",
+      "Name": "ILLUMINA INC",
+      "Shares Held": "2,310",
+      "Ticker": "ILMN",
       "Weight": "0.01%"
     }
   ],
