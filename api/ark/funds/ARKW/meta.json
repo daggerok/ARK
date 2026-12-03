@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "aum": "$1,675 Million",
   "aumValue": 1675000000,
   "category": "Thematic Equity",
-  "closePrice": "$140.52",
-  "closePriceValue": 140.52,
+  "closePrice": "$141.11",
+  "closePriceValue": 141.11,
   "dataFile": "funds/ARKW/meta.json",
   "distributions": {
     "dividend": "$2.3520",
@@ -44,9 +44,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkw",
-  "generatedAt": "2026-12-02T12:39:17Z",
+  "generatedAt": "2026-12-03T16:50:17Z",
   "history": {
-    "asOfDate": "Dec 01 2026",
+    "asOfDate": "Dec 02 2026",
     "headers": [
       "Date",
       "NAV",
@@ -61,7 +61,7 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3061
+    "totalRows": 3062
   },
   "holdings": {
     "asOfDate": "Oct 06 2026",
@@ -106,10 +106,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Next Generation Technology ETF",
-  "nav": "$140.56",
-  "navValue": 140.56,
-  "premiumDiscount": "-0.0285%",
-  "premiumDiscountValue": -0.0285,
+  "nav": "$141.30",
+  "navValue": 141.3,
+  "premiumDiscount": "-0.1345%",
+  "premiumDiscountValue": -0.1345,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",

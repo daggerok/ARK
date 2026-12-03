@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 01 2026",
+  "asOfDate": "Dec 02 2026",
   "aum": "$126.3 Million",
   "aumValue": 126300000,
   "category": "Thematic Equity",
-  "closePrice": "$27.90",
-  "closePriceValue": 27.9,
+  "closePrice": "$27.82",
+  "closePriceValue": 27.82,
   "dataFile": "funds/IZRL/meta.json",
   "distributions": {
     "dividend": "$0.7750",
@@ -40,9 +40,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/izrl",
-  "generatedAt": "2026-12-02T12:39:35Z",
+  "generatedAt": "2026-12-03T16:50:34Z",
   "history": {
-    "asOfDate": "Dec 01 2026",
+    "asOfDate": "Dec 02 2026",
     "headers": [
       "Date",
       "NAV",
@@ -56,10 +56,10 @@
       "history/003.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 2259
+    "totalRows": 2260
   },
   "holdings": {
-    "asOfDate": "Dec 02 2026",
+    "asOfDate": "Dec 03 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -92,8 +92,8 @@
     "cagr5y": -1.73,
     "cagr10y": null,
     "siAnn": 4.56,
-    "dividendYield": 2.78,
-    "dividendYieldText": "2.78%",
+    "dividendYield": 2.79,
+    "dividendYieldText": "2.79%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
@@ -101,10 +101,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Israel Innovative Technology ETF",
-  "nav": "$28.07",
-  "navValue": 28.07,
-  "premiumDiscount": "-0.6056%",
-  "premiumDiscountValue": -0.6056,
+  "nav": "$27.91",
+  "navValue": 27.91,
+  "premiumDiscount": "-0.3225%",
+  "premiumDiscountValue": -0.3225,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
@@ -138,7 +138,7 @@
     "fundPage": "https://www.ark-funds.com/funds/izrl",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1006?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-02",
+    "holdingsAsOfDate": "2026-12-03",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_ISRAEL_INNOVATIVE_TECHNOLOGY_ETF_IZRL_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
@@ -154,10 +154,10 @@
   "terValue": 0.49,
   "ticker": "IZRL",
   "yields": {
-    "dividendYield": 2.78,
+    "dividendYield": 2.79,
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Yahoo Finance trailing 12-month distributions / market price",
-    "dividendYieldText": "2.78%",
+    "dividendYieldText": "2.79%",
     "secYield": null,
     "secYieldKind": "not published by ARK for this fund",
     "secYieldText": null

@@ -13,152 +13,152 @@
   "rows": [
     {
       "Asset Category": "Equity",
-      "Identifier": "24906P109",
-      "Market Value": "$2,900,219.89",
-      "Name": "DENTSPLY SIRONA INC",
-      "Shares Held": "321,889",
-      "Ticker": "XRAY",
-      "Weight": "5.71%"
-    },
-    {
-      "Asset Category": "Equity",
       "Identifier": "052769106",
-      "Market Value": "$2,853,290.86",
+      "Market Value": "$2,844,189.27",
       "Name": "AUTODESK INC",
       "Shares Held": "11,521",
       "Ticker": "ADSK",
-      "Weight": "5.61%"
+      "Weight": "5.60%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "24906P109",
+      "Market Value": "$2,763,417.07",
+      "Name": "DENTSPLY SIRONA INC",
+      "Shares Held": "321,889",
+      "Ticker": "XRAY",
+      "Weight": "5.44%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BM8H5Y5",
-      "Market Value": "$2,617,290.30",
+      "Market Value": "$2,694,460.24",
       "Name": "DASSAULT SYSTEMES SE",
       "Shares Held": "106,696",
       "Ticker": "DSY FP",
-      "Weight": "5.15%"
+      "Weight": "5.30%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "5727973",
-      "Market Value": "$2,549,001.47",
+      "Market Value": "$2,567,810.90",
       "Name": "SIEMENS AG-REG",
       "Shares Held": "9,079",
       "Ticker": "SIE",
-      "Weight": "5.02%"
+      "Weight": "5.05%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "69370C100",
-      "Market Value": "$2,533,700.40",
+      "Market Value": "$2,540,539.52",
       "Name": "PTC INC",
       "Shares Held": "12,904",
       "Ticker": "PTC",
-      "Weight": "4.98%"
+      "Weight": "5.00%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BQ7ZV06",
-      "Market Value": "$2,487,892.51",
+      "Market Value": "$2,497,942.66",
       "Name": "STRAUMANN HOLDING AG-REG",
       "Shares Held": "19,011",
       "Ticker": "STMN SE",
-      "Weight": "4.89%"
+      "Weight": "4.91%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "98423F109",
-      "Market Value": "$2,485,477.20",
+      "Market Value": "$2,450,801.04",
       "Name": "XOMETRY INC-A",
       "Shares Held": "21,144",
       "Ticker": "XMTR",
-      "Weight": "4.89%"
+      "Weight": "4.82%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "871607107",
-      "Market Value": "$2,454,665.52",
+      "Market Value": "$2,406,407.85",
       "Name": "SYNOPSYS INC",
       "Shares Held": "5,631",
       "Ticker": "SNPS",
-      "Weight": "4.83%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "BYZ03N6",
-      "Market Value": "$2,225,871.78",
-      "Name": "TITOMIC LTD",
-      "Shares Held": "24,881,784",
-      "Ticker": "TTT",
-      "Weight": "4.38%"
+      "Weight": "4.73%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "40434L105",
-      "Market Value": "$2,158,353.42",
+      "Market Value": "$2,245,987.94",
       "Name": "HP INC",
       "Shares Held": "70,673",
       "Ticker": "HPQ",
-      "Weight": "4.25%"
+      "Weight": "4.42%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "BYZ03N6",
+      "Market Value": "$2,231,416.72",
+      "Name": "TITOMIC LTD",
+      "Shares Held": "24,881,784",
+      "Ticker": "TTT",
+      "Weight": "4.39%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "6642321",
-      "Market Value": "$1,853,760.71",
+      "Market Value": "$1,869,856.66",
       "Name": "NIKON CORP",
       "Shares Held": "190,582",
       "Ticker": "7731",
-      "Weight": "3.65%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "63008G203",
-      "Market Value": "$1,759,548.74",
-      "Name": "NANO DIMENSION LTD - ADR",
-      "Shares Held": "1,491,143",
-      "Ticker": "NNDM",
-      "Weight": "3.46%"
+      "Weight": "3.68%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "0732358",
-      "Market Value": "$1,760,150.32",
+      "Market Value": "$1,790,624.49",
       "Name": "RENISHAW PLC",
       "Shares Held": "29,135",
       "Ticker": "RSW",
-      "Weight": "3.46%"
+      "Weight": "3.52%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "63008G203",
+      "Market Value": "$1,722,270.17",
+      "Name": "NANO DIMENSION LTD - ADR",
+      "Shares Held": "1,491,143",
+      "Ticker": "NNDM",
+      "Weight": "3.39%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M85548101",
-      "Market Value": "$1,710,917.64",
+      "Market Value": "$1,695,531.69",
       "Name": "STRATASYS LTD",
       "Shares Held": "307,719",
       "Ticker": "SSYS",
-      "Weight": "3.37%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "57667T100",
-      "Market Value": "$1,692,320.00",
-      "Name": "MATERIALISE NV-ADR",
-      "Shares Held": "264,425",
-      "Ticker": "MTLS",
-      "Weight": "3.33%"
+      "Weight": "3.34%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "743713109",
-      "Market Value": "$1,677,310.14",
+      "Market Value": "$1,681,035.84",
       "Name": "PROTO LABS INC",
       "Shares Held": "24,838",
       "Ticker": "PRLB",
-      "Weight": "3.30%"
+      "Weight": "3.31%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "57667T100",
+      "Market Value": "$1,671,166.00",
+      "Name": "MATERIALISE NV-ADR",
+      "Shares Held": "264,425",
+      "Ticker": "MTLS",
+      "Weight": "3.29%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BKMFJ94",
-      "Market Value": "$1,446,221.05",
+      "Market Value": "$1,448,252.35",
       "Name": "BICO GROUP AB",
       "Shares Held": "871,458",
       "Ticker": "BICO",
@@ -167,124 +167,124 @@
     {
       "Asset Category": "Equity",
       "Identifier": "92259N302",
-      "Market Value": "$1,202,608.80",
+      "Market Value": "$1,180,455.48",
       "Name": "VELO3D INC",
       "Shares Held": "316,476",
       "Ticker": "VELO",
-      "Weight": "2.37%"
+      "Weight": "2.32%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "88554D205",
-      "Market Value": "$1,139,593.98",
+      "Market Value": "$1,109,406.06",
       "Name": "3D SYSTEMS CORP",
       "Shares Held": "754,698",
       "Ticker": "DDD",
-      "Weight": "2.24%"
+      "Weight": "2.18%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "502431109",
-      "Market Value": "$1,112,671.76",
+      "Market Value": "$1,106,608.38",
       "Name": "L3HARRIS TECHNOLOGIES INC",
       "Shares Held": "4,153",
       "Ticker": "LHX",
-      "Weight": "2.19%"
+      "Weight": "2.18%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "369604301",
-      "Market Value": "$1,099,326.62",
+      "Market Value": "$1,103,077.92",
       "Name": "GENERAL ELECTRIC",
       "Shares Held": "3,262",
       "Ticker": "GE",
-      "Weight": "2.16%"
+      "Weight": "2.17%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "533900106",
-      "Market Value": "$1,056,646.24",
+      "Market Value": "$1,047,161.44",
       "Name": "LINCOLN ELECTRIC HOLDINGS",
       "Shares Held": "3,952",
       "Ticker": "LECO",
-      "Weight": "2.08%"
+      "Weight": "2.06%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "016255101",
-      "Market Value": "$994,560.00",
+      "Market Value": "$985,857.60",
       "Name": "ALIGN TECHNOLOGY INC",
       "Shares Held": "6,216",
       "Ticker": "ALGN",
-      "Weight": "1.96%"
+      "Weight": "1.94%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "615394202",
-      "Market Value": "$939,595.44",
+      "Market Value": "$958,377.42",
       "Name": "MOOG INC-CLASS A",
       "Shares Held": "2,758",
       "Ticker": "MOG/A",
-      "Weight": "1.85%"
+      "Weight": "1.89%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BPBPJ01",
-      "Market Value": "$934,751.44",
+      "Market Value": "$939,546.35",
       "Name": "MICHELIN (CGDE)",
       "Shares Held": "27,502",
       "Ticker": "ML",
-      "Weight": "1.84%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "031100100",
-      "Market Value": "$904,036.58",
-      "Name": "AMETEK INC",
-      "Shares Held": "3,722",
-      "Ticker": "AME",
-      "Weight": "1.78%"
+      "Weight": "1.85%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BNZFHC1",
-      "Market Value": "$902,619.31",
+      "Market Value": "$923,785.08",
       "Name": "HEXAGON AB-B SHS",
       "Shares Held": "87,391",
       "Ticker": "HEXAB S",
-      "Weight": "1.78%"
+      "Weight": "1.82%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "4612757",
-      "Market Value": "$834,408.54",
-      "Name": "OC OERLIKON CORP AG-REG",
-      "Shares Held": "142,785",
-      "Ticker": "OERL",
-      "Weight": "1.64%"
+      "Identifier": "031100100",
+      "Market Value": "$901,282.30",
+      "Name": "AMETEK INC",
+      "Shares Held": "3,722",
+      "Ticker": "AME",
+      "Weight": "1.77%"
     },
     {
       "Asset Category": "Cash & Equivalents",
       "Identifier": "X9USDGSFT",
-      "Market Value": "$807,356.65",
+      "Market Value": "$845,265.64",
       "Name": "GOLDMAN FS TRSY OBLIG INST 468",
-      "Shares Held": "807,357",
+      "Shares Held": "845,266",
       "Ticker": "",
-      "Weight": "1.59%"
+      "Weight": "1.66%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "4612757",
+      "Market Value": "$837,192.32",
+      "Name": "OC OERLIKON CORP AG-REG",
+      "Shares Held": "142,785",
+      "Ticker": "OERL",
+      "Weight": "1.65%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "483007704",
-      "Market Value": "$716,537.56",
+      "Market Value": "$709,651.12",
       "Name": "KAISER ALUMINUM CORP",
       "Shares Held": "6,956",
       "Ticker": "KALU",
-      "Weight": "1.41%"
+      "Weight": "1.40%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "88579Y101",
-      "Market Value": "$89,489.89",
+      "Market Value": "$90,010.48",
       "Name": "3M CO",
       "Shares Held": "469",
       "Ticker": "MMM",
@@ -293,7 +293,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "05368V106",
-      "Market Value": "$93,384.60",
+      "Market Value": "$91,515.30",
       "Name": "AVIENT CORP",
       "Shares Held": "2,010",
       "Ticker": "AVNT",
@@ -302,7 +302,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "6897143",
-      "Market Value": "$90,311.86",
+      "Market Value": "$90,406.71",
       "Name": "TORAY INDUSTRIES INC",
       "Shares Held": "9,838",
       "Ticker": "3402",
@@ -311,7 +311,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "5076705",
-      "Market Value": "$86,566.14",
+      "Market Value": "$87,693.36",
       "Name": "HENKEL AG & CO KGAA VOR-PREF",
       "Shares Held": "902",
       "Ticker": "HEN3",
@@ -320,7 +320,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "01741R102",
-      "Market Value": "$79,311.12",
+      "Market Value": "$80,453.52",
       "Name": "ATI INC",
       "Shares Held": "408",
       "Ticker": "ATI",
@@ -329,16 +329,16 @@
     {
       "Asset Category": "Equity",
       "Identifier": "B0Z5YZ2",
-      "Market Value": "$72,512.60",
+      "Market Value": "$74,065.29",
       "Name": "ARKEMA",
       "Shares Held": "1,247",
       "Ticker": "AKE",
-      "Weight": "0.14%"
+      "Weight": "0.15%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "B5ZQ9D3",
-      "Market Value": "$67,082.94",
+      "Market Value": "$67,991.47",
       "Name": "EVONIK INDUSTRIES AG",
       "Shares Held": "3,293",
       "Ticker": "EVK",
@@ -347,7 +347,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "466313103",
-      "Market Value": "$65,927.70",
+      "Market Value": "$65,295.30",
       "Name": "JABIL INC",
       "Shares Held": "255",
       "Ticker": "JBL",
@@ -356,7 +356,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "576690101",
-      "Market Value": "$65,701.36",
+      "Market Value": "$66,084.44",
       "Name": "MATERION CORP",
       "Shares Held": "314",
       "Ticker": "MTRN",
@@ -365,7 +365,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "B1VQ252",
-      "Market Value": "$68,425.13",
+      "Market Value": "$68,401.55",
       "Name": "SANDVIK AB",
       "Shares Held": "2,067",
       "Ticker": "SAND",
@@ -374,7 +374,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "4818351",
-      "Market Value": "$64,018.71",
+      "Market Value": "$64,112.41",
       "Name": "SGL CARBON SE",
       "Shares Held": "13,189",
       "Ticker": "SGL",
@@ -383,7 +383,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "144285103",
-      "Market Value": "$55,507.20",
+      "Market Value": "$57,079.68",
       "Name": "CARPENTER TECHNOLOGY",
       "Shares Held": "192",
       "Ticker": "CRS",
@@ -392,7 +392,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "489170100",
-      "Market Value": "$55,131.03",
+      "Market Value": "$53,652.42",
       "Name": "KENNAMETAL INC",
       "Shares Held": "2,347",
       "Ticker": "KMT",
@@ -401,7 +401,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "4943402",
-      "Market Value": "$54,571.05",
+      "Market Value": "$54,023.24",
       "Name": "VOESTALPINE AG",
       "Shares Held": "1,466",
       "Ticker": "VOE",
