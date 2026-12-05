@@ -1399,8 +1399,14 @@
       "Market Price": "19.47",
       "NAV": "19.50",
       "Premium/Discount": "-0.1538%"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Market Price": "19.17",
+      "NAV": "19.20",
+      "Premium/Discount": "-0.1562%"
     }
   ],
   "ticker": "ARKD",
-  "totalRows": 232
+  "totalRows": 233
 }

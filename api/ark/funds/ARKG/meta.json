@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 03 2026",
+  "asOfDate": "Dec 04 2026",
   "aum": "$2,211 Million",
   "aumValue": 2211000000,
   "category": "Thematic Equity",
-  "closePrice": "$45.95",
-  "closePriceValue": 45.95,
+  "closePrice": "$45.36",
+  "closePriceValue": 45.36,
   "dataFile": "funds/ARKG/meta.json",
   "distributions": {
     "dividend": "$0.3820",
@@ -40,9 +40,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkg",
-  "generatedAt": "2026-12-04T22:09:41Z",
+  "generatedAt": "2026-12-05T09:08:57Z",
   "history": {
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "headers": [
       "Date",
       "NAV",
@@ -57,7 +57,7 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3040
+    "totalRows": 3041
   },
   "holdings": {
     "asOfDate": "Dec 04 2026",
@@ -102,10 +102,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Genomic Revolution ETF",
-  "nav": "$45.94",
-  "navValue": 45.94,
-  "premiumDiscount": "0.0218%",
-  "premiumDiscountValue": 0.0218,
+  "nav": "$45.37",
+  "navValue": 45.37,
+  "premiumDiscount": "-0.0220%",
+  "premiumDiscountValue": -0.022,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",

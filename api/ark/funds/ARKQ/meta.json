@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 03 2026",
+  "asOfDate": "Dec 04 2026",
   "aum": "$1,743 Million",
   "aumValue": 1743000000,
   "category": "Thematic Equity",
-  "closePrice": "$106.80",
-  "closePriceValue": 106.8,
+  "closePrice": "$102.77",
+  "closePriceValue": 102.77,
   "dataFile": "funds/ARKQ/meta.json",
   "distributions": {
     "dividend": "$0.3060",
@@ -44,9 +44,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkq",
-  "generatedAt": "2026-12-04T22:09:50Z",
+  "generatedAt": "2026-12-05T09:09:06Z",
   "history": {
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "headers": [
       "Date",
       "NAV",
@@ -61,7 +61,7 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3063
+    "totalRows": 3064
   },
   "holdings": {
     "asOfDate": "Dec 04 2026",
@@ -97,8 +97,8 @@
     "cagr5y": 5.75,
     "cagr10y": 19,
     "siAnn": 15.93,
-    "dividendYield": 0.29,
-    "dividendYieldText": "0.29%",
+    "dividendYield": 0.3,
+    "dividendYieldText": "0.30%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
@@ -106,10 +106,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Autonomous Technology & Robotics ETF",
-  "nav": "$106.84",
-  "navValue": 106.84,
-  "premiumDiscount": "-0.0374%",
-  "premiumDiscountValue": -0.0374,
+  "nav": "$102.76",
+  "navValue": 102.76,
+  "premiumDiscount": "0.0097%",
+  "premiumDiscountValue": 0.0097,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
@@ -159,10 +159,10 @@
   "terValue": 0.75,
   "ticker": "ARKQ",
   "yields": {
-    "dividendYield": 0.29,
+    "dividendYield": 0.3,
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Yahoo Finance trailing 12-month distributions / market price",
-    "dividendYieldText": "0.29%",
+    "dividendYieldText": "0.30%",
     "secYield": null,
     "secYieldKind": "not published by ARK for this fund",
     "secYieldText": null

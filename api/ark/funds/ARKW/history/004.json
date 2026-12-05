@@ -385,8 +385,14 @@
       "Market Price": "141.03",
       "NAV": "141.29",
       "Premium/Discount": "-0.1840%"
+    },
+    {
+      "Date": "Dec 04 2026",
+      "Market Price": "136.44",
+      "NAV": "136.78",
+      "Premium/Discount": "-0.2486%"
     }
   ],
   "ticker": "ARKW",
-  "totalRows": 3063
+  "totalRows": 3064
 }

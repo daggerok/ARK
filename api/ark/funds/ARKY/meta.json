@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 03 2026",
+  "asOfDate": "Dec 04 2026",
   "aum": "$64.6 Million",
   "aumValue": 64599999.99999999,
   "category": "Structured Income",
-  "closePrice": "$18.60",
-  "closePriceValue": 18.6,
+  "closePrice": "$18.00",
+  "closePriceValue": 18,
   "dataFile": "funds/ARKY/meta.json",
   "distributions": {
     "dividend": "$0.2640",
@@ -32,9 +32,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arky",
-  "generatedAt": "2026-12-04T22:10:08Z",
+  "generatedAt": "2026-12-05T09:09:24Z",
   "history": {
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "headers": [
       "Date",
       "NAV",
@@ -46,10 +46,10 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 75
+    "totalRows": 76
   },
   "holdings": {
-    "asOfDate": "Dec 04 2026",
+    "asOfDate": "Dec 05 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -83,8 +83,8 @@
     "cagr5y": null,
     "cagr10y": null,
     "siAnn": null,
-    "dividendYield": 17.03,
-    "dividendYieldText": "17.03%",
+    "dividendYield": 17.6,
+    "dividendYieldText": "17.60%",
     "dividendYieldBasis": "indicated",
     "secYield": 2.84,
     "secYieldText": "2.84%",
@@ -92,10 +92,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Active Autocallable Income ETF",
-  "nav": "$18.61",
-  "navValue": 18.61,
-  "premiumDiscount": "-0.0537%",
-  "premiumDiscountValue": -0.0537,
+  "nav": "$18.30",
+  "navValue": 18.3,
+  "premiumDiscount": "-1.6393%",
+  "premiumDiscountValue": -1.6393,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
@@ -129,7 +129,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arky",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1015?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-04",
+    "holdingsAsOfDate": "2026-12-05",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_ACTIVE_AUTOCALLABLE_INCOME_ETF_ARKY_HOLDINGS.csv",
     "holdingsDateBasis": "Azure Last-Modified HTTP header (ARKY CSV omits a date column)",
     "holdingsSource": "official ARKY structured-note holdings CSV",
@@ -145,10 +145,10 @@
   "terValue": 0.85,
   "ticker": "ARKY",
   "yields": {
-    "dividendYield": 17.03,
+    "dividendYield": 17.6,
     "dividendYieldBasis": "indicated",
     "dividendYieldKind": "indicated: Yahoo Finance latest distribution x inferred monthly frequency / market price",
-    "dividendYieldText": "17.03%",
+    "dividendYieldText": "17.60%",
     "secYield": 2.84,
     "secYieldKind": "ARK Invest official fund-page 30-day SEC yield",
     "secYieldText": "2.84%"

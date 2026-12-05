@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 03 2026",
+  "asOfDate": "Dec 04 2026",
   "aum": "$1 Million",
   "aumValue": 1000000,
   "category": "Defined Outcome",
-  "closePrice": "$19.47",
-  "closePriceValue": 19.47,
+  "closePrice": "$19.17",
+  "closePriceValue": 19.17,
   "dataFile": "funds/ARKD/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkd",
-  "generatedAt": "2026-12-04T22:09:23Z",
+  "generatedAt": "2026-12-05T09:08:39Z",
   "history": {
-    "asOfDate": "Dec 03 2026",
+    "asOfDate": "Dec 04 2026",
     "headers": [
       "Date",
       "NAV",
@@ -33,7 +33,7 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 232
+    "totalRows": 233
   },
   "holdings": {
     "asOfDate": "Dec 04 2026",
@@ -78,10 +78,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK DIET Q1 Buffer ETF",
-  "nav": "$19.50",
-  "navValue": 19.5,
-  "premiumDiscount": "-0.1538%",
-  "premiumDiscountValue": -0.1538,
+  "nav": "$19.20",
+  "navValue": 19.2,
+  "premiumDiscount": "-0.1562%",
+  "premiumDiscountValue": -0.1562,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
