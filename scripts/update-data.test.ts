@@ -777,6 +777,10 @@ describe('pipeline', () => {
       expect(yahooUrls.filter((url) => /chart\/[A-Z]+\?period1=0&period2=\d+&interval=1d&includePrePost=false/.test(url)).map((url) => url.replace(/^.*chart\/|\?.*$/g, ''))).toEqual(['SPY', 'QQQ', 'ARKK']); // the benchmark block adds exactly two chart requests, read before the fund chart, no request per fund
       expect([arkk.metrics.athBasis, arkk.metrics.athPrice, arkk.metrics.high60d, arkk.metrics.volatility1y]).toEqual(['daily closes since 2025-11-30', 52.99, 52.99, expect.any(Number)]);
       expect(arkq.metrics.athPrice).toBeNull();
+      // ranges.json (price-ranges block, tap mode) from the same chart, no extra request: 300 daily closes cover 1W to 6M, 1Y and longer are null
+      const ranges = await readJson(join(root, 'ranges.json'));
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['ARKK']]);
+      expect(ranges.ranges.ARKK).toEqual({ asOf: '2026-09-25', close: 52.99, since: '2025-11-30', low: [52.92, 52.68, 52.07, 51.15, null, null, null, null, null], high: [52.99, 52.99, 52.99, 52.99, null, null, null, null, null] });
       expect(arkq.metrics).toMatchObject({ returnsBasis: UNAVAILABLE_RETURNS_BASIS, performanceAsOf: null, ytd: null });
       await run(root, { TICKERS: 'ARKY' }); // another filtered run does not drop ARKK either
       const again = await readJson(join(root, 'index.json'));
