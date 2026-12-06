@@ -1262,7 +1262,7 @@
         "beta1ySpy": 1.94,
         "corr1ySpy": 0.82,
         "upCapture3ySpy": 170.65,
-        "downCapture3ySpy": 213.84,
+        "downCapture3ySpy": 213.83,
         "relStrength3mSpy": -8.67,
         "stressReturnSpy": -26.3,
         "stressBasisSpy": "SPY -11% 2026-10-06 to 2026-11-20",
@@ -1833,5 +1833,5 @@
       "ticker": "PRNT"
     }
   ],
-  "generatedAt": "2026-12-05T09:09:56Z"
+  "generatedAt": "2026-12-06T04:16:27Z"
 }
