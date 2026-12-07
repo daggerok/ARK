@@ -14,29 +14,29 @@
     {
       "Asset Category": "Fund",
       "Identifier": "00214Q104",
-      "Market Value": "$1,093,334.94",
+      "Market Value": "$1,054,941.46",
       "Name": "ARK INNOVATION ETF",
       "Shares Held": "14,654",
       "Ticker": "ARKK",
-      "Weight": "104.74%"
+      "Weight": "103.33%"
     },
     {
       "Asset Category": "Other",
       "Identifier": "I27C07097",
-      "Market Value": "$83,667.52",
+      "Market Value": "$71,378.90",
       "Name": "4ARKK US 03/31/27 C70.97",
       "Shares Held": "94",
       "Ticker": "",
-      "Weight": "8.02%"
+      "Weight": "6.99%"
     },
     {
       "Asset Category": "Other",
       "Identifier": "I27P06759",
-      "Market Value": "$26,294.40",
+      "Market Value": "$32,074.56",
       "Name": "4ARKK US 03/31/27 P67.59",
       "Shares Held": "72",
       "Ticker": "",
-      "Weight": "2.52%"
+      "Weight": "3.14%"
     },
     {
       "Asset Category": "Cash & Equivalents",
@@ -50,11 +50,11 @@
     {
       "Asset Category": "Other",
       "Identifier": "I27C06759",
-      "Market Value": "-$161,823.48",
+      "Market Value": "-$139,808.76",
       "Name": "4ARKK US 03/31/27 C67.59",
       "Shares Held": "-147",
       "Ticker": "",
-      "Weight": "-15.50%"
+      "Weight": "-13.69%"
     }
   ],
   "ticker": "ARKI",

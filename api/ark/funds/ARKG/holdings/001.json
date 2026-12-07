@@ -14,223 +14,223 @@
     {
       "Asset Category": "Equity",
       "Identifier": "88023B103",
-      "Market Value": "$151,207,666.26",
+      "Market Value": "$148,801,928.94",
       "Name": "TEMPUS AI INC-CL A",
       "Shares Held": "2,358,566",
       "Ticker": "TEM",
-      "Weight": "8.46%"
+      "Weight": "8.42%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "90184D100",
-      "Market Value": "$145,543,279.02",
+      "Market Value": "$135,567,813.12",
       "Name": "TWIST BIOSCIENCE CORP",
       "Shares Held": "1,231,539",
       "Ticker": "TWST",
-      "Weight": "8.14%"
+      "Weight": "7.67%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "88025U109",
-      "Market Value": "$128,302,103.06",
+      "Market Value": "$130,666,524.46",
       "Name": "10X GENOMICS INC-CLASS A",
       "Shares Held": "2,149,474",
       "Ticker": "TXG",
-      "Weight": "7.17%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "H17182108",
-      "Market Value": "$101,189,896.33",
-      "Name": "CRISPR THERAPEUTICS AG",
-      "Shares Held": "2,140,679",
-      "Ticker": "CRSP",
-      "Weight": "5.66%"
+      "Weight": "7.40%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "00091E109",
-      "Market Value": "$98,835,014.70",
+      "Market Value": "$103,958,413.20",
       "Name": "ABSCI CORP",
       "Shares Held": "9,315,270",
       "Ticker": "ABSI",
-      "Weight": "5.53%"
+      "Weight": "5.89%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "H17182108",
+      "Market Value": "$98,963,590.17",
+      "Name": "CRISPR THERAPEUTICS AG",
+      "Shares Held": "2,140,679",
+      "Ticker": "CRSP",
+      "Weight": "5.60%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "40131M109",
-      "Market Value": "$87,965,365.95",
+      "Market Value": "$86,528,143.80",
       "Name": "GUARDANT HEALTH INC",
       "Shares Held": "526,455",
       "Ticker": "GH",
-      "Weight": "4.92%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "452327109",
-      "Market Value": "$79,120,736.64",
-      "Name": "ILLUMINA INC",
-      "Shares Held": "363,456",
-      "Ticker": "ILMN",
-      "Weight": "4.42%"
+      "Weight": "4.90%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "532457108",
-      "Market Value": "$75,438,173.25",
+      "Market Value": "$77,234,436.45",
       "Name": "ELI LILLY & CO",
       "Shares Held": "54,235",
       "Ticker": "LLY",
-      "Weight": "4.22%"
+      "Weight": "4.37%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "452327109",
+      "Market Value": "$76,598,352.00",
+      "Name": "ILLUMINA INC",
+      "Shares Held": "363,456",
+      "Ticker": "ILMN",
+      "Weight": "4.34%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "632307104",
-      "Market Value": "$74,867,987.88",
+      "Market Value": "$75,297,868.38",
       "Name": "NATERA INC",
       "Shares Held": "245,646",
       "Ticker": "NTRA",
-      "Weight": "4.19%"
+      "Weight": "4.26%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "07373V105",
-      "Market Value": "$74,075,423.26",
+      "Market Value": "$72,326,937.23",
       "Name": "BEAM THERAPEUTICS INC",
-      "Shares Held": "2,598,226",
+      "Shares Held": "2,604,499",
       "Ticker": "BEAM",
-      "Weight": "4.14%"
+      "Weight": "4.09%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "14167L103",
-      "Market Value": "$60,551,639.81",
+      "Market Value": "$59,500,867.64",
       "Name": "CAREDX INC",
       "Shares Held": "714,811",
       "Ticker": "CDNA",
-      "Weight": "3.39%"
+      "Weight": "3.37%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "80810D103",
-      "Market Value": "$53,673,267.00",
+      "Market Value": "$53,610,121.98",
       "Name": "SCHRODINGER INC",
       "Shares Held": "2,104,834",
       "Ticker": "SDGR",
-      "Weight": "3.00%"
+      "Weight": "3.04%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "20451W101",
-      "Market Value": "$49,657,784.77",
+      "Market Value": "$49,913,489.12",
       "Name": "COMPASS PATHWAYS PLC",
       "Shares Held": "5,114,087",
       "Ticker": "CMPS",
-      "Weight": "2.78%"
+      "Weight": "2.83%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "92337F107",
-      "Market Value": "$49,223,378.95",
+      "Market Value": "$48,436,447.28",
       "Name": "VERACYTE INC",
       "Shares Held": "1,605,983",
       "Ticker": "VCYT",
-      "Weight": "2.75%"
+      "Weight": "2.74%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "00650F109",
-      "Market Value": "$47,413,523.40",
+      "Market Value": "$47,185,281.15",
       "Name": "ADAPTIVE BIOTECHNOLOGIES",
       "Shares Held": "1,521,615",
       "Ticker": "ADPT",
-      "Weight": "2.65%"
+      "Weight": "2.67%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "75629V104",
-      "Market Value": "$46,967,997.71",
+      "Market Value": "$43,199,791.59",
       "Name": "RECURSION PHARMACEUTICALS-A",
       "Shares Held": "13,457,879",
       "Ticker": "RXRX",
-      "Weight": "2.63%"
+      "Weight": "2.45%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "74168J101",
-      "Market Value": "$42,382,689.36",
+      "Market Value": "$42,295,121.82",
       "Name": "PRIME MEDICINE INC",
       "Shares Held": "8,756,754",
       "Ticker": "PRME",
-      "Weight": "2.37%"
+      "Weight": "2.39%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "67080M103",
-      "Market Value": "$37,138,560.00",
+      "Market Value": "$36,872,593.75",
       "Name": "NURIX THERAPEUTICS INC",
       "Shares Held": "2,417,875",
       "Ticker": "NRIX",
-      "Weight": "2.08%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "81663L200",
-      "Market Value": "$33,379,152.66",
-      "Name": "GENEDX HOLDINGS CORP",
-      "Shares Held": "533,043",
-      "Ticker": "WGS",
-      "Weight": "1.87%"
+      "Weight": "2.09%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "010911105",
-      "Market Value": "$33,173,859.80",
+      "Market Value": "$33,759,896.44",
       "Name": "ALAMAR BIOSCIENCES INC",
       "Shares Held": "1,046,494",
       "Ticker": "ALMR",
-      "Weight": "1.86%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "45826J105",
-      "Market Value": "$32,412,729.60",
-      "Name": "INTELLIA THERAPEUTICS INC",
-      "Shares Held": "2,813,605",
-      "Ticker": "NTLA",
-      "Weight": "1.81%"
+      "Weight": "1.91%"
     },
     {
       "Asset Category": "Other",
       "Identifier": "03703U107",
-      "Market Value": "$30,999,312.32",
+      "Market Value": "$32,269,608.00",
       "Name": "ANTHROPIC PBC-CL A",
       "Shares Held": "256,108",
       "Ticker": "",
-      "Weight": "1.73%"
+      "Weight": "1.83%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "45076A101",
-      "Market Value": "$30,626,061.24",
-      "Name": "IAMBIC THERAPEUTICS INC",
-      "Shares Held": "1,514,642",
-      "Ticker": "IAM",
-      "Weight": "1.71%"
+      "Identifier": "81663L200",
+      "Market Value": "$32,073,197.31",
+      "Name": "GENEDX HOLDINGS CORP",
+      "Shares Held": "533,043",
+      "Ticker": "WGS",
+      "Weight": "1.82%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "45826J105",
+      "Market Value": "$31,259,151.55",
+      "Name": "INTELLIA THERAPEUTICS INC",
+      "Shares Held": "2,813,605",
+      "Ticker": "NTLA",
+      "Weight": "1.77%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "124155102",
-      "Market Value": "$28,286,248.50",
+      "Market Value": "$28,194,260.70",
       "Name": "BUTTERFLY NETWORK INC",
       "Shares Held": "4,599,390",
       "Ticker": "BFLY",
-      "Weight": "1.58%"
+      "Weight": "1.60%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "45076A101",
+      "Market Value": "$28,293,512.56",
+      "Name": "IAMBIC THERAPEUTICS INC",
+      "Shares Held": "1,514,642",
+      "Ticker": "IAM",
+      "Weight": "1.60%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "03969T109",
-      "Market Value": "$26,887,841.73",
+      "Market Value": "$26,492,016.51",
       "Name": "ARCTURUS THERAPEUTICS HOLDIN",
       "Shares Held": "2,827,323",
       "Ticker": "ARCT",
@@ -239,90 +239,90 @@
     {
       "Asset Category": "Equity",
       "Identifier": "462222100",
-      "Market Value": "$24,653,326.88",
+      "Market Value": "$24,808,636.30",
       "Name": "IONIS PHARMACEUTICALS INC",
       "Shares Held": "817,418",
       "Ticker": "IONS",
-      "Weight": "1.38%"
+      "Weight": "1.40%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "811033109",
-      "Market Value": "$23,466,742.08",
+      "Market Value": "$22,407,672.96",
       "Name": "SCRIBE THERAPEUTICS INC",
       "Shares Held": "1,393,512",
       "Ticker": "SCTX",
-      "Weight": "1.31%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "69404D108",
-      "Market Value": "$19,882,718.24",
-      "Name": "PACIFIC BIOSCIENCES OF CALIF",
-      "Shares Held": "11,296,999",
-      "Ticker": "PACB",
-      "Weight": "1.11%"
+      "Weight": "1.27%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "370920100",
-      "Market Value": "$19,729,428.55",
+      "Market Value": "$19,523,146.25",
       "Name": "GENERATE BIOMEDICINES INC",
       "Shares Held": "1,473,445",
       "Ticker": "GENB",
-      "Weight": "1.10%"
+      "Weight": "1.11%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "501575104",
-      "Market Value": "$19,711,743.68",
-      "Name": "KYMERA THERAPEUTICS INC",
-      "Shares Held": "110,294",
-      "Ticker": "KYMR",
+      "Identifier": "69404D108",
+      "Market Value": "$19,430,838.28",
+      "Name": "PACIFIC BIOSCIENCES OF CALIF",
+      "Shares Held": "11,296,999",
+      "Ticker": "PACB",
       "Weight": "1.10%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "65443P102",
-      "Market Value": "$19,029,900.68",
+      "Market Value": "$19,121,743.83",
       "Name": "908 DEVICES INC",
       "Shares Held": "1,836,863",
       "Ticker": "MASS",
-      "Weight": "1.06%"
+      "Weight": "1.08%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "501575104",
+      "Market Value": "$19,008,067.96",
+      "Name": "KYMERA THERAPEUTICS INC",
+      "Shares Held": "110,294",
+      "Ticker": "KYMR",
+      "Weight": "1.08%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "157085101",
-      "Market Value": "$16,912,461.40",
+      "Market Value": "$17,436,298.70",
       "Name": "CERUS CORP",
       "Shares Held": "7,483,390",
       "Ticker": "CERS",
-      "Weight": "0.95%"
+      "Weight": "0.99%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "35661P100",
-      "Market Value": "$15,078,267.40",
+      "Market Value": "$15,447,203.73",
       "Name": "FREENOME INC",
       "Shares Held": "1,604,071",
       "Ticker": "FRNM",
-      "Weight": "0.84%"
+      "Weight": "0.87%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "74765K105",
-      "Market Value": "$7,495,550.50",
+      "Market Value": "$6,974,120.90",
       "Name": "QUANTUM-SI INC",
       "Shares Held": "6,517,870",
       "Ticker": "QSI",
-      "Weight": "0.42%"
+      "Weight": "0.39%"
     },
     {
       "Asset Category": "Cash & Equivalents",
       "Identifier": "X9USDGSFT",
-      "Market Value": "$3,016,564.38",
+      "Market Value": "$2,920,460.63",
       "Name": "GOLDMAN FS TRSY OBLIG INST 468",
-      "Shares Held": "3,016,564",
+      "Shares Held": "2,920,461",
       "Ticker": "",
       "Weight": "0.17%"
     }
