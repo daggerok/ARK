@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 04 2026",
+  "asOfDate": "Dec 07 2026",
   "aum": "$684.6 Million",
   "aumValue": 684600000,
   "category": "Thematic Equity",
-  "closePrice": "$27.75",
-  "closePriceValue": 27.75,
+  "closePrice": "$26.96",
+  "closePriceValue": 26.96,
   "dataFile": "funds/ARKX/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkx",
-  "generatedAt": "2026-12-07T20:01:44Z",
+  "generatedAt": "2026-12-08T14:20:59Z",
   "history": {
-    "asOfDate": "Dec 04 2026",
+    "asOfDate": "Dec 07 2026",
     "headers": [
       "Date",
       "NAV",
@@ -34,10 +34,10 @@
       "history/002.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 1429
+    "totalRows": 1430
   },
   "holdings": {
-    "asOfDate": "Dec 07 2026",
+    "asOfDate": "Dec 08 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -79,10 +79,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Space & Defense Innovation ETF",
-  "nav": "$27.74",
-  "navValue": 27.74,
-  "premiumDiscount": "0.0360%",
-  "premiumDiscountValue": 0.036,
+  "nav": "$26.97",
+  "navValue": 26.97,
+  "premiumDiscount": "-0.0371%",
+  "premiumDiscountValue": -0.0371,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
@@ -116,7 +116,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arkx",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1008?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-07",
+    "holdingsAsOfDate": "2026-12-08",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_%26_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",

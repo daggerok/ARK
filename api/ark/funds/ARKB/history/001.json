@@ -4375,8 +4375,14 @@
       "Market Price": "16.15",
       "NAV": "16.00",
       "Premium/Discount": "0.9375%"
+    },
+    {
+      "Date": "Dec 07 2026",
+      "Market Price": "15.81",
+      "NAV": "15.78",
+      "Premium/Discount": "0.1901%"
     }
   ],
   "ticker": "ARKB",
-  "totalRows": 728
+  "totalRows": 729
 }
