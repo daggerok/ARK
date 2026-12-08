@@ -781,6 +781,10 @@ describe('pipeline', () => {
       const ranges = await readJson(join(root, 'ranges.json'));
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['ARKK']]);
       expect(ranges.ranges.ARKK).toEqual({ asOf: '2026-09-25', close: 52.99, since: '2025-11-30', low: [52.92, 52.68, 52.07, 51.15, null, null, null, null, null], high: [52.99, 52.99, 52.99, 52.99, null, null, null, null, null] });
+      const candles = await readJson(join(root, 'candles.json'));
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 1 }, ['ARKK']]);
+      // one close a calendar day rising 0.01 from 50 on 2025-11-30: every candle's low is its first bar and its high and close its last, W starts on Mondays, Y 2024 has no bars, ath is the close of 07-31 and 08-31
+      expect(candles.candles.ARKK).toEqual({ asOf: '2026-09-25', close: 52.99, since: '2025-11-30', D: [['2026-09-23', 52.97, 52.97, 52.97], ['2026-09-24', 52.98, 52.98, 52.98], ['2026-09-25', 52.99, 52.99, 52.99]], W: [['2026-09-07', 52.81, 52.87, 52.87], ['2026-09-14', 52.88, 52.94, 52.94], ['2026-09-21', 52.95, 52.99, 52.99]], M: [['2026-07-01', 52.13, 52.43, 52.43], ['2026-08-01', 52.44, 52.74, 52.74], ['2026-09-01', 52.75, 52.99, 52.99]], Q: [['2026-01-01', 50.32, 51.21, 51.21], ['2026-04-01', 51.22, 52.12, 52.12], ['2026-07-01', 52.13, 52.99, 52.99]], Y: [null, ['2025-01-01', 50, 50.31, 50.31], ['2026-01-01', 50.32, 52.99, 52.99]], ath: [[52.43, '2026-07-31'], [52.74, '2026-08-31']] });
       expect(arkq.metrics).toMatchObject({ returnsBasis: UNAVAILABLE_RETURNS_BASIS, performanceAsOf: null, ytd: null });
       await run(root, { TICKERS: 'ARKY' }); // another filtered run does not drop ARKK either
       const again = await readJson(join(root, 'index.json'));
