@@ -231,7 +231,7 @@ const DEFAULT_HISTORY_PAGE_SIZE = 1000;
 const DEFAULT_REQUEST_SLEEP = 1.5;
 const DEFAULT_CONCURRENCY = 2;
 const DEFAULT_MAX_RETRIES = 2;
-export const DEFAULT_SEC_UA = 'daggerok ETF feed daggerok@gmail.com';
+export const DEFAULT_SEC_UA = '';
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const RETURN_PERIODS: readonly ReturnPeriod[] = ['YTD', '1Y', '3Y', '5Y', '10Y'];
 const AUM_PRESETS = {
@@ -1297,7 +1297,7 @@ Environment controls:
   SEC_YIELD            Published 30-day SEC yield percent min:max.
   PERFORMANCE_YTD|1Y|3Y|5Y|10Y   Official annualized NAV performance range (funds without the figure are excluded).
   TOTAL_RETURN_YTD|1Y|3Y|5Y|10Y  Cumulative NAV total-return range.
-  SEC_UA               Contact-bearing User-Agent for SEC EDGAR (default daggerok ETF feed daggerok@gmail.com).
+  SEC_UA               Contact-bearing User-Agent for SEC EDGAR (default the line of ~/.config/daggerok/sec-ua).
   EDGAR_FALLBACK       Enable Form N-PORT-P holdings fallback (default true).
   SKIP_ARK             Do not request ark-funds.com (requires prior static data for source fallbacks).
   SKIP_YAHOO           Disable Yahoo history/distribution fallback.
@@ -1454,7 +1454,7 @@ type Sleep = (milliseconds: number) => Promise<void>;
  * stack; a plain tool name with a contact e-mail is accepted, also for 16
  * parallel requests. Never put a URL back into this string.
  */
-export const ISSUER_USER_AGENT = 'daggerok ETF feed daggerok@gmail.com';
+export const ISSUER_USER_AGENT = 'daggerok ETF feed'; // only without SEC_UA: the run's contact (config.secUa) wins
 const ISSUER_DIRECT_DENIAL_LIMIT = 2;
 /**
  * r.jina.ai throttles keyless read requests to about 20 per minute per IP
@@ -1653,7 +1653,7 @@ export function createRequestClients(config: UpdaterConfig, runtime: RequestRunt
   const proxyGate: RequestGate = (task) => laneGate(() => proxyLimitGate(task));
   const arkHeaders = {
     Accept: 'text/html,application/json;q=0.9,*/*;q=0.8',
-    'User-Agent': ISSUER_USER_AGENT,
+    'User-Agent': config.secUa || ISSUER_USER_AGENT,
     Referer: `${ARK_SITE}/our-etfs/`,
   };
   let consecutiveArkDenials = 0;
@@ -1705,7 +1705,7 @@ export function createRequestClients(config: UpdaterConfig, runtime: RequestRunt
 
   const azure = (url: string): Promise<ProviderResponse> => request(url, 'ARK holdings', laneGate, {
     Accept: 'text/csv,application/octet-stream;q=0.9,*/*;q=0.8',
-    'User-Agent': ISSUER_USER_AGENT,
+    'User-Agent': config.secUa || ISSUER_USER_AGENT,
   });
   const yahoo = (url: string): Promise<ProviderResponse> => request(url, 'Yahoo Finance', laneGate, {
     Accept: 'application/json,*/*;q=0.8',
@@ -3093,6 +3093,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   const controls = await runtimeControls(env);
   if (controls.VERBOSE !== undefined && env === process.env) process.env.VERBOSE = controls.VERBOSE;
   installSystemCa(controls.USE_SYSTEM_CA ?? 'auto');
+  globalThis.fetch = guardSecContact(globalThis.fetch); // etf-std sec-contact block: no SEC request without the SEC_UA contact
   const report = await runUpdater({ ...options, config: readConfig(controls) });
   // Every selected fund failed: the run produced nothing, so the CI step must not look green.
   if (report.processedTickers.length > 0 && report.failedTickers.length === report.processedTickers.length) process.exitCode = 1;
@@ -5821,3 +5822,77 @@ export async function writeCandles(feedRoot: URL | string, funds: unknown[], opt
   return true;
 }
 // </candles>
+
+// <sec-contact> shared block of .claude/tools/etfs/etf-std/sec-contact.block.ts, applied by apply-block.ts: never edit it in one repo
+import * as secContactFs from 'node:fs';
+import * as secContactPath from 'node:path';
+/**
+ * ~/.config/daggerok/sec-ua: the owner's SEC contact, one line, outside every repo (investments/scripts/update-data.sh asks for it
+ * once). Only from $HOME, never the account's home directory: a test child started with a bare env (PATH, TZ) reads no file
+ */
+export function secContactFile(): string | null {
+  const home = process.env.HOME ?? '';
+  return home ? secContactPath.join(home, '.config', 'daggerok', 'sec-ua') : null;
+}
+/**
+ * The default of SEC_UA when the environment has none (env SEC_UA > this file > blank): the file trimmed, '' when it is missing.
+ * Never read under bun test (NODE_ENV=test): tests pass a path. A second line or a NUL is an error, like the CR/LF/NUL check of
+ * every control. Function declarations only: the brand calls it at module load, before the rest of this block runs.
+ */
+export function secContactFromFile(path: string | null = process.env.NODE_ENV === 'test' ? null : secContactFile()): string {
+  if (!path) return '';
+  let text = '';
+  try { text = secContactFs.readFileSync(path, 'utf8'); } catch { return ''; }
+  const value = text.trim();
+  if (/[\r\n\0]/.test(value)) throw new Error(`${path}: one line expected (the SEC contact: your name and email)`);
+  return value;
+}
+/**
+ * The SEC contact when the run has none: the line of ~/.config/daggerok/sec-ua, '' without it. Under bun test (NODE_ENV=test)
+ * a fixed dummy contact instead, so the mocked SEC paths of the brand tests run as before and no test reads the real file
+ */
+export function secContactDefault(): string {
+  return process.env.NODE_ENV === 'test' ? 'Test Agent test@invalid.test' : secContactFromFile(secContactFile());
+}
+/**
+ * SEC contact guard (2026-12-09, recipe etf-std/rollout-sec-ua-env.md). No repo file holds the contact: the brand's config
+ * default and code fallback are '', SEC_UA comes from the environment (the owner's shell, the repository secret SEC_UA in CI).
+ * This guard adds the default of the local machine, so every brand gets it whatever its config plumbing. Wired once in main(),
+ * right after installSystemCa(...): `globalThis.fetch = guardSecContact(globalThis.fetch);`
+ * - a request whose User-Agent is blank or missing on sec.gov, or explicitly blank elsewhere (the SEC contact reused for an
+ *   issuer site), gets secContactDefault() (read once per run)
+ * - still blank on sec.gov: the request never leaves the machine, one notice line per run, then it fails at once as a failed
+ *   source, so the EDGAR fallback is skipped and the published data of the fund is kept
+ * - still blank elsewhere: a generic User-Agent; every other request passes unchanged
+ */
+// texts as functions: the brand's main() runs before this block's consts are initialized (the block sits at the end of the file)
+function secContactMissingText(): string { return 'SEC_UA is blank: SEC EDGAR requests are skipped (set SEC_UA or ~/.config/daggerok/sec-ua, see README)'; }
+function secContactGenericUaText(): string { return 'Mozilla/5.0 (compatible; daggerok ETF feed)'; }
+export const SEC_CONTACT_MISSING = secContactMissingText();
+export const SEC_CONTACT_GENERIC_UA = secContactGenericUaText();
+export function secContactHost(url: string): boolean {
+  try { return /(^|\.)sec\.gov$/i.test(new URL(url).hostname); } catch { return false; }
+}
+export function guardSecContact(fetchImpl: typeof fetch, log: (line: string) => void = console.warn, fallback: () => string = secContactDefault): typeof fetch {
+  if ('secContactGuard' in fetchImpl) return fetchImpl; // a second main() in the same process wraps nothing twice
+  let noticed = false;
+  let local: string | null = null;
+  const guarded = async (input: RequestInfo | URL, init?: RequestInit): Promise<Response> => {
+    const request = typeof input === 'object' && 'url' in input && 'headers' in input ? input : null;
+    const url = typeof input === 'string' ? input : request ? request.url : String(input);
+    const headers = new Headers(init && init.headers ? init.headers : request ? request.headers : undefined);
+    const agent = headers.get('User-Agent');
+    const sec = secContactHost(url);
+    if (agent !== null ? agent.trim() : !sec) return fetchImpl(input, init);
+    if (local === null) local = fallback().trim();
+    if (sec && !local) {
+      if (!noticed) { noticed = true; log(`[ notice   ] ${secContactMissingText()}`); }
+      throw new Error(secContactMissingText());
+    }
+    headers.set('User-Agent', local || secContactGenericUaText());
+    return fetchImpl(input, Object.assign({}, init, { headers }));
+  };
+  Object.defineProperty(guarded, 'secContactGuard', { value: true });
+  return guarded as unknown as typeof fetch;
+}
+// </sec-contact>
