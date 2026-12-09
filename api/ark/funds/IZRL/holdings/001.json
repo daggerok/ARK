@@ -14,187 +14,169 @@
     {
       "Asset Category": "Equity",
       "Identifier": "M8694L103",
-      "Market Value": "$6,140,917.80",
+      "Market Value": "$5,993,404.65",
       "Name": "SOL-GEL TECHNOLOGIES LTD",
       "Shares Held": "28,755",
       "Ticker": "SLGL",
-      "Weight": "4.96%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "M84116108",
-      "Market Value": "$2,687,534.64",
-      "Name": "SILICOM LTD",
-      "Shares Held": "59,249",
-      "Ticker": "SILC",
-      "Weight": "2.17%"
+      "Weight": "4.77%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M6191J100",
-      "Market Value": "$2,433,570.53",
+      "Market Value": "$2,618,968.77",
       "Name": "JFROG LTD",
       "Shares Held": "21,863",
       "Ticker": "FROG",
-      "Weight": "1.96%"
+      "Weight": "2.09%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6221689",
-      "Market Value": "$2,369,762.28",
-      "Name": "QUALITAU LTD",
-      "Shares Held": "24,481",
-      "Ticker": "QLTU",
-      "Weight": "1.91%"
+      "Identifier": "M84116108",
+      "Market Value": "$2,526,969.85",
+      "Name": "SILICOM LTD",
+      "Shares Held": "59,249",
+      "Ticker": "SILC",
+      "Weight": "2.01%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M81873107",
-      "Market Value": "$2,371,904.05",
+      "Market Value": "$2,482,198.45",
       "Name": "RADWARE LTD",
       "Shares Held": "57,445",
       "Ticker": "RDWR",
-      "Weight": "1.91%"
+      "Weight": "1.98%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "6335825",
-      "Market Value": "$2,301,023.92",
+      "Market Value": "$2,400,718.48",
       "Name": "AFCON HOLDINGS LTD",
       "Shares Held": "12,592",
       "Ticker": "AFHL",
-      "Weight": "1.86%"
+      "Weight": "1.91%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M22465104",
-      "Market Value": "$2,285,599.68",
-      "Name": "CHECK POINT SOFTWARE TECH",
-      "Shares Held": "12,852",
-      "Ticker": "CHKP",
-      "Weight": "1.84%"
+      "Identifier": "6221689",
+      "Market Value": "$2,389,232.14",
+      "Name": "QUALITAU LTD",
+      "Shares Held": "24,481",
+      "Ticker": "QLTU",
+      "Weight": "1.90%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M8216R109",
-      "Market Value": "$2,244,885.27",
+      "Market Value": "$2,363,491.12",
       "Name": "RISKIFIED LTD-A",
       "Shares Held": "215,647",
       "Ticker": "RSKD",
-      "Weight": "1.81%"
+      "Weight": "1.88%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "M22465104",
+      "Market Value": "$2,332,123.92",
+      "Name": "CHECK POINT SOFTWARE TECH",
+      "Shares Held": "12,852",
+      "Ticker": "CHKP",
+      "Weight": "1.86%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "B23WQK8",
-      "Market Value": "$2,235,497.99",
+      "Market Value": "$2,298,595.82",
       "Name": "CELLCOM ISRAEL LTD",
       "Shares Held": "202,349",
       "Ticker": "CEL",
-      "Weight": "1.80%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "6432403",
-      "Market Value": "$2,225,421.21",
-      "Name": "COMPUGEN LTD",
-      "Shares Held": "935,444",
-      "Ticker": "CGEN",
-      "Weight": "1.80%"
+      "Weight": "1.83%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "B054MX3",
-      "Market Value": "$2,187,964.64",
+      "Market Value": "$2,297,925.08",
       "Name": "P.C.B TECHNOLOGIES LTD",
       "Shares Held": "483,981",
       "Ticker": "PCBT",
-      "Weight": "1.77%"
+      "Weight": "1.83%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "BRQQ0K0",
-      "Market Value": "$2,193,588.02",
-      "Name": "RP OPTICAL LAB LTD",
-      "Shares Held": "190,770",
-      "Ticker": "RPOL",
+      "Identifier": "6747754",
+      "Market Value": "$2,227,841.52",
+      "Name": "MATRIX IT LTD",
+      "Shares Held": "58,615",
+      "Ticker": "MTRX",
       "Weight": "1.77%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M15342104",
-      "Market Value": "$2,154,944.75",
+      "Market Value": "$2,192,219.47",
       "Name": "AUDIOCODES LTD",
       "Shares Held": "232,967",
       "Ticker": "AUDC",
-      "Weight": "1.74%"
+      "Weight": "1.75%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6747754",
-      "Market Value": "$2,137,247.95",
-      "Name": "MATRIX IT LTD",
-      "Shares Held": "58,615",
-      "Ticker": "MTRX",
+      "Identifier": "6432403",
+      "Market Value": "$2,153,632.97",
+      "Name": "COMPUGEN LTD",
+      "Shares Held": "935,444",
+      "Ticker": "CGEN",
       "Weight": "1.72%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M81865111",
-      "Market Value": "$2,136,175.44",
-      "Name": "RADCOM LTD",
-      "Shares Held": "186,078",
-      "Ticker": "RDCM",
+      "Identifier": "BRQQ0K0",
+      "Market Value": "$2,163,555.00",
+      "Name": "RP OPTICAL LAB LTD",
+      "Shares Held": "190,770",
+      "Ticker": "RPOL",
       "Weight": "1.72%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "B5MN8M9",
-      "Market Value": "$2,092,335.33",
-      "Name": "ALLOT LTD",
-      "Shares Held": "217,647",
-      "Ticker": "ALLT",
-      "Weight": "1.69%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "6267230",
-      "Market Value": "$2,081,886.07",
-      "Name": "HILAN LTD",
-      "Shares Held": "26,190",
-      "Ticker": "HLAN",
-      "Weight": "1.68%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BG1YKN5",
-      "Market Value": "$2,065,167.05",
+      "Market Value": "$2,137,227.42",
       "Name": "FATTAL HOLDINGS 1998 LTD",
       "Shares Held": "9,656",
       "Ticker": "FTAL",
-      "Weight": "1.67%"
+      "Weight": "1.70%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "6267230",
+      "Market Value": "$2,132,159.57",
+      "Name": "HILAN LTD",
+      "Shares Held": "26,190",
+      "Ticker": "HLAN",
+      "Weight": "1.70%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "6987709",
-      "Market Value": "$2,073,580.27",
+      "Market Value": "$2,132,198.80",
       "Name": "ONE SOFTWARE TECHNOLOGIES LT",
       "Shares Held": "86,273",
       "Ticker": "ONE",
-      "Weight": "1.67%"
+      "Weight": "1.70%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "B0H5D20",
-      "Market Value": "$2,057,221.21",
-      "Name": "TAT TECHNOLOGIES LTD",
-      "Shares Held": "50,698",
-      "Ticker": "TATTF",
+      "Identifier": "M81865111",
+      "Market Value": "$2,082,212.82",
+      "Name": "RADCOM LTD",
+      "Shares Held": "186,078",
+      "Ticker": "RDCM",
       "Weight": "1.66%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "6051875",
-      "Market Value": "$2,040,679.02",
+      "Market Value": "$2,067,137.89",
       "Name": "ASHOT -ASHKELON INDUSTRIES",
       "Shares Held": "132,234",
       "Ticker": "ASHO",
@@ -202,116 +184,116 @@
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M7516K103",
-      "Market Value": "$2,045,500.62",
-      "Name": "NOVA LTD",
-      "Shares Held": "6,387",
-      "Ticker": "NVMI",
+      "Identifier": "6253433",
+      "Market Value": "$2,065,677.70",
+      "Name": "DANEL (ADIR YEOSHUA) LTD",
+      "Shares Held": "15,134",
+      "Ticker": "DANE",
       "Weight": "1.65%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6253433",
-      "Market Value": "$2,021,377.59",
-      "Name": "DANEL (ADIR YEOSHUA) LTD",
-      "Shares Held": "15,134",
-      "Ticker": "DANE",
-      "Weight": "1.63%"
+      "Identifier": "6374420",
+      "Market Value": "$2,070,186.76",
+      "Name": "PARTNER COMMUNICATIONS CO",
+      "Shares Held": "183,032",
+      "Ticker": "PTNR",
+      "Weight": "1.65%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M40527109",
-      "Market Value": "$2,004,209.94",
-      "Name": "ENTERA BIO LTD",
-      "Shares Held": "566,161",
-      "Ticker": "ENTX",
+      "Identifier": "B0H5D20",
+      "Market Value": "$2,074,570.64",
+      "Name": "TAT TECHNOLOGIES LTD",
+      "Shares Held": "50,698",
+      "Ticker": "TATTF",
+      "Weight": "1.65%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "M8T80P204",
+      "Market Value": "$2,062,816.05",
+      "Name": "NEXXEN INTERNATIONAL LTD",
+      "Shares Held": "208,155",
+      "Ticker": "NEXN",
+      "Weight": "1.64%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "M7516K103",
+      "Market Value": "$2,063,639.70",
+      "Name": "NOVA LTD",
+      "Shares Held": "6,387",
+      "Ticker": "NVMI",
+      "Weight": "1.64%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "B5MN8M9",
+      "Market Value": "$2,034,738.77",
+      "Name": "ALLOT LTD",
+      "Shares Held": "217,647",
+      "Ticker": "ALLT",
       "Weight": "1.62%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6374420",
-      "Market Value": "$1,990,519.73",
-      "Name": "PARTNER COMMUNICATIONS CO",
-      "Shares Held": "183,032",
-      "Ticker": "PTNR",
+      "Identifier": "6103936",
+      "Market Value": "$2,019,570.75",
+      "Name": "BET SHEMESH ENGINES HOLDINGS",
+      "Shares Held": "8,197",
+      "Ticker": "BSEN",
       "Weight": "1.61%"
     },
     {
       "Asset Category": "Equity",
+      "Identifier": "6468226",
+      "Market Value": "$2,003,516.96",
+      "Name": "ISROTEL LTD",
+      "Shares Held": "46,923",
+      "Ticker": "ISRO",
+      "Weight": "1.60%"
+    },
+    {
+      "Asset Category": "Equity",
       "Identifier": "B0L2CR5",
-      "Market Value": "$1,987,793.69",
+      "Market Value": "$2,010,334.23",
       "Name": "KAMADA LTD",
-      "Shares Held": "216,804",
+      "Shares Held": "223,234",
       "Ticker": "KMDA",
       "Weight": "1.60%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BMXT7N9",
-      "Market Value": "$1,957,809.34",
+      "Market Value": "$2,010,088.46",
       "Name": "NAYAX LTD",
       "Shares Held": "38,149",
       "Ticker": "NYAX",
-      "Weight": "1.58%"
+      "Weight": "1.60%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6468226",
-      "Market Value": "$1,939,536.06",
-      "Name": "ISROTEL LTD",
-      "Shares Held": "46,923",
-      "Ticker": "ISRO",
-      "Weight": "1.57%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "M8T80P204",
-      "Market Value": "$1,949,371.58",
-      "Name": "NEXXEN INTERNATIONAL LTD",
-      "Shares Held": "208,155",
-      "Ticker": "NEXN",
+      "Identifier": "6098032",
+      "Market Value": "$1,975,066.61",
+      "Name": "BEZEQ THE ISRAELI TELECOM CO",
+      "Shares Held": "883,405",
+      "Ticker": "BEZQ",
       "Weight": "1.57%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "6878977",
-      "Market Value": "$1,943,462.02",
+      "Market Value": "$1,957,251.18",
       "Name": "TELSYS LTD",
       "Shares Held": "18,611",
       "Ticker": "TLSY",
-      "Weight": "1.57%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "M96088105",
-      "Market Value": "$1,945,416.91",
-      "Name": "UROGEN PHARMA LTD",
-      "Shares Held": "65,657",
-      "Ticker": "URGN",
-      "Weight": "1.57%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "6103936",
-      "Market Value": "$1,921,045.92",
-      "Name": "BET SHEMESH ENGINES HOLDINGS",
-      "Shares Held": "8,197",
-      "Ticker": "BSEN",
-      "Weight": "1.55%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "M68830112",
-      "Market Value": "$1,908,836.16",
-      "Name": "MEDIWOUND LTD",
-      "Shares Held": "133,672",
-      "Ticker": "MDWD",
-      "Weight": "1.54%"
+      "Weight": "1.56%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BNNFCW8",
-      "Market Value": "$1,909,830.88",
+      "Market Value": "$1,935,580.24",
       "Name": "SOFWAVE MEDICAL LTD",
       "Shares Held": "161,008",
       "Ticker": "SOFW",
@@ -319,179 +301,197 @@
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6098032",
-      "Market Value": "$1,897,927.38",
-      "Name": "BEZEQ THE ISRAELI TELECOM CO",
-      "Shares Held": "883,405",
-      "Ticker": "BEZQ",
+      "Identifier": "M40527109",
+      "Market Value": "$1,919,285.79",
+      "Name": "ENTERA BIO LTD",
+      "Shares Held": "566,161",
+      "Ticker": "ENTX",
       "Weight": "1.53%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6308913",
-      "Market Value": "$1,885,148.14",
-      "Name": "ELBIT SYSTEMS LTD",
-      "Shares Held": "2,597",
-      "Ticker": "ESLT",
+      "Identifier": "6049740",
+      "Market Value": "$1,908,582.95",
+      "Name": "ARYT INDUSTRIES LTD",
+      "Shares Held": "502,555",
+      "Ticker": "ARYT",
       "Weight": "1.52%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M78673114",
-      "Market Value": "$1,869,757.89",
-      "Name": "PERION NETWORK LTD",
-      "Shares Held": "165,319",
-      "Ticker": "PERI",
+      "Identifier": "72815L107",
+      "Market Value": "$1,914,472.56",
+      "Name": "PLAYTIKA HOLDING CORP",
+      "Shares Held": "892,528",
+      "Ticker": "PLTK",
+      "Weight": "1.52%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "6308913",
+      "Market Value": "$1,899,003.26",
+      "Name": "ELBIT SYSTEMS LTD",
+      "Shares Held": "2,597",
+      "Ticker": "ESLT",
       "Weight": "1.51%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M9607U115",
-      "Market Value": "$1,823,546.88",
-      "Name": "VALENS SEMICONDUCTOR LTD",
-      "Shares Held": "1,266,352",
-      "Ticker": "VLN",
-      "Weight": "1.47%"
+      "Identifier": "M96088105",
+      "Market Value": "$1,880,416.48",
+      "Name": "UROGEN PHARMA LTD",
+      "Shares Held": "65,657",
+      "Ticker": "URGN",
+      "Weight": "1.50%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M20791105",
-      "Market Value": "$1,782,955.44",
-      "Name": "CAMTEK LTD",
-      "Shares Held": "18,619",
-      "Ticker": "CAMT",
-      "Weight": "1.44%"
+      "Identifier": "M68830112",
+      "Market Value": "$1,870,071.28",
+      "Name": "MEDIWOUND LTD",
+      "Shares Held": "133,672",
+      "Ticker": "MDWD",
+      "Weight": "1.49%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M6158M104",
-      "Market Value": "$1,771,920.37",
-      "Name": "ITURAN LOCATION AND CONTROL",
-      "Shares Held": "35,717",
-      "Ticker": "ITRN",
-      "Weight": "1.43%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "M8769Q102",
-      "Market Value": "$1,768,034.71",
-      "Name": "TEVA PHARMACEUTICAL IND LTD",
-      "Shares Held": "45,253",
-      "Ticker": "TEVJF",
-      "Weight": "1.43%"
+      "Identifier": "M78673114",
+      "Market Value": "$1,873,064.27",
+      "Name": "PERION NETWORK LTD",
+      "Shares Held": "165,319",
+      "Ticker": "PERI",
+      "Weight": "1.49%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M2197Q107",
-      "Market Value": "$1,762,001.22",
+      "Market Value": "$1,827,429.59",
       "Name": "CELLEBRITE DI LTD",
       "Shares Held": "152,159",
       "Ticker": "CLBT",
-      "Weight": "1.42%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "72815L107",
-      "Market Value": "$1,749,354.88",
-      "Name": "PLAYTIKA HOLDING CORP",
-      "Shares Held": "892,528",
-      "Ticker": "PLTK",
-      "Weight": "1.41%"
+      "Weight": "1.46%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M84137104",
-      "Market Value": "$1,744,412.34",
+      "Market Value": "$1,821,846.18",
       "Name": "SIMILARWEB LTD",
       "Shares Held": "215,094",
       "Ticker": "SMWB",
-      "Weight": "1.41%"
+      "Weight": "1.45%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "M6158M104",
+      "Market Value": "$1,810,137.56",
+      "Name": "ITURAN LOCATION AND CONTROL",
+      "Shares Held": "35,717",
+      "Ticker": "ITRN",
+      "Weight": "1.44%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "M20791105",
+      "Market Value": "$1,787,051.62",
+      "Name": "CAMTEK LTD",
+      "Shares Held": "18,619",
+      "Ticker": "CAMT",
+      "Weight": "1.42%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BPJGWS5",
-      "Market Value": "$1,717,422.95",
+      "Market Value": "$1,777,762.85",
       "Name": "HIPER GLOBAL LTD",
-      "Shares Held": "168,868",
+      "Shares Held": "171,746",
       "Ticker": "HIPR",
-      "Weight": "1.39%"
+      "Weight": "1.42%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "6049740",
-      "Market Value": "$1,687,982.60",
-      "Name": "ARYT INDUSTRIES LTD",
-      "Shares Held": "502,555",
-      "Ticker": "ARYT",
-      "Weight": "1.36%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "10501L106",
-      "Market Value": "$1,668,741.88",
-      "Name": "BRAINSWAY LTD-ADR",
-      "Shares Held": "168,901",
-      "Ticker": "BWAY",
-      "Weight": "1.35%"
+      "Identifier": "M8769Q102",
+      "Market Value": "$1,779,347.96",
+      "Name": "TEVA PHARMACEUTICAL IND LTD",
+      "Shares Held": "45,253",
+      "Ticker": "TEVJF",
+      "Weight": "1.42%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M25133105",
-      "Market Value": "$1,676,851.80",
+      "Market Value": "$1,732,746.86",
       "Name": "COGNYTE SOFTWARE LTD",
       "Shares Held": "214,981",
       "Ticker": "CGNT",
-      "Weight": "1.35%"
+      "Weight": "1.38%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "M5425M103",
-      "Market Value": "$1,669,450.87",
-      "Name": "INMODE LTD",
-      "Shares Held": "133,663",
-      "Ticker": "INMD",
+      "Identifier": "M9607U115",
+      "Market Value": "$1,734,902.24",
+      "Name": "VALENS SEMICONDUCTOR LTD",
+      "Shares Held": "1,266,352",
+      "Ticker": "VLN",
+      "Weight": "1.38%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "653656108",
+      "Market Value": "$1,691,800.80",
+      "Name": "NICE LTD - SPON ADR",
+      "Shares Held": "18,960",
+      "Ticker": "NICE",
       "Weight": "1.35%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "BW5TWW1",
-      "Market Value": "$1,665,985.99",
+      "Market Value": "$1,698,003.89",
       "Name": "SMART SHOOTER LTD",
       "Shares Held": "339,856",
       "Ticker": "SMSH",
-      "Weight": "1.34%"
+      "Weight": "1.35%"
     },
     {
       "Asset Category": "Equity",
-      "Identifier": "653656108",
-      "Market Value": "$1,650,657.60",
-      "Name": "NICE LTD - SPON ADR",
-      "Shares Held": "18,960",
-      "Ticker": "NICE",
+      "Identifier": "M5425M103",
+      "Market Value": "$1,673,460.76",
+      "Name": "INMODE LTD",
+      "Shares Held": "133,663",
+      "Ticker": "INMD",
       "Weight": "1.33%"
     },
     {
       "Asset Category": "Equity",
+      "Identifier": "10501L106",
+      "Market Value": "$1,621,449.60",
+      "Name": "BRAINSWAY LTD-ADR",
+      "Shares Held": "168,901",
+      "Ticker": "BWAY",
+      "Weight": "1.29%"
+    },
+    {
+      "Asset Category": "Equity",
       "Identifier": "M4R82T106",
-      "Market Value": "$1,638,753.90",
+      "Market Value": "$1,619,167.20",
       "Name": "FIVERR INTERNATIONAL LTD",
       "Shares Held": "217,630",
       "Ticker": "FVRR",
-      "Weight": "1.32%"
+      "Weight": "1.29%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M0740A108",
-      "Market Value": "$1,627,517.12",
+      "Market Value": "$1,595,737.60",
       "Name": "ALPHA TAU MEDICAL LTD",
       "Shares Held": "135,232",
       "Ticker": "DRTS",
-      "Weight": "1.31%"
+      "Weight": "1.27%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M87915274",
-      "Market Value": "$1,559,950.34",
+      "Market Value": "$1,577,748.77",
       "Name": "TOWER SEMICONDUCTOR LTD",
       "Shares Held": "12,623",
       "Ticker": "TSEM",
@@ -500,25 +500,16 @@
     {
       "Asset Category": "Equity",
       "Identifier": "60741F104",
-      "Market Value": "$1,494,260.19",
+      "Market Value": "$1,501,325.25",
       "Name": "MOBILEYE GLOBAL INC-A",
       "Shares Held": "353,253",
       "Ticker": "MBLY",
-      "Weight": "1.21%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "BQ5J6B6",
-      "Market Value": "$1,472,114.00",
-      "Name": "PAGAYA TECHNOLOGIES LTD -A",
-      "Shares Held": "99,400",
-      "Ticker": "PGY",
-      "Weight": "1.19%"
+      "Weight": "1.20%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M98068105",
-      "Market Value": "$1,478,690.25",
+      "Market Value": "$1,497,705.00",
       "Name": "WIX.COM LTD",
       "Shares Held": "23,475",
       "Ticker": "WIX",
@@ -526,21 +517,39 @@
     },
     {
       "Asset Category": "Equity",
+      "Identifier": "BQ5J6B6",
+      "Market Value": "$1,481,060.00",
+      "Name": "PAGAYA TECHNOLOGIES LTD -A",
+      "Shares Held": "99,400",
+      "Ticker": "PGY",
+      "Weight": "1.18%"
+    },
+    {
+      "Asset Category": "Equity",
       "Identifier": "G32089107",
-      "Market Value": "$1,426,701.60",
+      "Market Value": "$1,460,974.32",
       "Name": "ETORO GROUP LTD-A",
       "Shares Held": "79,704",
       "Ticker": "ETOR",
-      "Weight": "1.15%"
+      "Weight": "1.16%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M85548101",
-      "Market Value": "$1,386,979.68",
+      "Market Value": "$1,434,517.29",
       "Name": "STRATASYS LTD",
       "Shares Held": "279,633",
       "Ticker": "SSYS",
-      "Weight": "1.12%"
+      "Weight": "1.14%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "M8744T106",
+      "Market Value": "$1,382,307.15",
+      "Name": "TABOOLA.COM LTD",
+      "Shares Held": "687,715",
+      "Ticker": "TBLA",
+      "Weight": "1.10%"
     },
     {
       "Asset Category": "Equity",
@@ -549,43 +558,34 @@
       "Name": "GILAT SATELLITE NETWORKS LTD",
       "Shares Held": "268,509",
       "Ticker": "GILT",
-      "Weight": "1.11%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "M8744T106",
-      "Market Value": "$1,361,675.70",
-      "Name": "TABOOLA.COM LTD",
-      "Shares Held": "687,715",
-      "Ticker": "TBLA",
-      "Weight": "1.10%"
+      "Weight": "1.09%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M7S64H106",
-      "Market Value": "$1,323,120.54",
+      "Market Value": "$1,336,621.77",
       "Name": "MONDAY.COM LTD",
       "Shares Held": "19,567",
       "Ticker": "MNDY",
-      "Weight": "1.07%"
+      "Weight": "1.06%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M7518J104",
-      "Market Value": "$1,197,810.90",
+      "Market Value": "$1,165,271.25",
       "Name": "ODDITY TECH LTD-CL A",
       "Shares Held": "87,945",
       "Ticker": "ODD",
-      "Weight": "0.97%"
+      "Weight": "0.93%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "6458744",
-      "Market Value": "$472,399.94",
+      "Market Value": "$415,456.64",
       "Name": "ISSTA LTD",
-      "Shares Held": "16,230",
+      "Shares Held": "14,290",
       "Ticker": "ISTA",
-      "Weight": "0.38%"
+      "Weight": "0.33%"
     },
     {
       "Asset Category": "Cash & Equivalents",
@@ -599,16 +599,16 @@
     {
       "Asset Category": "Equity",
       "Identifier": "BSWT6L3",
-      "Market Value": "$96,071.17",
+      "Market Value": "$61,066.68",
       "Name": "TSG ADVANCED IT SYSTEMS LTD",
-      "Shares Held": "1,378",
+      "Shares Held": "895",
       "Ticker": "TSG",
-      "Weight": "0.08%"
+      "Weight": "0.05%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "6047636",
-      "Market Value": "$37.25",
+      "Market Value": "$38.52",
       "Name": "MALAM-TEAM TECHNOLOGIES LTD",
       "Shares Held": "1",
       "Ticker": "MLTT",

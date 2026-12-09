@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 07 2026",
+  "asOfDate": "Dec 08 2026",
   "aum": "$1,675 Million",
   "aumValue": 1675000000,
   "category": "Thematic Equity",
-  "closePrice": "$133.97",
-  "closePriceValue": 133.97,
+  "closePrice": "$135.79",
+  "closePriceValue": 135.79,
   "dataFile": "funds/ARKW/meta.json",
   "distributions": {
     "dividend": "$2.3520",
@@ -44,9 +44,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkw",
-  "generatedAt": "2026-12-08T14:20:50Z",
+  "generatedAt": "2026-12-09T16:35:36Z",
   "history": {
-    "asOfDate": "Dec 07 2026",
+    "asOfDate": "Dec 08 2026",
     "headers": [
       "Date",
       "NAV",
@@ -61,7 +61,7 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3065
+    "totalRows": 3066
   },
   "holdings": {
     "asOfDate": "Oct 06 2026",
@@ -97,8 +97,8 @@
     "cagr5y": -0.45,
     "cagr10y": 21.92,
     "siAnn": 20.13,
-    "dividendYield": 1.76,
-    "dividendYieldText": "1.76%",
+    "dividendYield": 1.73,
+    "dividendYieldText": "1.73%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
@@ -106,10 +106,10 @@
     "performanceAsOf": "2026-10-31"
   },
   "name": "ARK Next Generation Technology ETF",
-  "nav": "$134.11",
-  "navValue": 134.11,
-  "premiumDiscount": "-0.1044%",
-  "premiumDiscountValue": -0.1044,
+  "nav": "$135.95",
+  "navValue": 135.95,
+  "premiumDiscount": "-0.1177%",
+  "premiumDiscountValue": -0.1177,
   "returns": {
     "monthEnd": {
       "asOfDate": "Oct 31 2026",
@@ -159,10 +159,10 @@
   "terValue": 0.76,
   "ticker": "ARKW",
   "yields": {
-    "dividendYield": 1.76,
+    "dividendYield": 1.73,
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Yahoo Finance trailing 12-month distributions / market price",
-    "dividendYieldText": "1.76%",
+    "dividendYieldText": "1.73%",
     "secYield": null,
     "secYieldKind": "not published by ARK for this fund",
     "secYieldText": null
