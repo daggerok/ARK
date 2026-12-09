@@ -294,7 +294,7 @@ describe('controls', () => {
     expect(resolveControls(file, {}, {}, {})).toEqual(Object.fromEntries(Object.entries(file).map(([k, v]) => [k, String(v)])));
     const config = readConfig(resolveControls(file));
     expect(config).toMatchObject({ tickers: [], maxFetches: 0, requestSleepSeconds: 1.5, concurrency: 2, maxRetries: 2, historyRange: 'max', edgarFallback: true, secUa: DEFAULT_SEC_UA });
-    expect(file.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(file.SEC_UA).toBe('');
     expect(DEFAULT_SEC_UA).toBe(file.SEC_UA);
     for (const v of ['auto', 'true', 'false', 'AUTO', 'True', 'FALSE']) expect(resolveControls({ USE_SYSTEM_CA: v }).USE_SYSTEM_CA).toBe(v.toLowerCase());
     expect(file.USE_SYSTEM_CA).toBe('auto');
@@ -1358,7 +1358,7 @@ describe('network', () => {
     const plain = createRequestClients(quietConfig(), { fetchImpl: async (_input, init) => { seen.push(new Headers(init?.headers).get('user-agent') ?? ''); return new Response('ok', { status: 200 }); } });
     await plain.ark('https://www.ark-funds.com/funds/arkk');
     expect(seen).toEqual([ISSUER_USER_AGENT]);
-    expect(ISSUER_USER_AGENT).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(ISSUER_USER_AGENT).toBe('daggerok ETF feed');
     expect(ISSUER_USER_AGENT).not.toMatch(/https?:\/\//); // a URL in the UA is answered with HTTP 403 by ark-funds.com
   });
 
