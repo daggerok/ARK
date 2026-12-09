@@ -1266,6 +1266,70 @@ describe('pipeline 4', () => {
   });
 });
 
+describe('pipeline 5', () => {
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const epoch = (date: string): number => Math.floor(Date.parse(`${date}T00:00:00Z`) / 1000);
+    const days = (from: string, count: number): string[] => Array.from({ length: count }, (_, index) => new Date((epoch(from) + index * 86_400) * 1000).toISOString().slice(0, 10));
+    // one close per day in every answer (50 + 0.01 per day since Sep 1), so a joined answer agrees with the published days
+    const chart = (dates: string[]): string => {
+      const close = dates.map((date) => Math.round((50 + (epoch(date) - epoch('2026-09-01')) / 86_400 * 0.01) * 100) / 100);
+      return JSON.stringify({ chart: { result: [{ timestamp: dates.map(epoch), indicators: { quote: [{ close, volume: close.map(() => 1000) }], adjclose: [{ adjclose: close }] }, events: {}, meta: { regularMarketPrice: close[close.length - 1], firstTradeDate: epoch('2026-08-29') } }], error: null } });
+    };
+    // a fund launched 30 days ago without issuer NAV history yet: its published history is the Yahoo one, the rest comes from ARK
+    const detailsView = (overviewSample as { detailsView: string }).detailsView.replace('10/31/2014', '8/29/2026');
+    let overview: unknown = { ...(overviewSample as object), detailsView };
+    let first = days('2026-09-01', 12);
+    let retry: string[] | null = null;
+    const chartUrls: string[] = [];
+    const base = clientsFor({});
+    const clients = () => ({
+      ...clientsFor({ overview, history: { chartData: [] } }),
+      yahoo: async (url: string) => {
+        if (url.includes('includePrePost=false')) return base.yahoo(url);
+        chartUrls.push(url);
+        return respondWith(chart(url.includes('period1=0&') ? first : retry ?? first), url);
+      },
+    });
+    const warned: string[] = [];
+    const root = await mkdtemp(join(tmpdir(), 'ark-test-'));
+    const runOnce = () => main([], { TICKERS: 'ARKK', EDGAR_FALLBACK: '0', REQUEST_SLEEP: '0' }, { apiRoot: root, clients: clients(), referenceDate: REF, onNote: () => undefined, onWarn: (line: string) => warned.push(line) });
+    const pages = async (): Promise<Record<string, string>> => {
+      const dir = join(root, 'funds', 'ARKK', 'history');
+      const out: Record<string, string> = {};
+      for (const name of (await readdir(dir)).sort()) out[name] = await readFile(join(dir, name), 'utf8');
+      return out;
+    };
+    try {
+      await runOnce();
+      expect((await metaOf(root)).history.totalRows).toBe(12);
+      const published = await pages();
+      const meta = await readFile(join(root, 'funds', 'ARKK', 'meta.json'), 'utf8');
+
+      // no overlap twice (Yahoo serves one bar of Sep 25, 13 days after Sep 12): the history stays byte for byte, the new net assets are published, not failed
+      first = ['2026-09-25'];
+      overview = { ...(overviewSample as object), detailsView: detailsView.replace('$5,562 Million', '$6,000 Million') };
+      chartUrls.length = 0;
+      await runOnce();
+      expect(await pages()).toEqual(published);
+      expect(await readFile(join(root, 'funds', 'ARKK', 'meta.json'), 'utf8')).not.toBe(meta);
+      expect((await metaOf(root)).aum).toContain('6,000');
+      expect(chartUrls.some((url) => url.includes(`period1=${epoch('2026-09-02')}&`))).toBe(true); // Sep 12 minus 10 days
+      expect(warned.filter((line) => line.startsWith('[ chart    ] ARKK:'))).toHaveLength(1);
+      expect(warned[warned.length - 1]).toContain('kept the published history');
+      expect(process.exitCode ?? 0).toBe(0);
+
+      // the request from Sep 2 overlaps the published days: joined, the history grows
+      retry = ['2026-09-11', '2026-09-12', '2026-09-25'];
+      await runOnce();
+      expect((await metaOf(root)).history.totalRows).toBe(13);
+      expect(warned[warned.length - 1]).toContain('joined it');
+      expect(process.exitCode ?? 0).toBe(0);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  });
+});
+
 describe('network', () => {
   test('pacing: lanes start apart on a fake clock and stay usable after a rejected request', async () => {
     let clock = 0;
