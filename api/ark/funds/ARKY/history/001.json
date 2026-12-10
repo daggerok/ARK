@@ -475,8 +475,14 @@
       "Market Price": "18.14",
       "NAV": "18.28",
       "Premium/Discount": "-0.7659%"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Market Price": "18.40",
+      "NAV": "18.57",
+      "Premium/Discount": "-0.9155%"
     }
   ],
   "ticker": "ARKY",
-  "totalRows": 78
+  "totalRows": 79
 }

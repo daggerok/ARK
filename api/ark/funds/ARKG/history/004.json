@@ -265,8 +265,14 @@
       "Market Price": "44.58",
       "NAV": "44.59",
       "Premium/Discount": "-0.0224%"
+    },
+    {
+      "Date": "Dec 09 2026",
+      "Market Price": "44.74",
+      "NAV": "44.76",
+      "Premium/Discount": "-0.0447%"
     }
   ],
   "ticker": "ARKG",
-  "totalRows": 3043
+  "totalRows": 3044
 }
