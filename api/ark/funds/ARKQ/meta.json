@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$1,743 Million",
-  "aumValue": 1743000000,
+  "aum": "$1,579 Million",
+  "aumValue": 1579000000,
   "category": "Thematic Equity",
   "closePrice": "$99.54",
   "closePriceValue": 99.54,
@@ -44,7 +44,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkq",
-  "generatedAt": "2026-12-09T16:35:28Z",
+  "generatedAt": "2026-12-10T04:05:27Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -88,22 +88,22 @@
   },
   "inceptionDate": "Sep 30 2014",
   "metrics": {
-    "ytd": -3.09,
-    "tr1y": -10.29,
-    "tr3y": 136.7,
-    "tr5y": 32.25,
-    "tr10y": 469.47,
-    "cagr3y": 33.27,
-    "cagr5y": 5.75,
-    "cagr10y": 19,
-    "siAnn": 15.93,
+    "ytd": -9.93,
+    "tr1y": -5.84,
+    "tr3y": 95.92,
+    "tr5y": 26.9,
+    "tr10y": 411.97,
+    "cagr3y": 25.13,
+    "cagr5y": 4.88,
+    "cagr10y": 17.74,
+    "siAnn": 15.12,
     "dividendYield": 0.31,
     "dividendYieldText": "0.31%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Autonomous Technology & Robotics ETF",
   "nav": "$99.61",
@@ -112,16 +112,16 @@
   "premiumDiscountValue": -0.0703,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -8.36,
-      "mo3": -3.41,
-      "sinceInception": 15.93,
-      "sinceInceptionCumulative": 497.04,
-      "yr1": -10.29,
-      "yr10": 19,
-      "yr3": 33.27,
-      "yr5": 5.75,
-      "ytd": -3.09
+      "asOfDate": "Nov 30 2026",
+      "mo1": -7.06,
+      "mo3": -15.76,
+      "sinceInception": 15.12,
+      "sinceInceptionCumulative": 454.87,
+      "yr1": -5.84,
+      "yr10": 17.74,
+      "yr3": 25.13,
+      "yr5": 4.88,
+      "ytd": -9.93
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

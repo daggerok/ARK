@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$1,675 Million",
-  "aumValue": 1675000000,
+  "aum": "$1,631 Million",
+  "aumValue": 1631000000,
   "category": "Thematic Equity",
   "closePrice": "$135.79",
   "closePriceValue": 135.79,
@@ -44,7 +44,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkw",
-  "generatedAt": "2026-12-09T16:35:36Z",
+  "generatedAt": "2026-12-10T04:05:37Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -88,22 +88,22 @@
   },
   "inceptionDate": "Sep 30 2014",
   "metrics": {
-    "ytd": -0.4,
-    "tr1y": -15.54,
-    "tr3y": 188.27,
-    "tr5y": -2.23,
-    "tr10y": 625.69,
-    "cagr3y": 42.32,
-    "cagr5y": -0.45,
-    "cagr10y": 21.92,
-    "siAnn": 20.13,
+    "ytd": -7.51,
+    "tr1y": -8.95,
+    "tr3y": 107.85,
+    "tr5y": 2.17,
+    "tr10y": 560.07,
+    "cagr3y": 27.62,
+    "cagr5y": 0.43,
+    "cagr10y": 20.77,
+    "siAnn": 19.26,
     "dividendYield": 1.73,
     "dividendYieldText": "1.73%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Next Generation Technology ETF",
   "nav": "$135.95",
@@ -112,16 +112,16 @@
   "premiumDiscountValue": -0.1177,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -8.34,
-      "mo3": 7.48,
-      "sinceInception": 20.13,
-      "sinceInceptionCumulative": 818.18,
-      "yr1": -15.54,
-      "yr10": 21.92,
-      "yr3": 42.32,
-      "yr5": -0.45,
-      "ytd": -0.4
+      "asOfDate": "Nov 30 2026",
+      "mo1": -7.14,
+      "mo3": -13.24,
+      "sinceInception": 19.26,
+      "sinceInceptionCumulative": 752.6,
+      "yr1": -8.95,
+      "yr10": 20.77,
+      "yr3": 27.62,
+      "yr5": 0.43,
+      "ytd": -7.51
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

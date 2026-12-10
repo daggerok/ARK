@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$2,244 Million",
-  "aumValue": 2244000000,
+  "aum": "$1,570 Million",
+  "aumValue": 1570000000,
   "category": "Defined Outcome",
   "closePrice": "$15.72",
   "closePriceValue": 15.72,
@@ -19,7 +19,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkb",
-  "generatedAt": "2026-12-09T16:35:00Z",
+  "generatedAt": "2026-12-10T04:05:00Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -60,22 +60,22 @@
   },
   "inceptionDate": "Jan 10 2024",
   "metrics": {
-    "ytd": -12.55,
-    "tr1y": -30.39,
+    "ytd": -33.61,
+    "tr1y": -36.39,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
     "cagr3y": null,
     "cagr5y": null,
     "cagr10y": null,
-    "siAnn": 19.74,
+    "siAnn": 8.3,
     "dividendYield": null,
     "dividendYieldText": null,
     "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK 21Shares Bitcoin ETF",
   "nav": "$15.79",
@@ -84,16 +84,16 @@
   "premiumDiscountValue": -0.4433,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -8.66,
-      "mo3": 21.42,
-      "sinceInception": 19.74,
-      "sinceInceptionCumulative": 65.87,
-      "yr1": -30.39,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -24.09,
+      "mo3": -26.58,
+      "sinceInception": 8.3,
+      "sinceInceptionCumulative": 25.91,
+      "yr1": -36.39,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -12.55
+      "ytd": -33.61
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

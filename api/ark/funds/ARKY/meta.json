@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$64.6 Million",
-  "aumValue": 64599999.99999999,
+  "aum": "$94.5 Million",
+  "aumValue": 94500000,
   "category": "Structured Income",
   "closePrice": "$18.14",
   "closePriceValue": 18.14,
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arky",
-  "generatedAt": "2026-12-09T16:35:45Z",
+  "generatedAt": "2026-12-10T04:05:45Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -89,7 +89,7 @@
     "secYield": 2.84,
     "secYieldText": "2.84%",
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Active Autocallable Income ETF",
   "nav": "$18.28",
@@ -98,11 +98,11 @@
   "premiumDiscountValue": -0.7659,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -2.98,
-      "mo3": null,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -4.66,
+      "mo3": -6.42,
       "sinceInception": null,
-      "sinceInceptionCumulative": -0.5,
+      "sinceInceptionCumulative": -5.14,
       "yr1": null,
       "yr10": null,
       "yr3": null,

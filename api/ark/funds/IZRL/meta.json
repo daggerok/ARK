@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$126.3 Million",
-  "aumValue": 126300000,
+  "aum": "$122.4 Million",
+  "aumValue": 122400000,
   "category": "Thematic Equity",
   "closePrice": "$27.62",
   "closePriceValue": 27.62,
@@ -40,7 +40,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/izrl",
-  "generatedAt": "2026-12-09T16:35:54Z",
+  "generatedAt": "2026-12-10T04:05:54Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -83,22 +83,22 @@
   },
   "inceptionDate": "Dec 05 2017",
   "metrics": {
-    "ytd": -8.06,
-    "tr1y": -3.59,
-    "tr3y": 77.99,
-    "tr5y": -8.36,
+    "ytd": -8.89,
+    "tr1y": -4.83,
+    "tr3y": 55.32,
+    "tr5y": -3.35,
     "tr10y": null,
-    "cagr3y": 21.19,
-    "cagr5y": -1.73,
+    "cagr3y": 15.81,
+    "cagr5y": -0.68,
     "cagr10y": null,
-    "siAnn": 4.56,
+    "siAnn": 4.41,
     "dividendYield": 2.81,
     "dividendYieldText": "2.81%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Israel Innovative Technology ETF",
   "nav": "$27.75",
@@ -107,16 +107,16 @@
   "premiumDiscountValue": -0.4685,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -5.04,
-      "mo3": -7.27,
-      "sinceInception": 4.56,
-      "sinceInceptionCumulative": 48.73,
-      "yr1": -3.59,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -0.9,
+      "mo3": -7.58,
+      "sinceInception": 4.41,
+      "sinceInceptionCumulative": 47.4,
+      "yr1": -4.83,
       "yr10": null,
-      "yr3": 21.19,
-      "yr5": -1.73,
-      "ytd": -8.06
+      "yr3": 15.81,
+      "yr5": -0.68,
+      "ytd": -8.89
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

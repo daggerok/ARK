@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$6,123 Million",
-  "aumValue": 6123000000,
+  "aum": "$5,837 Million",
+  "aumValue": 5837000000,
   "category": "Thematic Equity",
   "closePrice": "$70.98",
   "closePriceValue": 70.98,
@@ -48,7 +48,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkk",
-  "generatedAt": "2026-12-09T16:35:27Z",
+  "generatedAt": "2026-12-10T04:05:27Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -92,22 +92,22 @@
   },
   "inceptionDate": "Oct 31 2014",
   "metrics": {
-    "ytd": 5.01,
-    "tr1y": -9.08,
-    "tr3y": 130.57,
-    "tr5y": -32.72,
-    "tr10y": 337.36,
-    "cagr3y": 32.11,
-    "cagr5y": -7.62,
-    "cagr10y": 15.9,
-    "siAnn": 13.23,
+    "ytd": -7.08,
+    "tr1y": -10.15,
+    "tr3y": 55.08,
+    "tr5y": -31.8,
+    "tr10y": 282.93,
+    "cagr3y": 15.75,
+    "cagr5y": -7.37,
+    "cagr10y": 14.37,
+    "siAnn": 12,
     "dividendYield": null,
     "dividendYieldText": null,
     "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Innovation ETF",
   "nav": "$70.94",
@@ -116,16 +116,16 @@
   "premiumDiscountValue": 0.0564,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -9.28,
-      "mo3": 13.58,
-      "sinceInception": 13.23,
-      "sinceInceptionCumulative": 344.48,
-      "yr1": -9.08,
-      "yr10": 15.9,
-      "yr3": 32.11,
-      "yr5": -7.62,
-      "ytd": 5.01
+      "asOfDate": "Nov 30 2026",
+      "mo1": -11.5,
+      "mo3": -16.38,
+      "sinceInception": 12,
+      "sinceInceptionCumulative": 293.33,
+      "yr1": -10.15,
+      "yr10": 14.37,
+      "yr3": 15.75,
+      "yr5": -7.37,
+      "ytd": -7.08
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

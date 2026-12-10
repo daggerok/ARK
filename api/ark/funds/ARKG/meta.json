@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$2,211 Million",
-  "aumValue": 2211000000,
+  "aum": "$1,686 Million",
+  "aumValue": 1686000000,
   "category": "Thematic Equity",
   "closePrice": "$44.58",
   "closePriceValue": 44.58,
@@ -40,7 +40,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkg",
-  "generatedAt": "2026-12-09T16:35:19Z",
+  "generatedAt": "2026-12-10T04:05:18Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -84,22 +84,22 @@
   },
   "inceptionDate": "Oct 31 2014",
   "metrics": {
-    "ytd": 77.66,
-    "tr1y": 65.09,
-    "tr3y": 123.27,
-    "tr5y": -31.14,
-    "tr10y": 232.91,
-    "cagr3y": 30.7,
-    "cagr5y": -7.19,
-    "cagr10y": 12.78,
-    "siAnn": 8.89,
+    "ytd": 50.55,
+    "tr1y": 39.81,
+    "tr3y": 57.18,
+    "tr5y": -30.99,
+    "tr10y": 166.78,
+    "cagr3y": 16.27,
+    "cagr5y": -7.15,
+    "cagr10y": 10.31,
+    "siAnn": 7.35,
     "dividendYield": null,
     "dividendYieldText": null,
     "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Genomic Revolution ETF",
   "nav": "$44.59",
@@ -108,16 +108,16 @@
   "premiumDiscountValue": -0.0224,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -5.24,
-      "mo3": 33.21,
-      "sinceInception": 8.89,
-      "sinceInceptionCumulative": 177.92,
-      "yr1": 65.09,
-      "yr10": 12.78,
-      "yr3": 30.7,
-      "yr5": -7.19,
-      "ytd": 77.66
+      "asOfDate": "Nov 30 2026",
+      "mo1": -15.26,
+      "mo3": -7.82,
+      "sinceInception": 7.35,
+      "sinceInceptionCumulative": 135.51,
+      "yr1": 39.81,
+      "yr10": 10.31,
+      "yr3": 16.27,
+      "yr5": -7.15,
+      "ytd": 50.55
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$684.6 Million",
-  "aumValue": 684600000,
+  "aum": "$609.7 Million",
+  "aumValue": 609700000,
   "category": "Thematic Equity",
   "closePrice": "$27.30",
   "closePriceValue": 27.3,
@@ -19,7 +19,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkx",
-  "generatedAt": "2026-12-09T16:35:45Z",
+  "generatedAt": "2026-12-10T04:05:45Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -61,22 +61,22 @@
   },
   "inceptionDate": "Mar 30 2021",
   "metrics": {
-    "ytd": 3.06,
-    "tr1y": -4.8,
-    "tr3y": 131.31,
-    "tr5y": 48.16,
+    "ytd": -4.47,
+    "tr1y": 1.22,
+    "tr3y": 92.98,
+    "tr5y": 43.7,
     "tr10y": null,
-    "cagr3y": 32.25,
-    "cagr5y": 8.18,
+    "cagr3y": 24.5,
+    "cagr5y": 7.52,
     "cagr10y": null,
-    "siAnn": 7.41,
+    "siAnn": 5.88,
     "dividendYield": null,
     "dividendYieldText": null,
     "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Space & Defense Innovation ETF",
   "nav": "$27.33",
@@ -85,16 +85,16 @@
   "premiumDiscountValue": -0.1098,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -6.52,
-      "mo3": -2.59,
-      "sinceInception": 7.41,
-      "sinceInceptionCumulative": 49.14,
-      "yr1": -4.8,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -7.31,
+      "mo3": -14.68,
+      "sinceInception": 5.88,
+      "sinceInceptionCumulative": 38.25,
+      "yr1": 1.22,
       "yr10": null,
-      "yr3": 32.25,
-      "yr5": 8.18,
-      "ytd": 3.06
+      "yr3": 24.5,
+      "yr5": 7.52,
+      "ytd": -4.47
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

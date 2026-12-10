@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$55.8 Million",
-  "aumValue": 55800000,
+  "aum": "$50.7 Million",
+  "aumValue": 50700000,
   "category": "Thematic Equity",
   "closePrice": "$22.47",
   "closePriceValue": 22.47,
@@ -48,7 +48,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/prnt",
-  "generatedAt": "2026-12-09T16:35:54Z",
+  "generatedAt": "2026-12-10T04:05:54Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -91,22 +91,22 @@
   },
   "inceptionDate": "Jul 19 2016",
   "metrics": {
-    "ytd": 8.29,
-    "tr1y": 4.19,
-    "tr3y": 36.8,
-    "tr5y": -34.34,
-    "tr10y": 22.26,
-    "cagr3y": 11.01,
-    "cagr5y": -8.07,
-    "cagr10y": 2.03,
-    "siAnn": 2.31,
+    "ytd": 0.62,
+    "tr1y": 1.15,
+    "tr3y": 9.46,
+    "tr5y": -33.52,
+    "tr10y": 10.57,
+    "cagr3y": 3.06,
+    "cagr5y": -7.84,
+    "cagr10y": 1.01,
+    "siAnn": 1.57,
     "dividendYield": 0.78,
     "dividendYieldText": "0.78%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "The 3D Printing ETF",
   "nav": "$22.52",
@@ -115,16 +115,16 @@
   "premiumDiscountValue": -0.222,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -2.79,
-      "mo3": 1.23,
-      "sinceInception": 2.31,
-      "sinceInceptionCumulative": 26.54,
-      "yr1": 4.19,
-      "yr10": 2.03,
-      "yr3": 11.01,
-      "yr5": -8.07,
-      "ytd": 8.29
+      "asOfDate": "Nov 30 2026",
+      "mo1": -7.08,
+      "mo3": -12.34,
+      "sinceInception": 1.57,
+      "sinceInceptionCumulative": 17.58,
+      "yr1": 1.15,
+      "yr10": 1.01,
+      "yr3": 3.06,
+      "yr5": -7.84,
+      "ytd": 0.62
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

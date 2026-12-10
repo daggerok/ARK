@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$1.9 Million",
-  "aumValue": 1900000,
+  "aum": "$1.8 Million",
+  "aumValue": 1800000,
   "category": "Defined Outcome",
   "closePrice": "$17.73",
   "closePriceValue": 17.73,
@@ -24,7 +24,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkt",
-  "generatedAt": "2026-12-09T16:35:36Z",
+  "generatedAt": "2026-12-10T04:05:36Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -65,22 +65,22 @@
   },
   "inceptionDate": "Oct 01 2025",
   "metrics": {
-    "ytd": 0.39,
-    "tr1y": -8.76,
+    "ytd": -4.69,
+    "tr1y": -7.49,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
     "cagr3y": null,
     "cagr5y": null,
     "cagr10y": null,
-    "siAnn": -5.19,
+    "siAnn": -8.98,
     "dividendYield": 0.26,
     "dividendYieldText": "0.26%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK DIET Q4 Buffer ETF",
   "nav": "$17.77",
@@ -89,16 +89,16 @@
   "premiumDiscountValue": -0.2251,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -5.8,
-      "mo3": 3.56,
-      "sinceInception": -5.19,
-      "sinceInceptionCumulative": -5.62,
-      "yr1": -8.76,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -5.06,
+      "mo3": -9.53,
+      "sinceInception": -8.98,
+      "sinceInceptionCumulative": -10.4,
+      "yr1": -7.49,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": 0.39
+      "ytd": -4.69
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",

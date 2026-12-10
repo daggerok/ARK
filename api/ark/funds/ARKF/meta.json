@@ -1,7 +1,7 @@
 {
   "asOfDate": "Dec 08 2026",
-  "aum": "$727 Million",
-  "aumValue": 727000000,
+  "aum": "$778.1 Million",
+  "aumValue": 778100000,
   "category": "Thematic Equity",
   "closePrice": "$39.37",
   "closePriceValue": 39.37,
@@ -32,7 +32,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkf",
-  "generatedAt": "2026-12-09T16:35:09Z",
+  "generatedAt": "2026-12-10T04:05:09Z",
   "history": {
     "asOfDate": "Dec 08 2026",
     "headers": [
@@ -74,22 +74,22 @@
   },
   "inceptionDate": "Feb 04 2019",
   "metrics": {
-    "ytd": -11.53,
-    "tr1y": -25.33,
-    "tr3y": 134.1,
-    "tr5y": -20.77,
+    "ytd": -18.57,
+    "tr1y": -21.38,
+    "tr3y": 65.35,
+    "tr5y": -16.23,
     "tr10y": null,
-    "cagr3y": 32.78,
-    "cagr5y": -4.55,
+    "cagr3y": 18.25,
+    "cagr5y": -3.48,
     "cagr10y": null,
-    "siAnn": 10.39,
+    "siAnn": 9.11,
     "dividendYield": 0.11,
     "dividendYieldText": "0.11%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "official ARK Invest NAV total returns (fund performance API, month-end series)",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Blockchain & Fintech Innovation ETF",
   "nav": "$39.40",
@@ -98,16 +98,16 @@
   "premiumDiscountValue": -0.0761,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "mo1": -7.16,
-      "mo3": 6.45,
-      "sinceInception": 10.39,
-      "sinceInceptionCumulative": 114.97,
-      "yr1": -25.33,
+      "asOfDate": "Nov 30 2026",
+      "mo1": -7.96,
+      "mo3": -16.13,
+      "sinceInception": 9.11,
+      "sinceInceptionCumulative": 97.86,
+      "yr1": -21.38,
       "yr10": null,
-      "yr3": 32.78,
-      "yr5": -4.55,
-      "ytd": -11.53
+      "yr3": 18.25,
+      "yr5": -3.48,
+      "ytd": -18.57
     },
     "quarterEnd": {
       "asOfDate": "Sep 30 2026",
