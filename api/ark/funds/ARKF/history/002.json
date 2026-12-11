@@ -5851,8 +5851,14 @@
       "Market Price": "40.06",
       "NAV": "40.10",
       "Premium/Discount": "-0.0998%"
+    },
+    {
+      "Date": "Dec 10 2026",
+      "Market Price": "38.32",
+      "NAV": "38.38",
+      "Premium/Discount": "-0.1563%"
     }
   ],
   "ticker": "ARKF",
-  "totalRows": 1974
+  "totalRows": 1975
 }
