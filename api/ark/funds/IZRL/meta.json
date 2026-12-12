@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 10 2026",
+  "asOfDate": "Dec 11 2026",
   "aum": "$122.4 Million",
   "aumValue": 122400000,
   "category": "Thematic Equity",
-  "closePrice": "$26.57",
-  "closePriceValue": 26.57,
+  "closePrice": "$26.87",
+  "closePriceValue": 26.87,
   "dataFile": "funds/IZRL/meta.json",
   "distributions": {
     "dividend": "$0.7750",
@@ -40,9 +40,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/izrl",
-  "generatedAt": "2026-12-11T08:38:41Z",
+  "generatedAt": "2026-12-12T18:05:55Z",
   "history": {
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "headers": [
       "Date",
       "NAV",
@@ -56,7 +56,7 @@
       "history/003.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 2266
+    "totalRows": 2267
   },
   "holdings": {
     "asOfDate": "Dec 11 2026",
@@ -92,8 +92,8 @@
     "cagr5y": -0.68,
     "cagr10y": null,
     "siAnn": 4.41,
-    "dividendYield": 2.92,
-    "dividendYieldText": "2.92%",
+    "dividendYield": 2.88,
+    "dividendYieldText": "2.88%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
@@ -101,10 +101,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Israel Innovative Technology ETF",
-  "nav": "$26.81",
-  "navValue": 26.81,
-  "premiumDiscount": "-0.8952%",
-  "premiumDiscountValue": -0.8952,
+  "nav": "$27.05",
+  "navValue": 27.05,
+  "premiumDiscount": "-0.6654%",
+  "premiumDiscountValue": -0.6654,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -154,10 +154,10 @@
   "terValue": 0.49,
   "ticker": "IZRL",
   "yields": {
-    "dividendYield": 2.92,
+    "dividendYield": 2.88,
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Yahoo Finance trailing 12-month distributions / market price",
-    "dividendYieldText": "2.92%",
+    "dividendYieldText": "2.88%",
     "secYield": null,
     "secYieldKind": "not published by ARK for this fund",
     "secYieldText": null

@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 10 2026",
+  "asOfDate": "Dec 11 2026",
   "aum": "$1.9 Million",
   "aumValue": 1900000,
   "category": "Defined Outcome",
-  "closePrice": "$18.36",
-  "closePriceValue": 18.36,
+  "closePrice": "$18.38",
+  "closePriceValue": 18.38,
   "dataFile": "funds/ARKE/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arke",
-  "generatedAt": "2026-12-11T08:37:56Z",
+  "generatedAt": "2026-12-12T18:05:10Z",
   "history": {
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "headers": [
       "Date",
       "NAV",
@@ -33,7 +33,7 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 114
+    "totalRows": 115
   },
   "holdings": {
     "asOfDate": "Dec 11 2026",
@@ -78,10 +78,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK DIET Q3 Buffer ETF",
-  "nav": "$18.30",
-  "navValue": 18.3,
-  "premiumDiscount": "0.3279%",
-  "premiumDiscountValue": 0.3279,
+  "nav": "$18.41",
+  "navValue": 18.41,
+  "premiumDiscount": "-0.1630%",
+  "premiumDiscountValue": -0.163,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",

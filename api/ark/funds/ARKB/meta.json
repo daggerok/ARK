@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 10 2026",
+  "asOfDate": "Dec 11 2026",
   "aum": "$1,570 Million",
   "aumValue": 1570000000,
   "category": "Defined Outcome",
-  "closePrice": "$15.68",
-  "closePriceValue": 15.68,
+  "closePrice": "$15.40",
+  "closePriceValue": 15.4,
   "dataFile": "funds/ARKB/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkb",
-  "generatedAt": "2026-12-11T08:37:47Z",
+  "generatedAt": "2026-12-12T18:05:02Z",
   "history": {
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "headers": [
       "Date",
       "NAV",
@@ -33,7 +33,7 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 732
+    "totalRows": 733
   },
   "holdings": {
     "asOfDate": "Dec 11 2026",
@@ -78,10 +78,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK 21Shares Bitcoin ETF",
-  "nav": "$15.72",
-  "navValue": 15.72,
-  "premiumDiscount": "-0.2545%",
-  "premiumDiscountValue": -0.2545,
+  "nav": "$15.42",
+  "navValue": 15.42,
+  "premiumDiscount": "-0.1297%",
+  "premiumDiscountValue": -0.1297,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",

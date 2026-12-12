@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 10 2026",
+  "asOfDate": "Dec 11 2026",
   "aum": "$1,579 Million",
   "aumValue": 1579000000,
   "category": "Thematic Equity",
-  "closePrice": "$98.82",
-  "closePriceValue": 98.82,
+  "closePrice": "$99.87",
+  "closePriceValue": 99.87,
   "dataFile": "funds/ARKQ/meta.json",
   "distributions": {
     "dividend": "$0.3060",
@@ -44,9 +44,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkq",
-  "generatedAt": "2026-12-11T08:38:14Z",
+  "generatedAt": "2026-12-12T18:05:28Z",
   "history": {
-    "asOfDate": "Dec 10 2026",
+    "asOfDate": "Dec 11 2026",
     "headers": [
       "Date",
       "NAV",
@@ -61,7 +61,7 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3068
+    "totalRows": 3069
   },
   "holdings": {
     "asOfDate": "Dec 11 2026",
@@ -106,10 +106,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Autonomous Technology & Robotics ETF",
-  "nav": "$98.90",
-  "navValue": 98.9,
-  "premiumDiscount": "-0.0809%",
-  "premiumDiscountValue": -0.0809,
+  "nav": "$99.92",
+  "navValue": 99.92,
+  "premiumDiscount": "-0.0500%",
+  "premiumDiscountValue": -0.05,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
