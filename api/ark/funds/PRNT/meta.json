@@ -48,7 +48,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/prnt",
-  "generatedAt": "2026-12-12T18:05:56Z",
+  "generatedAt": "2026-12-14T22:18:17Z",
   "history": {
     "asOfDate": "Dec 11 2026",
     "headers": [
@@ -67,7 +67,7 @@
     "totalRows": 2616
   },
   "holdings": {
-    "asOfDate": "Dec 11 2026",
+    "asOfDate": "Dec 14 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -146,7 +146,7 @@
     "fundPage": "https://www.ark-funds.com/funds/prnt",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1005?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-11",
+    "holdingsAsOfDate": "2026-12-14",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/THE_3D_PRINTING_ETF_PRNT_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
