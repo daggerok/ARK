@@ -1314,7 +1314,7 @@ describe('pipeline 5', () => {
       expect(await readFile(join(root, 'funds', 'ARKK', 'meta.json'), 'utf8')).not.toBe(meta);
       expect((await metaOf(root)).aum).toContain('6,000');
       expect(chartUrls.some((url) => url.includes(`period1=${epoch('2026-09-02')}&`))).toBe(true); // Sep 12 minus 10 days
-      expect(warned.filter((line) => line.startsWith('[ chart    ] ARKK:'))).toHaveLength(1);
+      expect(warned.filter((line) => line.startsWith('[ chart     ] ARKK:'))).toHaveLength(1);
       expect(warned[warned.length - 1]).toContain('kept the published history');
       expect(process.exitCode ?? 0).toBe(0);
 
