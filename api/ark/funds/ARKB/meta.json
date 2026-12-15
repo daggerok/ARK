@@ -1,5 +1,5 @@
 {
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "aum": "$1,570 Million",
   "aumValue": 1570000000,
   "category": "Defined Outcome",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkb",
-  "generatedAt": "2026-12-14T22:17:23Z",
+  "generatedAt": "2026-12-15T07:23:24Z",
   "history": {
-    "asOfDate": "Dec 11 2026",
+    "asOfDate": "Dec 14 2026",
     "headers": [
       "Date",
       "NAV",
@@ -33,10 +33,10 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 733
+    "totalRows": 734
   },
   "holdings": {
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -78,10 +78,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK 21Shares Bitcoin ETF",
-  "nav": "$15.42",
-  "navValue": 15.42,
-  "premiumDiscount": "-0.1297%",
-  "premiumDiscountValue": -0.1297,
+  "nav": "$15.44",
+  "navValue": 15.44,
+  "premiumDiscount": "-0.2591%",
+  "premiumDiscountValue": -0.2591,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -115,7 +115,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arkb",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1010?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-14",
+    "holdingsAsOfDate": "2026-12-15",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_21SHARES_BITCOIN_ETF_ARKB_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",

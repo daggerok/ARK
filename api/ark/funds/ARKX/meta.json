@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "aum": "$609.7 Million",
   "aumValue": 609700000,
   "category": "Thematic Equity",
-  "closePrice": "$27.81",
-  "closePriceValue": 27.81,
+  "closePrice": "$27.69",
+  "closePriceValue": 27.69,
   "dataFile": "funds/ARKX/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkx",
-  "generatedAt": "2026-12-14T22:18:08Z",
+  "generatedAt": "2026-12-15T07:24:09Z",
   "history": {
-    "asOfDate": "Dec 11 2026",
+    "asOfDate": "Dec 14 2026",
     "headers": [
       "Date",
       "NAV",
@@ -34,10 +34,10 @@
       "history/002.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 1434
+    "totalRows": 1435
   },
   "holdings": {
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -52,7 +52,7 @@
       "holdings/001.json"
     ],
     "source": "official ARK daily holdings CSV",
-    "totalRows": 31
+    "totalRows": 32
   },
   "identifiers": {
     "cusip": "00214Q807",
@@ -79,10 +79,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Space & Defense Innovation ETF",
-  "nav": "$27.81",
-  "navValue": 27.81,
-  "premiumDiscount": "0.0000%",
-  "premiumDiscountValue": 0,
+  "nav": "$27.74",
+  "navValue": 27.74,
+  "premiumDiscount": "-0.1802%",
+  "premiumDiscountValue": -0.1802,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -116,7 +116,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arkx",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1008?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-14",
+    "holdingsAsOfDate": "2026-12-15",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_%26_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",

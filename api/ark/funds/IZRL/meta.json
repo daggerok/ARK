@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 11 2026",
+  "asOfDate": "Dec 14 2026",
   "aum": "$122.4 Million",
   "aumValue": 122400000,
   "category": "Thematic Equity",
-  "closePrice": "$26.87",
-  "closePriceValue": 26.87,
+  "closePrice": "$26.94",
+  "closePriceValue": 26.94,
   "dataFile": "funds/IZRL/meta.json",
   "distributions": {
     "dividend": "$0.7750",
@@ -40,9 +40,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/izrl",
-  "generatedAt": "2026-12-14T22:18:17Z",
+  "generatedAt": "2026-12-15T07:24:18Z",
   "history": {
-    "asOfDate": "Dec 11 2026",
+    "asOfDate": "Dec 14 2026",
     "headers": [
       "Date",
       "NAV",
@@ -56,10 +56,10 @@
       "history/003.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 2267
+    "totalRows": 2268
   },
   "holdings": {
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -74,7 +74,7 @@
       "holdings/001.json"
     ],
     "source": "official ARK daily holdings CSV",
-    "totalRows": 66
+    "totalRows": 65
   },
   "identifiers": {
     "cusip": "00214Q609",
@@ -101,10 +101,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Israel Innovative Technology ETF",
-  "nav": "$27.05",
-  "navValue": 27.05,
-  "premiumDiscount": "-0.6654%",
-  "premiumDiscountValue": -0.6654,
+  "nav": "$27.21",
+  "navValue": 27.21,
+  "premiumDiscount": "-0.9923%",
+  "premiumDiscountValue": -0.9923,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -138,7 +138,7 @@
     "fundPage": "https://www.ark-funds.com/funds/izrl",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1006?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-14",
+    "holdingsAsOfDate": "2026-12-15",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_ISRAEL_INNOVATIVE_TECHNOLOGY_ETF_IZRL_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
