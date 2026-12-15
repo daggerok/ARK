@@ -256,7 +256,7 @@ afterEach(() => {
 });
 
 describe('controls', () => {
-  const file = JSON.parse(readFileSync(new URL('./update-data.config.json', import.meta.url), 'utf8'));
+  const file = JSON.parse(readFileSync(join(__dirname, 'update-data.config.json'), 'utf8'));
 
   test('precedence: file < advanced < nonblank input < env < protected SEC_UA; an explicit empty env clears', () => {
     const merged = resolveControls({ CONCURRENCY: 2, TICKERS: 'ARKK' }, { CONCURRENCY: 3, TICKERS: 'ARKQ' }, { CONCURRENCY: '4', TICKERS: '' }, { ARK_CONCURRENCY: '5', CONCURRENCY: '6' });
@@ -292,7 +292,7 @@ describe('controls', () => {
 });
 
 describe('controls 2', () => {
-  const file = JSON.parse(readFileSync(new URL('./update-data.config.json', import.meta.url), 'utf8'));
+  const file = JSON.parse(readFileSync(join(__dirname, 'update-data.config.json'), 'utf8'));
 
   test('defaults: the scheduled path equals the config file, keys match CONTROL_NAMES and --help', () => {
     expect(Object.keys(file).sort()).toEqual([...CONTROL_NAMES].sort());
