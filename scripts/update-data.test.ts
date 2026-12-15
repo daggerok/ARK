@@ -88,6 +88,7 @@ import {
   writeJsonIfChanged,
   yahooChartProvenanceUrl,
   yahooChartUrl,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // ---------------------------------------------------------------------------
@@ -288,6 +289,10 @@ describe('controls', () => {
     expect(resolveControls({}, {}, {}, { HISTORICAL_PAGE_SIZE: '500', ARK_HISTORY_PAGE_SIZE: '300' }).HISTORY_PAGE_SIZE).toBe('300');
     expect(() => resolveControls({}, {}, {}, { HISTORICAL_PAGE_SIZE: '0' })).toThrow('HISTORY_PAGE_SIZE');
   });
+});
+
+describe('controls 2', () => {
+  const file = JSON.parse(readFileSync(new URL('./update-data.config.json', import.meta.url), 'utf8'));
 
   test('defaults: the scheduled path equals the config file, keys match CONTROL_NAMES and --help', () => {
     expect(Object.keys(file).sort()).toEqual([...CONTROL_NAMES].sort());
@@ -334,6 +339,7 @@ describe('controls', () => {
     expect(passesMetricFilters({ ...entry, metrics: { ...entry.metrics, tr3y: null } }, readConfig({ TOTAL_RETURN_3Y: '0:' }))).toBe(false);
     expect(passesMetricFilters(entry, readConfig({}))).toBe(true); // an unbounded range keeps funds without the figure
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('parsing', () => {
