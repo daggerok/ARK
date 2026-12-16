@@ -1615,8 +1615,14 @@
       "Market Price": "26.94",
       "NAV": "27.21",
       "Premium/Discount": "-0.9923%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "26.83",
+      "NAV": "27.03",
+      "Premium/Discount": "-0.7399%"
     }
   ],
   "ticker": "IZRL",
-  "totalRows": 2268
+  "totalRows": 2269
 }

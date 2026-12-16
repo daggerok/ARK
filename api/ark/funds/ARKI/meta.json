@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 14 2026",
+  "asOfDate": "Dec 15 2026",
   "aum": "$1 Million",
   "aumValue": 1000000,
   "category": "Defined Outcome",
-  "closePrice": "$20.18",
-  "closePriceValue": 20.18,
+  "closePrice": "$20.23",
+  "closePriceValue": 20.23,
   "dataFile": "funds/ARKI/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arki",
-  "generatedAt": "2026-12-15T07:23:42Z",
+  "generatedAt": "2026-12-16T09:03:35Z",
   "history": {
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "headers": [
       "Date",
       "NAV",
@@ -33,10 +33,10 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 178
+    "totalRows": 179
   },
   "holdings": {
-    "asOfDate": "Dec 15 2026",
+    "asOfDate": "Dec 16 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -78,10 +78,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK DIET Q2 Buffer ETF",
-  "nav": "$20.14",
-  "navValue": 20.14,
-  "premiumDiscount": "0.1986%",
-  "premiumDiscountValue": 0.1986,
+  "nav": "$20.19",
+  "navValue": 20.19,
+  "premiumDiscount": "0.1981%",
+  "premiumDiscountValue": 0.1981,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -115,7 +115,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arki",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1013?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-15",
+    "holdingsAsOfDate": "2026-12-16",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_DIET_Q2_BUFFER_ETF_ARKI_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",

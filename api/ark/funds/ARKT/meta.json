@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 14 2026",
+  "asOfDate": "Dec 15 2026",
   "aum": "$1.8 Million",
   "aumValue": 1800000,
   "category": "Defined Outcome",
-  "closePrice": "$17.54",
-  "closePriceValue": 17.54,
+  "closePrice": "$17.59",
+  "closePriceValue": 17.59,
   "dataFile": "funds/ARKT/meta.json",
   "distributions": {
     "dividend": "$0.0460",
@@ -24,9 +24,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkt",
-  "generatedAt": "2026-12-15T07:24:00Z",
+  "generatedAt": "2026-12-16T09:03:53Z",
   "history": {
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 15 2026",
     "headers": [
       "Date",
       "NAV",
@@ -38,10 +38,10 @@
       "history/001.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 303
+    "totalRows": 304
   },
   "holdings": {
-    "asOfDate": "Dec 15 2026",
+    "asOfDate": "Dec 16 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -83,10 +83,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK DIET Q4 Buffer ETF",
-  "nav": "$17.50",
-  "navValue": 17.5,
-  "premiumDiscount": "0.2286%",
-  "premiumDiscountValue": 0.2286,
+  "nav": "$17.55",
+  "navValue": 17.55,
+  "premiumDiscount": "0.2279%",
+  "premiumDiscountValue": 0.2279,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -120,7 +120,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arkt",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1011?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-15",
+    "holdingsAsOfDate": "2026-12-16",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_DIET_Q4_BUFFER_ETF_ARKT_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
