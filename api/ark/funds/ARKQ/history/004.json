@@ -433,8 +433,14 @@
       "Market Price": "99.47",
       "NAV": "99.49",
       "Premium/Discount": "-0.0201%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "99.57",
+      "NAV": "99.50",
+      "Premium/Discount": "0.0704%"
     }
   ],
   "ticker": "ARKQ",
-  "totalRows": 3071
+  "totalRows": 3072
 }

@@ -15,57 +15,97 @@
     {
       "Asset Category": "Cash & Equivalents",
       "Identifier": "X9USDGSFT",
-      "Market Value": "$58,456,858.31",
+      "Market Value": "$55,823,855.72",
       "Name": "GOLDMAN FS TRSY OBLIG INST 468",
-      "Notional per Note": "58,456,858",
+      "Notional per Note": "55,823,856",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "80.32%"
+      "Weight": "79.45%"
     },
     {
       "Asset Category": "Treasury",
       "Identifier": "912797VR5",
-      "Market Value": "$26,290,617.51",
+      "Market Value": "$26,293,404.74",
       "Name": "TREASURY BILL 0 8/5/2027",
       "Notional per Note": "27,050,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "36.12%"
+      "Weight": "37.42%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1780349",
-      "Market Value": "$104,907.01",
+      "Market Value": "$108,912.01",
       "Name": "SHOP Autocall ELN LONG TRS 22.64% PA 12/28/2027",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "0.14%"
+      "Weight": "0.16%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1740058",
-      "Market Value": "$78,311.00",
+      "Market Value": "$91,816.00",
       "Name": "TEM Autocall ELN LONG TRS 31.74 PA 07/29/2027 M",
       "Notional per Note": "1,150,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "0.11%"
+      "Weight": "0.13%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1838083",
+      "Market Value": "$73,362.00",
+      "Name": "P Autocall ELN LONG TRS 29.75% PA 05/15/2028",
+      "Notional per Note": "2,000,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "0.10%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1737390",
+      "Market Value": "$65,544.00",
+      "Name": "AMD Autocall ELN LONG TRS 26.46 PA 08/03/2027 M",
+      "Notional per Note": "2,525,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "0.09%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1851261",
+      "Market Value": "$52,380.00",
+      "Name": "NTRA Autocall ELN LONG TRS 22.25% PA 05/18/2028",
+      "Notional per Note": "2,200,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "0.07%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1740048",
-      "Market Value": "$61,090.01",
+      "Market Value": "$32,930.99",
       "Name": "AVAV Autocall ELN LONG TRS 27.70 PA 12/30/2027",
       "Notional per Note": "2,275,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "0.08%"
+      "Weight": "0.05%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1718167",
+      "Market Value": "$31,023.99",
+      "Name": "BLSH Autocall ELN LONG TRS 25.15 PA 10/25/2027",
+      "Notional per Note": "2,525,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "0.04%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1718170",
-      "Market Value": "$25,630.00",
+      "Market Value": "$25,040.00",
       "Name": "TSLA Autocall ELN LONG TRS 20.47 PA 07/30/2027",
       "Notional per Note": "800,000",
       "Shares Held": "",
@@ -74,108 +114,58 @@
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1718167",
-      "Market Value": "$21,216.01",
-      "Name": "BLSH Autocall ELN LONG TRS 25.15 PA 10/25/2027",
-      "Notional per Note": "2,525,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "0.03%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1838083",
-      "Market Value": "$22,346.14",
-      "Name": "P Autocall ELN LONG TRS 29.75% PA 05/15/2028",
-      "Notional per Note": "2,000,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "0.03%"
-    },
-    {
-      "Asset Category": "Structured Note",
       "Identifier": "1788406",
-      "Market Value": "$15,559.61",
+      "Market Value": "$10,522.99",
       "Name": "Z Autocall ELN LONG TRS 20.16% PA 10/07/2027 - MS",
       "Notional per Note": "2,400,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "0.02%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1851261",
-      "Market Value": "$8,228.44",
-      "Name": "NTRA Autocall ELN LONG TRS 22.25% PA 05/18/2028",
-      "Notional per Note": "2,200,000",
       "Shares Held": "",
       "Ticker": "",
       "Weight": "0.01%"
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1737390",
-      "Market Value": "-$2,017.00",
-      "Name": "AMD Autocall ELN LONG TRS 26.46 PA 08/03/2027 M",
-      "Notional per Note": "2,525,000",
+      "Identifier": "1756187",
+      "Market Value": "-$16,078.00",
+      "Name": "NET Autocall ELN LONG TRS 21.12% PA 02/29/2028",
+      "Notional per Note": "2,200,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "0.00%"
+      "Weight": "-0.02%"
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1756187",
-      "Market Value": "-$25,794.45",
-      "Name": "NET Autocall ELN LONG TRS 21.12% PA 02/29/2028",
-      "Notional per Note": "2,200,000",
+      "Identifier": "1740019",
+      "Market Value": "-$20,738.99",
+      "Name": "KLAR Autocall ELN LONG TRS 28.38 PA 05/14/2027",
+      "Notional per Note": "1,900,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.03%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1740021",
+      "Market Value": "-$31,115.00",
+      "Name": "FSLY Autocall ELN LONG TRS 40.75 PA 07/01/2027",
+      "Notional per Note": "1,000,000",
       "Shares Held": "",
       "Ticker": "",
       "Weight": "-0.04%"
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1740019",
-      "Market Value": "-$41,818.37",
-      "Name": "KLAR Autocall ELN LONG TRS 28.38 PA 05/14/2027",
-      "Notional per Note": "1,900,000",
+      "Identifier": "1802436",
+      "Market Value": "-$39,251.00",
+      "Name": "PLTR Autocall ELN LONG TRS 20.35% PA 04/18/2028",
+      "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
       "Weight": "-0.06%"
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1740021",
-      "Market Value": "-$55,513.00",
-      "Name": "FSLY Autocall ELN LONG TRS 40.75 PA 07/01/2027",
-      "Notional per Note": "1,000,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.08%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1802436",
-      "Market Value": "-$57,017.00",
-      "Name": "PLTR Autocall ELN LONG TRS 20.35% PA 04/18/2028",
-      "Notional per Note": "2,525,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.08%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1718095",
-      "Market Value": "-$131,342.00",
-      "Name": "SYM AUTOCALL ELN LONG TRS 26.20 PA 06/23/2028 M",
-      "Notional per Note": "2,000,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.18%"
-    },
-    {
-      "Asset Category": "Structured Note",
       "Identifier": "1737386",
-      "Market Value": "-$148,488.00",
+      "Market Value": "-$137,067.00",
       "Name": "NTLA Autocall ELN LONG TRS 23.06 PA 01/28/2027",
       "Notional per Note": "2,275,000",
       "Shares Held": "",
@@ -185,37 +175,37 @@
     {
       "Asset Category": "Structured Note",
       "Identifier": "1740011",
-      "Market Value": "-$163,892.01",
+      "Market Value": "-$154,265.01",
       "Name": "SNAP Autocall ELN LONG TRS 25.24 PA 05/10/2027",
       "Notional per Note": "1,725,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.23%"
+      "Weight": "-0.22%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1791150",
-      "Market Value": "-$196,527.01",
+      "Market Value": "-$194,416.01",
       "Name": "SNOW Autocall ELN LONG TRS 20.40% PA 10/12/2027MS",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.27%"
+      "Weight": "-0.28%"
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1740056",
-      "Market Value": "-$254,889.00",
-      "Name": "BMNR Autocall ELN LONG TRS 31.22 PA 10/18/2027",
-      "Notional per Note": "2,525,000",
+      "Identifier": "1718095",
+      "Market Value": "-$261,511.00",
+      "Name": "SYM AUTOCALL ELN LONG TRS 26.20 PA 06/23/2028 M",
+      "Notional per Note": "2,000,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.35%"
+      "Weight": "-0.37%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1740035",
-      "Market Value": "-$273,894.00",
+      "Market Value": "-$264,813.01",
       "Name": "FIG Autocall ELN LONG TRS 34.83 PA 09/14/2027 M",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
@@ -224,68 +214,78 @@
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1740057",
-      "Market Value": "-$274,357.99",
-      "Name": "KTOS Autocall ELN LONG TRS 30.21 PA 07/23/2027",
-      "Notional per Note": "2,525,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.38%"
-    },
-    {
-      "Asset Category": "Structured Note",
       "Identifier": "1737391",
-      "Market Value": "-$282,356.99",
+      "Market Value": "-$284,360.00",
       "Name": "DDOG Autocall ELN LONG TRS 22.48 PA 08/06/2027",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.39%"
+      "Weight": "-0.40%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1740056",
+      "Market Value": "-$294,600.99",
+      "Name": "BMNR Autocall ELN LONG TRS 31.22 PA 10/18/2027",
+      "Notional per Note": "2,525,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.42%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1740018",
-      "Market Value": "-$335,422.99",
+      "Market Value": "-$303,902.99",
       "Name": "RDDT Autocall ELN LONG TRS 24.16 PA 08/10/2027",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.46%"
+      "Weight": "-0.43%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1740057",
+      "Market Value": "-$319,047.01",
+      "Name": "KTOS Autocall ELN LONG TRS 30.21 PA 07/23/2027",
+      "Notional per Note": "2,525,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.45%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1740020",
+      "Market Value": "-$403,303.00",
+      "Name": "WGS Autocall ELN LONG TRS 26.04 PA 02/24/2027 M",
+      "Notional per Note": "2,525,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.57%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1718141",
-      "Market Value": "-$366,761.00",
+      "Market Value": "-$408,066.01",
       "Name": "DKNG Autocall ELN LONG TRS 23.31 PA 11/01/2027",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.50%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1740013",
-      "Market Value": "-$391,877.00",
-      "Name": "RKLB Autocall ELN LONG TRS 34.72 PA 07/26/2027",
-      "Notional per Note": "2,525,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.54%"
+      "Weight": "-0.58%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1718105",
-      "Market Value": "-$400,721.99",
+      "Market Value": "-$414,459.00",
       "Name": "CRSP Autocall ELN LONG TRS 20.36 PA 05/03/2027",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.55%"
+      "Weight": "-0.59%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1740012",
-      "Market Value": "-$449,316.01",
+      "Market Value": "-$436,458.99",
       "Name": "HOOD Autocall ELN LONG TRS 27.76 PA 05/25/2027",
       "Notional per Note": "2,200,000",
       "Shares Held": "",
@@ -294,123 +294,123 @@
     },
     {
       "Asset Category": "Structured Note",
+      "Identifier": "1740013",
+      "Market Value": "-$494,132.00",
+      "Name": "RKLB Autocall ELN LONG TRS 34.72 PA 07/26/2027",
+      "Notional per Note": "2,525,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.70%"
+    },
+    {
+      "Asset Category": "Structured Note",
       "Identifier": "1718155",
-      "Market Value": "-$489,212.00",
+      "Market Value": "-$496,697.00",
       "Name": "JOBY Autocall ELN LONG TRS 30.94 PA 09/14/2027",
       "Notional per Note": "1,000,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.67%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1740020",
-      "Market Value": "-$489,434.99",
-      "Name": "WGS Autocall ELN LONG TRS 26.04 PA 02/24/2027 M",
-      "Notional per Note": "2,525,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.67%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1789782",
-      "Market Value": "-$548,665.00",
-      "Name": "AUR Autocall ELN LONG TRS 23.00% PA 01/10/2028 -MS",
-      "Notional per Note": "2,525,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.75%"
+      "Weight": "-0.71%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1737384",
-      "Market Value": "-$610,027.00",
+      "Market Value": "-$513,366.01",
       "Name": "CAI Autocall ELN LONG TRS 29.78 PA 06/15/2027 M",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.84%"
+      "Weight": "-0.73%"
     },
     {
       "Asset Category": "Structured Note",
-      "Identifier": "1718110",
-      "Market Value": "-$651,226.36",
-      "Name": "CRCL Autocall ELN LONG TRS 24.82 PA 07/09/2027",
-      "Notional per Note": "2,000,000",
+      "Identifier": "1740037",
+      "Market Value": "-$535,922.01",
+      "Name": "TER Autocall ELN LONG TRS 34.51 PA 03/18/2027 M",
+      "Notional per Note": "2,150,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.76%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1740017",
+      "Market Value": "-$564,082.99",
+      "Name": "CRWV Autocall ELN LONG TRS 35.82 PA 05/04/2027",
+      "Notional per Note": "1,650,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.80%"
+    },
+    {
+      "Asset Category": "Structured Note",
+      "Identifier": "1789782",
+      "Market Value": "-$626,451.01",
+      "Name": "AUR Autocall ELN LONG TRS 23.00% PA 01/10/2028 -MS",
+      "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
       "Weight": "-0.89%"
     },
     {
       "Asset Category": "Structured Note",
+      "Identifier": "1718110",
+      "Market Value": "-$660,838.00",
+      "Name": "CRCL Autocall ELN LONG TRS 24.82 PA 07/09/2027",
+      "Notional per Note": "2,000,000",
+      "Shares Held": "",
+      "Ticker": "",
+      "Weight": "-0.94%"
+    },
+    {
+      "Asset Category": "Structured Note",
       "Identifier": "1718103",
-      "Market Value": "-$659,300.00",
+      "Market Value": "-$685,309.00",
       "Name": "SOFI Autocall ELN LONG TRS 19.85 PA 01/14/2027",
       "Notional per Note": "1,700,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.91%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1740037",
-      "Market Value": "-$691,146.01",
-      "Name": "TER Autocall ELN LONG TRS 34.51 PA 03/18/2027 M",
-      "Notional per Note": "2,150,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.95%"
+      "Weight": "-0.98%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1718113",
-      "Market Value": "-$700,171.01",
+      "Market Value": "-$737,878.00",
       "Name": "LUNR Autocall ELN LONG TRS 43.00 PA 08/09/2027",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-0.96%"
-    },
-    {
-      "Asset Category": "Structured Note",
-      "Identifier": "1740017",
-      "Market Value": "-$704,312.00",
-      "Name": "CRWV Autocall ELN LONG TRS 35.82 PA 05/04/2027",
-      "Notional per Note": "1,650,000",
-      "Shares Held": "",
-      "Ticker": "",
-      "Weight": "-0.97%"
+      "Weight": "-1.05%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1718116",
-      "Market Value": "-$775,210.00",
+      "Market Value": "-$767,954.00",
       "Name": "OKLO Autocall ELN LONG TRS 38.39 PA 12/02/2026",
       "Notional per Note": "1,100,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-1.07%"
+      "Weight": "-1.09%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1756217",
-      "Market Value": "-$975,166.01",
+      "Market Value": "-$1,056,387.00",
       "Name": "ACHR Autocall ELN LONG TRS 30.80% PA 11/29/2027",
       "Notional per Note": "2,525,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-1.34%"
+      "Weight": "-1.50%"
     },
     {
       "Asset Category": "Structured Note",
       "Identifier": "1718129",
-      "Market Value": "-$1,154,773.00",
+      "Market Value": "-$1,221,896.00",
       "Name": "COIN Autocall ELN LONG TRS 26.92 PA 12/29/2026",
       "Notional per Note": "2,150,000",
       "Shares Held": "",
       "Ticker": "",
-      "Weight": "-1.59%"
+      "Weight": "-1.74%"
     }
   ],
   "ticker": "ARKY",
