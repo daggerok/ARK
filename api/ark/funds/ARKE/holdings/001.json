@@ -14,29 +14,29 @@
     {
       "Asset Category": "Fund",
       "Identifier": "00214Q104",
-      "Market Value": "$1,741,829.76",
+      "Market Value": "$1,838,189.43",
       "Name": "ARK INNOVATION ETF",
       "Shares Held": "24,519",
       "Ticker": "ARKK",
-      "Weight": "91.63%"
+      "Weight": "94.12%"
     },
     {
       "Asset Category": "Other",
       "Identifier": "E27P08082",
-      "Market Value": "$169,923.93",
+      "Market Value": "$139,404.10",
       "Name": "4ARKK US 06/30/27 P80.82",
       "Shares Held": "121",
       "Ticker": "",
-      "Weight": "8.94%"
+      "Weight": "7.14%"
     },
     {
       "Asset Category": "Other",
       "Identifier": "E27C08486",
-      "Market Value": "$65,611.50",
+      "Market Value": "$80,356.65",
       "Name": "4ARKK US 06/30/27 C84.86",
       "Shares Held": "155",
       "Ticker": "",
-      "Weight": "3.45%"
+      "Weight": "4.11%"
     },
     {
       "Asset Category": "Cash & Equivalents",
@@ -45,16 +45,16 @@
       "Name": "GOLDMAN FS TRSY OBLIG INST 468",
       "Shares Held": "55,778",
       "Ticker": "",
-      "Weight": "2.93%"
+      "Weight": "2.86%"
     },
     {
       "Asset Category": "Other",
       "Identifier": "E27C08082",
-      "Market Value": "-$132,116.76",
+      "Market Value": "-$160,610.94",
       "Name": "4ARKK US 06/30/27 C80.82",
       "Shares Held": "-246",
       "Ticker": "",
-      "Weight": "-6.95%"
+      "Weight": "-8.22%"
     }
   ],
   "ticker": "ARKE",

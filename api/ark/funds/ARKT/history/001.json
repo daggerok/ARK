@@ -1837,8 +1837,14 @@
       "Market Price": "17.77",
       "NAV": "17.77",
       "Premium/Discount": "0.0000%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "18.20",
+      "NAV": "18.26",
+      "Premium/Discount": "-0.3286%"
     }
   ],
   "ticker": "ARKT",
-  "totalRows": 305
+  "totalRows": 306
 }

@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 16 2026",
+  "asOfDate": "Dec 17 2026",
   "aum": "$50.7 Million",
   "aumValue": 50700000,
   "category": "Thematic Equity",
-  "closePrice": "$21.62",
-  "closePriceValue": 21.62,
+  "closePrice": "$21.98",
+  "closePriceValue": 21.98,
   "dataFile": "funds/PRNT/meta.json",
   "distributions": {
     "dividend": "$0.1750",
@@ -48,9 +48,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/prnt",
-  "generatedAt": "2026-12-17T09:44:46Z",
+  "generatedAt": "2026-12-18T09:31:29Z",
   "history": {
-    "asOfDate": "Dec 16 2026",
+    "asOfDate": "Dec 17 2026",
     "headers": [
       "Date",
       "NAV",
@@ -64,10 +64,10 @@
       "history/003.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 2619
+    "totalRows": 2620
   },
   "holdings": {
-    "asOfDate": "Dec 17 2026",
+    "asOfDate": "Dec 18 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -100,8 +100,8 @@
     "cagr5y": -7.84,
     "cagr10y": 1.01,
     "siAnn": 1.57,
-    "dividendYield": 0.81,
-    "dividendYieldText": "0.81%",
+    "dividendYield": 0.8,
+    "dividendYieldText": "0.80%",
     "dividendYieldBasis": "computed-trailing-12m",
     "secYield": null,
     "secYieldText": null,
@@ -109,10 +109,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "The 3D Printing ETF",
-  "nav": "$21.69",
-  "navValue": 21.69,
-  "premiumDiscount": "-0.3227%",
-  "premiumDiscountValue": -0.3227,
+  "nav": "$22.29",
+  "navValue": 22.29,
+  "premiumDiscount": "-1.3908%",
+  "premiumDiscountValue": -1.3908,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -146,7 +146,7 @@
     "fundPage": "https://www.ark-funds.com/funds/prnt",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1005?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-17",
+    "holdingsAsOfDate": "2026-12-18",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/THE_3D_PRINTING_ETF_PRNT_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
@@ -162,10 +162,10 @@
   "terValue": 0.66,
   "ticker": "PRNT",
   "yields": {
-    "dividendYield": 0.81,
+    "dividendYield": 0.8,
     "dividendYieldBasis": "computed-trailing-12m",
     "dividendYieldKind": "Yahoo Finance trailing 12-month distributions / market price",
-    "dividendYieldText": "0.81%",
+    "dividendYieldText": "0.80%",
     "secYield": null,
     "secYieldKind": "not published by ARK for this fund",
     "secYieldText": null
