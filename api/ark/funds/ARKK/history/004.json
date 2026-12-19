@@ -307,8 +307,14 @@
       "Market Price": "74.97",
       "NAV": "74.90",
       "Premium/Discount": "0.0935%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "76.70",
+      "NAV": "76.76",
+      "Premium/Discount": "-0.0782%"
     }
   ],
   "ticker": "ARKK",
-  "totalRows": 3050
+  "totalRows": 3051
 }
