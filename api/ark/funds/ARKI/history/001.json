@@ -1075,8 +1075,38 @@
       "Market Price": "20.18",
       "NAV": "20.14",
       "Premium/Discount": "0.1986%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "20.23",
+      "NAV": "20.19",
+      "Premium/Discount": "0.1981%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "20.49",
+      "NAV": "20.48",
+      "Premium/Discount": "0.0488%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "21.07",
+      "NAV": "21.13",
+      "Premium/Discount": "-0.2840%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "21.38",
+      "NAV": "21.40",
+      "Premium/Discount": "-0.0935%"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Market Price": "21.52",
+      "NAV": "21.47",
+      "Premium/Discount": "0.2329%"
     }
   ],
   "ticker": "ARKI",
-  "totalRows": 178
+  "totalRows": 183
 }

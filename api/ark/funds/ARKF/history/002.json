@@ -5869,8 +5869,38 @@
       "Market Price": "38.52",
       "NAV": "38.58",
       "Premium/Discount": "-0.1555%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "38.21",
+      "NAV": "38.26",
+      "Premium/Discount": "-0.1307%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "38.30",
+      "NAV": "38.35",
+      "Premium/Discount": "-0.1304%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "39.72",
+      "NAV": "39.72",
+      "Premium/Discount": "0.0000%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "40.29",
+      "NAV": "40.32",
+      "Premium/Discount": "-0.0744%"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Market Price": "40.98",
+      "NAV": "40.96",
+      "Premium/Discount": "0.0488%"
     }
   ],
   "ticker": "ARKF",
-  "totalRows": 1977
+  "totalRows": 1982
 }

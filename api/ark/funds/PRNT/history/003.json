@@ -3709,8 +3709,38 @@
       "Market Price": "21.83",
       "NAV": "21.88",
       "Premium/Discount": "-0.2285%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "21.46",
+      "NAV": "21.58",
+      "Premium/Discount": "-0.5561%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "21.62",
+      "NAV": "21.69",
+      "Premium/Discount": "-0.3227%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "21.98",
+      "NAV": "22.29",
+      "Premium/Discount": "-1.3908%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "22.39",
+      "NAV": "22.56",
+      "Premium/Discount": "-0.7535%"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Market Price": "22.72",
+      "NAV": "22.77",
+      "Premium/Discount": "-0.2196%"
     }
   ],
   "ticker": "PRNT",
-  "totalRows": 2617
+  "totalRows": 2622
 }

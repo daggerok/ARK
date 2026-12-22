@@ -289,8 +289,38 @@
       "Market Price": "69.12",
       "NAV": "69.14",
       "Premium/Discount": "-0.0289%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "69.44",
+      "NAV": "69.45",
+      "Premium/Discount": "-0.0144%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "71.04",
+      "NAV": "71.03",
+      "Premium/Discount": "0.0141%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "74.97",
+      "NAV": "74.90",
+      "Premium/Discount": "0.0935%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "76.70",
+      "NAV": "76.76",
+      "Premium/Discount": "-0.0782%"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Market Price": "77.50",
+      "NAV": "77.52",
+      "Premium/Discount": "-0.0258%"
     }
   ],
   "ticker": "ARKK",
-  "totalRows": 3047
+  "totalRows": 3052
 }

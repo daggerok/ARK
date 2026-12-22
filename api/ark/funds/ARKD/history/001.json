@@ -1441,8 +1441,38 @@
       "Market Price": "18.87",
       "NAV": "18.87",
       "Premium/Discount": "0.0000%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "18.92",
+      "NAV": "18.92",
+      "Premium/Discount": "0.0000%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "19.11",
+      "NAV": "19.14",
+      "Premium/Discount": "-0.1567%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "19.52",
+      "NAV": "19.58",
+      "Premium/Discount": "-0.3064%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "19.72",
+      "NAV": "19.74",
+      "Premium/Discount": "-0.1013%"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Market Price": "19.80",
+      "NAV": "19.83",
+      "Premium/Discount": "-0.1513%"
     }
   ],
   "ticker": "ARKD",
-  "totalRows": 239
+  "totalRows": 244
 }

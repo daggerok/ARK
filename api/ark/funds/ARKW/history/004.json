@@ -427,8 +427,38 @@
       "Market Price": "132.91",
       "NAV": "133.03",
       "Premium/Discount": "-0.0902%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "133.74",
+      "NAV": "133.81",
+      "Premium/Discount": "-0.0523%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "136.21",
+      "NAV": "136.26",
+      "Premium/Discount": "-0.0367%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "142.78",
+      "NAV": "142.88",
+      "Premium/Discount": "-0.0700%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "146.05",
+      "NAV": "146.18",
+      "Premium/Discount": "-0.0889%"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Market Price": "147.64",
+      "NAV": "147.75",
+      "Premium/Discount": "-0.0745%"
     }
   ],
   "ticker": "ARKW",
-  "totalRows": 3070
+  "totalRows": 3075
 }

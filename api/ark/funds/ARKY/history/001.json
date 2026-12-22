@@ -499,8 +499,38 @@
       "Market Price": "17.83",
       "NAV": "17.67",
       "Premium/Discount": "0.9055%"
+    },
+    {
+      "Date": "Dec 15 2026",
+      "Market Price": "17.59",
+      "NAV": "17.56",
+      "Premium/Discount": "0.1708%"
+    },
+    {
+      "Date": "Dec 16 2026",
+      "Market Price": "17.62",
+      "NAV": "17.58",
+      "Premium/Discount": "0.2275%"
+    },
+    {
+      "Date": "Dec 17 2026",
+      "Market Price": "18.17",
+      "NAV": "18.23",
+      "Premium/Discount": "-0.3291%"
+    },
+    {
+      "Date": "Dec 18 2026",
+      "Market Price": "18.63",
+      "NAV": "18.60",
+      "Premium/Discount": "0.1613%"
+    },
+    {
+      "Date": "Dec 21 2026",
+      "Market Price": "18.72",
+      "NAV": "18.85",
+      "Premium/Discount": "-0.6897%"
     }
   ],
   "ticker": "ARKY",
-  "totalRows": 82
+  "totalRows": 87
 }
