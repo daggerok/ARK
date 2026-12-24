@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 22 2026",
+  "asOfDate": "Dec 23 2026",
   "aum": "$1,579 Million",
   "aumValue": 1579000000,
   "category": "Thematic Equity",
-  "closePrice": "$105.93",
-  "closePriceValue": 105.93,
+  "closePrice": "$107.06",
+  "closePriceValue": 107.06,
   "dataFile": "funds/ARKQ/meta.json",
   "distributions": {
     "dividend": "$0.3060",
@@ -44,9 +44,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkq",
-  "generatedAt": "2026-12-23T09:55:19Z",
+  "generatedAt": "2026-12-24T07:11:14Z",
   "history": {
-    "asOfDate": "Dec 22 2026",
+    "asOfDate": "Dec 23 2026",
     "headers": [
       "Date",
       "NAV",
@@ -61,10 +61,10 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3076
+    "totalRows": 3077
   },
   "holdings": {
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -106,10 +106,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Autonomous Technology & Robotics ETF",
-  "nav": "$105.98",
-  "navValue": 105.98,
-  "premiumDiscount": "-0.0472%",
-  "premiumDiscountValue": -0.0472,
+  "nav": "$107.15",
+  "navValue": 107.15,
+  "premiumDiscount": "-0.0840%",
+  "premiumDiscountValue": -0.084,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -143,7 +143,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arkq",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1001?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-23",
+    "holdingsAsOfDate": "2026-12-24",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
