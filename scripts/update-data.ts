@@ -290,6 +290,8 @@ const API_ROOT = path.join(path.dirname(outputFileURLToPath(import.meta.url)), '
 const INDEX_FILE = path.join(API_ROOT, 'index.json');
 const STATE_FILE = path.join(API_ROOT, 'update-state.json');
 const DEFAULT_HOLDINGS_PAGE_SIZE = 250;
+/** An older holdings CSV counts as a failed source: ARK leaves the old file online when a renamed fund gets a new file name (ARKF, ARKW in 2026). */
+export const MAX_HOLDINGS_CSV_AGE_DAYS = 7;
 const DEFAULT_HISTORY_PAGE_SIZE = 1000;
 const DEFAULT_REQUEST_SLEEP = 1.5;
 const DEFAULT_CONCURRENCY = 2;
@@ -311,13 +313,13 @@ export const ARK_FUNDS: readonly ArkFund[] = [
   { ticker: 'ARKB', name: 'ARK 21Shares Bitcoin ETF', category: 'Digital Assets', fundPage: `${ARK_SITE}/funds/arkb`, holdingsCsv: `${ASSETS}/ARK_21SHARES_BITCOIN_ETF_ARKB_HOLDINGS.csv`, trustCik: '0001869699' },
   { ticker: 'ARKD', name: 'ARK DIET Q1 Buffer ETF', category: 'Defined Outcome', fundPage: `${ARK_SITE}/funds/arkd`, holdingsCsv: `${ASSETS}/ARK_DIET_Q1_BUFFER_ETF_ARKD_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKE', name: 'ARK DIET Q3 Buffer ETF', category: 'Defined Outcome', fundPage: `${ARK_SITE}/funds/arke`, holdingsCsv: `${ASSETS}/ARK_DIET_Q3_BUFFER_ETF_ARKE_HOLDINGS.csv`, trustCik: '0001579982' },
-  { ticker: 'ARKF', name: 'ARK Blockchain & Fintech Innovation ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkf`, holdingsCsv: `${ASSETS}/ARK_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv`, trustCik: '0001579982' },
+  { ticker: 'ARKF', name: 'ARK Blockchain & Fintech Innovation ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkf`, holdingsCsv: `${ASSETS}/ARK_BLOCKCHAIN_%26_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKG', name: 'ARK Genomic Revolution ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkg`, holdingsCsv: `${ASSETS}/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKI', name: 'ARK DIET Q2 Buffer ETF', category: 'Defined Outcome', fundPage: `${ARK_SITE}/funds/arki`, holdingsCsv: `${ASSETS}/ARK_DIET_Q2_BUFFER_ETF_ARKI_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKK', name: 'ARK Innovation ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkk`, holdingsCsv: `${ASSETS}/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKQ', name: 'ARK Autonomous Technology & Robotics ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkq`, holdingsCsv: `${ASSETS}/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKT', name: 'ARK DIET Q4 Buffer ETF', category: 'Defined Outcome', fundPage: `${ARK_SITE}/funds/arkt`, holdingsCsv: `${ASSETS}/ARK_DIET_Q4_BUFFER_ETF_ARKT_HOLDINGS.csv`, trustCik: '0001579982' },
-  { ticker: 'ARKW', name: 'ARK Next Generation Technology ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkw`, holdingsCsv: `${ASSETS}/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv`, trustCik: '0001579982' },
+  { ticker: 'ARKW', name: 'ARK Next Generation Technology ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkw`, holdingsCsv: `${ASSETS}/ARK_NEXT_GENERATION_TECHNOLOGY_ETF_ARKW_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKX', name: 'ARK Space & Defense Innovation ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkx`, holdingsCsv: `${ASSETS}/ARK_SPACE_%26_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKY', name: 'ARK Active Autocallable Income ETF', category: 'Structured Income', fundPage: `${ARK_SITE}/funds/arky`, holdingsCsv: `${ASSETS}/ARK_ACTIVE_AUTOCALLABLE_INCOME_ETF_ARKY_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'IZRL', name: 'ARK Israel Innovative Technology ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/izrl`, holdingsCsv: `${ASSETS}/ARK_ISRAEL_INNOVATIVE_TECHNOLOGY_ETF_IZRL_HOLDINGS.csv`, trustCik: '0001579982' },
@@ -2370,7 +2372,14 @@ export async function updateArkFund(
       if (config.skipArk) return null;
       try {
         const response = await clients.azure(fund.holdingsCsv);
-        return parseArkHoldingsCsv(response.text, fund.ticker, response.headers.get('last-modified') ?? '');
+        const parsed = parseArkHoldingsCsv(response.text, fund.ticker, response.headers.get('last-modified') ?? '');
+        const ageDays = dateAgeDays(parsed.asOfDate, referenceDate);
+        if (ageDays !== null && ageDays > MAX_HOLDINGS_CSV_AGE_DAYS) {
+          // Always printed (not only with VERBOSE): HTTP 200 is not evidence of freshness
+          onWarn(`[ ${'stale'.padEnd(9)} ] ${fund.ticker} holdings CSV is ${ageDays} days old (as of ${parsed.asOfDate}) and is not used; check whether the fund page links a new file name: ${fund.holdingsCsv}`);
+          return null;
+        }
+        return parsed;
       } catch (error) { noteSourceFailure(onNote, 'holdings', fund.ticker, error); return null; }
     })(),
   ]);
@@ -2407,7 +2416,7 @@ export async function updateArkFund(
   } else if (config.edgarFallback) {
     try {
       // the fund's own newest filing, used only when strictly newer than the published holdings (shared nport-reader block):
-      // the issuer's daily CSV is newer than any N-PORT report, so a published CSV sheet is kept
+      // a current daily CSV is newer than any N-PORT report, so its published sheet is kept; a sheet left from a stale CSV is replaced
       const read = await secFallback(fund, { asOf: previousHoldingsAsOf, rows: previousHoldings.rows.length });
       if ('problem' in read) onNote(`[ ${'edgar'.padEnd(9)} ] ${read.problem}; keeping the published rows`);
       else {
@@ -2589,11 +2598,6 @@ export async function updateArkFund(
   const distributionRows = arrayValue(distributionWorksheet.rows).filter(Array.isArray);
   const manifestAsOfHoldings = holdingsAsOfDate || toIsoDate(stringField(record(previousMeta?.holdings), 'asOfDate'));
   const manifestAsOfHistory = historyAsOfDate || toIsoDate(stringField(record(previousMeta?.history), 'asOfDate'));
-  const holdingsAgeDays = dateAgeDays(holdingsAsOfDate, referenceDate);
-  if (csvResult && holdingsAgeDays !== null && holdingsAgeDays > 7) {
-    // Always printed (not only with VERBOSE): a stale snapshot must not be published silently.
-    onWarn(`[ ${'stale'.padEnd(9)} ] ${fund.ticker} holdings CSV snapshot is ${holdingsAgeDays} days old (as of ${holdingsAsOfDate}); the source date is preserved and HTTP 200 is not treated as evidence of freshness.`);
-  }
   const sourceProvider = [
     overview ? 'ARK Invest official fund API' : '',
     csvResult ? 'ARK Invest Azure holdings CSV' : '',

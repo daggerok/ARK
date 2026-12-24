@@ -942,22 +942,35 @@ describe('pipeline 2', () => {
     });
   });
 
-  test('N-PORT freshness: a newer report replaces older published holdings, a stale snapshot is surfaced as a warning', async () => {
+  test('N-PORT freshness: a newer report replaces older published holdings, a CSV older than 7 days is a failed source', async () => {
     await withTempRoot(async (root) => {
       const warnings: string[] = [];
-      await update(root, { csv: csvAt('01/02/2026') }, {}, {}, warnings);
-      expect(warnings.some((message) => message.includes('days old') && message.includes('ARKK'))).toBe(true);
+      const env = { EDGAR_FALLBACK: '1' };
+      // seven days is still current, the published sheet is then the CSV of 09/21
+      expect((await update(root, { csv: csvAt('09/21/2026') }, env, {}, warnings)).status).toBeUndefined();
+      expect(warnings).toEqual([]);
+      // a stale CSV with no newer report: the fund is kept as published and the warning names the file
+      const kept = await update(root, { csv: csvAt('09/20/2026') }, env, { secFallback: nportFallback('2026-06-30') }, warnings);
+      expect(kept.status).toBe('failed');
+      expect(kept.reason).toContain('holdings CSV');
+      expect((await metaOf(root)).holdings.asOfDate).toBe('Sep 21 2026');
+      expect(warnings.some((message) => message.includes('8 days old') && message.includes(arkkFund.holdingsCsv))).toBe(true);
       expect(parseArkHoldingsCsv(['date,fund,company,ticker,cusip,shares,market value ($),weight (%)', '01/02/2026,ARKF,OLD CO,OLD,1,"1","$1",1%', '09/28/2026,ARKF,TESLA INC,TSLA,88160R101,"2","$3",9%'].join('\n'), 'ARKF').asOfDate).toBe('2026-09-28');
     });
     await withTempRoot(async (root) => {
-      await update(root, { csv: csvAt('06/01/2026') });
-      const result = await update(root, { csv: new Error('HTTP 403') }, { EDGAR_FALLBACK: '1' }, { secFallback: nportFallback('2026-08-31') });
+      // the sheet a stale CSV left behind (published on its own day), then the same old CSV against a newer report
+      await update(root, { csv: csvAt('06/01/2026') }, {}, { referenceDate: new Date('2026-06-01T12:00:00Z') });
+      expect((await metaOf(root)).holdings.asOfDate).toBe('Jun 01 2026');
+      const result = await update(root, { csv: csvAt('06/01/2026') }, { EDGAR_FALLBACK: '1' }, { secFallback: nportFallback('2026-08-31') });
       expect(result.status).toBeUndefined();
       const meta = await metaOf(root);
       expect(meta.holdings).toMatchObject({ source: 'SEC EDGAR Form N-PORT-P fallback (accession 0001752724-26-200002, report period 2026-08-31)', asOfDate: 'Aug 31 2026', totalRows: 4 });
       expect(meta.source).toMatchObject({ nportDoc: 'https://www.sec.gov/Archives/edgar/data/1579982/000175272426200002/primary_doc.xml', edgarFiling: { accession: '0001752724-26-200002', reportDate: '2026-08-31' } });
       // the next run with the CSV still down: the same report is not newer than the N-PORT sheet it published, the fund is kept
       expect((await update(root, { csv: new Error('HTTP 403') }, { EDGAR_FALLBACK: '1' }, { secFallback: nportFallback('2026-08-31') })).status).toBe('failed');
+      expect((await metaOf(root)).holdings.asOfDate).toBe('Aug 31 2026');
+      // nor does the old CSV come back over the report
+      expect((await update(root, { csv: csvAt('06/01/2026') }, { EDGAR_FALLBACK: '1' }, { secFallback: nportFallback('2026-08-31') })).status).toBe('failed');
       expect((await metaOf(root)).holdings.asOfDate).toBe('Aug 31 2026');
     });
   });
