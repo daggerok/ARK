@@ -23,7 +23,7 @@
   "counts": {
     "funds": 14,
     "history": 22274,
-    "holdings": 403
+    "holdings": 398
   },
   "funds": [
     {
@@ -430,7 +430,7 @@
       "exchange": "Cboe BZX",
       "fundPage": "https://www.ark-funds.com/funds/arkf",
       "history": 1984,
-      "holdings": 44,
+      "holdings": 40,
       "inceptionDate": "Feb 04 2019",
       "isin": "US00214Q7088",
       "metrics": {
@@ -1204,7 +1204,7 @@
       "exchange": "Cboe BZX",
       "fundPage": "https://www.ark-funds.com/funds/arkw",
       "history": 3077,
-      "holdings": 43,
+      "holdings": 42,
       "inceptionDate": "Sep 30 2014",
       "isin": "US00214Q4010",
       "metrics": {
@@ -1261,8 +1261,8 @@
         "vsSpy10y": 7.54,
         "beta1ySpy": 1.87,
         "corr1ySpy": 0.83,
-        "upCapture3ySpy": 170.66,
-        "downCapture3ySpy": 213.84,
+        "upCapture3ySpy": 170.65,
+        "downCapture3ySpy": 213.83,
         "relStrength3mSpy": -6.05,
         "stressReturnSpy": -20.07,
         "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
@@ -1833,5 +1833,5 @@
       "ticker": "PRNT"
     }
   ],
-  "generatedAt": "2026-12-24T07:12:03Z"
+  "generatedAt": "2026-12-24T08:11:05Z"
 }

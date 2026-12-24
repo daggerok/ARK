@@ -44,7 +44,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkw",
-  "generatedAt": "2026-12-24T07:11:23Z",
+  "generatedAt": "2026-12-24T08:10:26Z",
   "history": {
     "asOfDate": "Dec 23 2026",
     "headers": [
@@ -64,7 +64,7 @@
     "totalRows": 3077
   },
   "holdings": {
-    "asOfDate": "Oct 06 2026",
+    "asOfDate": "Dec 24 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -79,7 +79,7 @@
       "holdings/001.json"
     ],
     "source": "official ARK daily holdings CSV",
-    "totalRows": 43
+    "totalRows": 42
   },
   "identifiers": {
     "cusip": "00214Q401",
@@ -143,8 +143,8 @@
     "fundPage": "https://www.ark-funds.com/funds/arkw",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1002?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-10-06",
-    "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_INTERNET_ETF_ARKW_HOLDINGS.csv",
+    "holdingsAsOfDate": "2026-12-24",
+    "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_TECHNOLOGY_ETF_ARKW_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
     "nportDoc": null,
