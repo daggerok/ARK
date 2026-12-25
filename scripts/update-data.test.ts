@@ -1438,9 +1438,12 @@ describe('network', () => {
     for (let index = 1; index < proxyStarts.length; index += 1) expect(proxyStarts[index] - proxyStarts[index - 1]).toBeGreaterThanOrEqual(ISSUER_PROXY_MIN_INTERVAL_MS);
 
     const seen: string[] = [];
-    const plain = createRequestClients(quietConfig(), { fetchImpl: async (_input, init) => { seen.push(new Headers(init?.headers).get('user-agent') ?? ''); return new Response('ok', { status: 200 }); } });
+    // the SEC_UA contact goes to sec.gov only: other sites may answer HTTP 403 to an email address (Vanguard, 2026-12-24)
+    const plain = createRequestClients(quietConfig({ SEC_UA: 'Test Agent test@invalid.test' }), { fetchImpl: async (_input, init) => { seen.push(new Headers(init?.headers).get('user-agent') ?? ''); return new Response('ok', { status: 200 }); } });
     await plain.ark('https://www.ark-funds.com/funds/arkk');
-    expect(seen).toEqual([ISSUER_USER_AGENT]);
+    await plain.azure('https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK.csv');
+    await plain.sec('https://www.sec.gov/files/company_tickers_mf.json');
+    expect(seen).toEqual([ISSUER_USER_AGENT, ISSUER_USER_AGENT, 'Test Agent test@invalid.test']);
     expect(ISSUER_USER_AGENT).toBe('daggerok ETF feed');
     expect(ISSUER_USER_AGENT).not.toMatch(/https?:\/\//); // a URL in the UA is answered with HTTP 403 by ark-funds.com
   });
