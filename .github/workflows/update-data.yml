@@ -1,4 +1,5 @@
 name: Update ARK Invest ETF data
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('Update ARK Invest ETF data [{0}]', join(inputs.*, ' ')) || 'Update ARK Invest ETF data' }}
 
 on:
   schedule:
