@@ -2270,7 +2270,7 @@ function normalizeFundRow(fund: IndexFund): FundRow {
     fund.exchange, fund.inceptionDate, fund.asOfDate, monthEnd.asOfDate,
     fund.distributions && fund.distributions.frequency, metrics.dividendYieldText, metrics.secYieldText,
     fund.cusip, fund.isin,
-    closedFundText(row),
+    fundNameText('', row),
   ].map(value => String(value ?? '').toLowerCase()).join(' ');
   return row;
 }
