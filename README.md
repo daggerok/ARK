@@ -1,25 +1,234 @@
-# ARK Invest
+# ARK Invest ETFs
 
-One of the app's features lets you select ARK Invest ETFs in the Watchlist and aggregate their holdings to see how often each ticker appears across the selected funds. Repeated holdings make overlapping exposure visible: the more selected funds include a ticker, the greater its potential influence on the portfolio; gains in that holding may help, while declines may hurt, and actual impact also depends on each fund's position size.  Another feature makes it faster and easier to find funds with stronger growth over different periods, higher dividend yields or distributions, greater Total Return (price performance plus dividends), and other key performance metrics. A single-file client-side tool that reads the generated `./api/ark` static feed (ark-funds.com ETF pages and per-fund overview, NAV-history and performance JSON — official NAV returns, expenses, net assets and whole-life NAV/market-price history — plus the official daily holdings CSV files, with SEC EDGAR N-PORT-P and Yahoo Finance as fallbacks) into a searchable ETF/asset-class catalog with per-fund tabs, watchlist aggregation, ticker copy and CSV/TXT export — the same look, feel, columns and business logic as the sibling applications.
+One searchable catalog of ARK Invest ETFs. Sort, filter and compare the funds by return, yield and cost, pick several into a Watchlist and see which holdings repeat across them. Live at https://daggerok.github.io/ARK/
 
-## Using Bun
+<a id="toc"></a>
+
+- [Contents](#english)
+  - [How to use](#how-to-use)
+  - [Features](#features)
+  - [Getting started](#getting-started)
+  - [License](#license)
+  - [Data reference](#reference)
+    - [Column types and filters](#column-filters)
+    - [Updating the data](#updating-the-data)
+      - [Data sources](#data-sources)
+      - [Metrics and caveats](#metrics)
+      - [Update controls](#update-controls)
+      - [Examples](#examples)
+    - [TypeScript and verification](#verification)
+    - [Brands table](#brands-table)
+    - [Sibling applications](#sibling-applications)
+- [Оглавление](#russian)
+  - [Как пользоваться](#kak-polzovatsya)
+  - [Возможности](#vozmozhnosti)
+  - [Запуск для разработки](#zapusk)
+  - [Лицензия](#licenziya)
+  - [Справочник по данным, на английском](#reference)
+    - [Типы колонок и фильтры](#column-filters)
+    - [Обновление данных](#updating-the-data)
+      - [Источники данных](#data-sources)
+      - [Метрики и оговорки](#metrics)
+      - [Настройки обновления](#update-controls)
+      - [Примеры](#examples)
+    - [TypeScript и проверка](#verification)
+    - [Таблица брендов](#brands-table)
+    - [Соседние приложения](#sibling-applications)
+
+---
+
+<a id="english"></a>
+
+<a id="how-to-use"></a>
+## How to use
+
+1. Open https://daggerok.github.io/ARK/
+2. Find funds with the search box or the filter row under the headers. A click on a header sorts by it, for example by `TR 1Y`, a second click turns the order around
+3. Tick `Use` on the funds you want, the choice is remembered in this browser
+4. Open the `Watchlist` tab: the holdings of the ticked funds are added up by security, and `# ETFs` says how many of the funds hold it
+5. Open `Overview`, `Holdings`, `History` or `Distributions` for the fund you ticked last. A click on a ticker in the `ETFs` column of the Watchlist switches these tabs to that fund
+6. Copy tickers or export the shown rows from the `☰` menu. The 📖 button opens the Guide with every column explained
+
+[back to contents](#toc)
+
+<a id="features"></a>
+## Features
+
+**Catalog**
+- One row per ARK Invest ETF: NAV, net assets, expense ratio, dividend and SEC yield, payment frequency, place in the 52-week range, inception, number of holdings and history rows
+- Returns: year to date, 1 year, 3, 5 and 10 years as a total (TR) and per year (CAGR), since inception, with the Return As Of date
+- Sort by any column. The table starts with the largest Net Assets, an unavailable value is a dash and sorts last in both directions
+- `Columns` menu to show or hide columns
+- `Sticky #` keeps the rank of a fund when filters hide its neighbours
+- `Asset classes` menu when the brand has more than one class
+- A closed fund keeps its row with a `Closed` badge, the search finds it by the word `closed`
+
+**Search and filters**
+- Search by ticker, fund name, category, exchange, CUSIP or ISIN, on the other tabs by the rows of that tab. Every tab keeps its own search
+- A click on the empty search box, or `/`, opens a hint with examples from the funds of this brand
+- Filter row under the headers: AND, OR, NOT, ranges, dates, regex and empty-value rules, all listed in [Column types and filters](#column-filters)
+- Column type badges with auto-detection, a click changes the type
+- `Clear Filters`, a button above the table while something narrows it
+
+**Watchlist and fund tabs**
+- Tick `Use` fund by fund, or the switch on `All ETFs` for the whole catalog
+- Watchlist adds up the holdings of the ticked funds, one row per security: `# ETFs`, `Weight Sum`, `Max Weight`
+- Repeated holdings show the overlap: the more of your funds hold a stock, the more its rise helps and its fall hurts. The real effect also depends on the weight of the stock in each fund
+- Funds whose holdings did not load are named with a `Retry` button, holdings older than 10 days are named with their date
+- Overview, Holdings, History and Distributions of the chosen fund
+
+**Export and tools**
+- `Copy Tickers` copies the tickers of the shown rows
+- `Export .csv` and `Export .txt` save the shown rows of the open tab, the TXT columns are separated by tabs
+- `Upload / Drop N-PORT XML` reads the holdings of a fund from its SEC Form N-PORT-P file in the browser, until the page is reloaded
+- `Blacklist` hides funds from the catalog and the selection
+- `Clear` resets the chosen parts of the saved state, the theme stays
+- Light, dark and auto theme
+- 📖 Guide: how the page works and a reference of every column, with one search
+- The selection, sort, filters, columns, blacklist and theme are kept only in this browser
+
+**Data**
+- A ready static feed in `api/ark`, no server and no sign-in. The sources are in [Data sources](#data-sources)
+- GitHub Actions updates it at least twice on every workday and once on Saturday, the hours are in [Update controls](#update-controls)
+- The [ETFs hub](https://daggerok.github.io/ETFs/) shows the funds of all brands in one table from the same feeds
+
+[back to contents](#toc)
+
+<a id="getting-started"></a>
+## Getting started
 
 ```bash
-bunx degit daggerok/ARK#main ./12345 && cd $_
+bunx degit daggerok/ARK#main ./ARK && cd ARK
 bun install
-bun run serve
-open http://localhost:1234
+bun run serve                      # http://localhost:1234
+bun test
+bun run build                      # the static site into dist/
+./scripts/update-data.ts -l 3      # update 3 funds as a test
+./scripts/update-data.ts --help    # every control with its default
 ```
 
-`bun run serve` starts the Parcel dev server (it copies `api/` to `dist/api`), `bun run build` writes the production site to `dist/` and `bun run build-github-pages` does the same with the `/ARK/` public URL used by the GitHub Pages workflow.
+- Stack: Bun, Parcel, Tailwind CSS 4 and plain TypeScript, the app is `src/main.tsx`
+- `bun run serve` and `bun run build` copy `api/` into `dist/api`. The committed feed is complete, the site works with no update run
+- `bun run build-github-pages` builds for the `/ARK/` public URL
+- Data: `scripts/update-data.ts` writes `api/ark`, the defaults are in `scripts/update-data.config.json`. More: [Updating the data](#updating-the-data)
+- Tickers published from TradingView are left alone by the data runs on GitHub for 60 minutes, more: [Values from TradingView](https://github.com/daggerok/investments#tradingview)
+- A pull request runs the tests and the build, a push to `main` and a finished data run publish the site to GitHub Pages
 
-The published application is available at <https://daggerok.github.io/ARK/>.
+[back to contents](#toc)
 
-### Column types and filters
+<a id="license"></a>
+## License
+
+MIT, see [LICENSE](LICENSE)
+
+ARK®, ARK Invest® and the fund names/tickers referenced here are trademarks of ARK Investment Management LLC. This is an independent, unofficial tool; it is not affiliated with, endorsed by, or sponsored by ARK Investment Management LLC or ARK ETF Trust. All data is reproduced from ARK Invest's own public fund pages and downloads, public SEC EDGAR filings and Yahoo Finance, for some tickers also from TradingView, for research purposes. All other trademarks, including index names, are the property of their respective owners. Nothing here is investment advice
+
+[back to contents](#toc)
+
+---
+
+<a id="russian"></a>
+
+Каталог ETF ARK Invest с поиском. Сортируй, фильтруй и сравнивай фонды по доходности, дивидендам и расходам, добавляй несколько в Watchlist и смотри, какие позиции в них повторяются. Открыто на https://daggerok.github.io/ARK/ - интерфейс только на английском
+
+<a id="kak-polzovatsya"></a>
+## Как пользоваться
+
+1. Открой https://daggerok.github.io/ARK/
+2. Найди фонды через строку поиска или строку фильтров под заголовками. Клик по заголовку сортирует по нему, например по `TR 1Y`, второй клик меняет порядок на обратный
+3. Отметь `Use` у нужных фондов, выбор запоминается в этом браузере
+4. Открой вкладку `Watchlist`: позиции отмеченных фондов сложены по бумагам, а `# ETFs` показывает, сколько из этих фондов держат бумагу
+5. Открой `Overview`, `Holdings`, `History` или `Distributions` для фонда, отмеченного последним. Клик по тикеру в колонке `ETFs` на вкладке Watchlist переключает эти вкладки на тот фонд
+6. Скопируй тикеры или выгрузи показанные строки через меню `☰`. Кнопка 📖 открывает Guide с объяснением каждой колонки
+
+[к оглавлению](#toc)
+
+<a id="vozmozhnosti"></a>
+## Возможности
+
+**Каталог**
+- Одна строка на каждый ETF ARK Invest: NAV, активы фонда, коэффициент расходов, дивидендная доходность и SEC yield, частота выплат, место в диапазоне 52 недель, дата запуска, число позиций и строк истории
+- Доходность: с начала года, за 1 год, за 3, 5 и 10 лет всего (TR) и в год (CAGR), с запуска фонда, с датой Return As Of
+- Сортировка по любой колонке. Таблица начинается с самых больших Net Assets, недоступное значение показано прочерком и всегда стоит в конце
+- Меню `Columns` для показа и скрытия колонок
+- `Sticky #` сохраняет место фонда в списке, когда фильтры скрывают соседей
+- Меню `Asset classes`, когда у бренда больше одного класса активов
+- Закрытый фонд остаётся в таблице с меткой `Closed`, поиск находит его по слову `closed`
+
+**Поиск и фильтры**
+- Поиск по тикеру, названию фонда, категории, бирже, CUSIP или ISIN, на других вкладках по строкам этой вкладки. У каждой вкладки свой поиск
+- Клик по пустой строке поиска или клавиша `/` открывает подсказку с примерами из фондов этого бренда
+- Строка фильтров под заголовками: И, ИЛИ, НЕ, диапазоны, даты, регулярные выражения и правила для пустых значений, всё перечислено в разделе [Типы колонок и фильтры](#column-filters)
+- Метки типов колонок с автоопределением, клик меняет тип
+- `Clear Filters`, кнопка над таблицей, пока что-то её сужает
+
+**Watchlist и вкладки фонда**
+- Отмечай `Use` у отдельных фондов или включи переключатель на `All ETFs` для всего каталога
+- Watchlist складывает позиции отмеченных фондов, одна строка на бумагу: `# ETFs`, `Weight Sum`, `Max Weight`
+- Повторяющиеся позиции показывают пересечение: чем больше твоих фондов держат акцию, тем сильнее помогает её рост и вредит падение. Настоящий эффект зависит ещё и от веса акции в каждом фонде
+- Фонды, чьи позиции не загрузились, названы рядом с кнопкой `Retry`, позиции старше 10 дней названы с их датой
+- Overview, Holdings, History и Distributions выбранного фонда
+
+**Экспорт и инструменты**
+- `Copy Tickers` копирует тикеры показанных строк
+- `Export .csv` и `Export .txt` сохраняют показанные строки открытой вкладки, в TXT колонки разделены табуляцией
+- `Upload / Drop N-PORT XML` читает позиции фонда из его файла SEC Form N-PORT-P прямо в браузере, до перезагрузки страницы
+- `Blacklist` скрывает фонды из каталога и из выбранных
+- `Clear` сбрасывает выбранные части сохранённого состояния, тема остаётся
+- Светлая, тёмная и автоматическая тема
+- 📖 Guide: как работает страница и справочник по каждой колонке, с одним поиском
+- Выбранные фонды, сортировка, фильтры, колонки, чёрный список и тема хранятся только в этом браузере
+
+**Данные**
+- Готовые статические данные в `api/ark`, без сервера и без входа. Источники в разделе [Источники данных](#data-sources)
+- GitHub Actions обновляет их не реже двух раз каждый рабочий день и один раз в субботу, часы в разделе [Настройки обновления](#update-controls)
+- [Хаб ETFs](https://daggerok.github.io/ETFs/) показывает фонды всех брендов в одной таблице из тех же данных
+
+[к оглавлению](#toc)
+
+<a id="zapusk"></a>
+## Запуск для разработки
+
+```bash
+bunx degit daggerok/ARK#main ./ARK && cd ARK
+bun install
+bun run serve                      # http://localhost:1234
+bun test
+bun run build                      # статический сайт в dist/
+./scripts/update-data.ts -l 3      # обновить 3 фонда для проверки
+./scripts/update-data.ts --help    # все настройки со значениями по умолчанию
+```
+
+- Стек: Bun, Parcel, Tailwind CSS 4 и обычный TypeScript, приложение в `src/main.tsx`
+- `bun run serve` и `bun run build` копируют `api/` в `dist/api`. Данные в репозитории полные, сайт работает без запуска обновления
+- `bun run build-github-pages` собирает сайт для публичного адреса `/ARK/`
+- Данные: `scripts/update-data.ts` пишет `api/ark`, значения по умолчанию в `scripts/update-data.config.json`. Подробнее: [Обновление данных](#updating-the-data)
+- Тикеры, опубликованные из TradingView, обновления на GitHub не трогают 60 минут, подробнее: [Значения из TradingView](https://github.com/daggerok/investments#tradingview)
+- Pull request запускает тесты и сборку, push в `main` и завершённое обновление данных публикуют сайт на GitHub Pages
+
+[к оглавлению](#toc)
+
+<a id="licenziya"></a>
+## Лицензия
+
+MIT, см. [LICENSE](LICENSE)
+
+ARK®, ARK Invest® и упомянутые здесь названия и тикеры фондов - товарные знаки ARK Investment Management LLC. Это независимый неофициальный инструмент без связи, одобрения или спонсорства со стороны ARK Investment Management LLC или ARK ETF Trust. Все данные взяты из собственных открытых страниц фондов и загрузок ARK Invest, открытых отчётов SEC EDGAR и Yahoo Finance, для некоторых тикеров также из TradingView, в исследовательских целях. Все остальные товарные знаки, включая названия индексов, принадлежат их владельцам. Здесь нет инвестиционных рекомендаций
+
+[к оглавлению](#toc)
+
+---
+
+<a id="reference"></a>
+
+Data reference: filters, sources, metrics and controls, in English only
+
+<a id="column-filters"></a>
+## Column types and filters
 
 Every column of the ETF catalog and of the Watchlist, Holdings, History and Distributions tabs has a type: text (`ABC`), number (`123`), percentage (`%`), money (`$`), date (`D`), date and time (`DT`) or time of day (`T`). The type is detected from the texts the column shows (80% of the filled cells must agree, otherwise text) and is written in the badge next to the column title: click it to cycle the type, Shift+click to return to auto-detection. Dates are read as `2024-06-15`, `6/15/2024`, `15.06.2024`, `Jun 15, 2024` or `15-Jun-2024`, date and time as `2024-06-15T09:30:00Z` or `2024-06-15 09:30`, time as `09:30`, `16:00:00` or `9:30 PM`
 
-A row of filter inputs sits under the column headers (the `Filters` button hides it; `Clear Filters`, a button above the table while something narrows it, empties these filters and the search). Filters of different columns are combined with AND, the search box applies on top, and Copy Tickers and the exports use the filtered rows. Filters and type overrides are remembered in the browser. `Sticky #` (next to `Filters`, off by default, remembered in the browser) numbers the rows by their rank in the table sorted by the current column before the column filters, so a filtered fund keeps its rank and the numbers keep gaps; the sort, the search and the category and blacklist choices rank again. The catalog starts sorted by Net Assets, largest first, unavailable values sort last in both directions, and every export starts with the `#` column. The action buttons (Copy Tickers, Upload / Drop N-PORT XML, Export .csv, Export .txt, Clear, Blacklist) sit in the `☰ Actions` menu at the right end of the toolbar: `Enter`, `Space` or the down arrow opens it, the arrows move between the items, `Esc` or a click outside closes it. The 📖 button right before ☰ opens the Guide: how the page works and a reference of every column with its type badge and header tooltip, found by one search; ✕, `Esc` or a click on the dim page closes it. The red `Clear` item opens a dialog that lists what can be reset (the selection, searches, sort order, open tab, shown columns, column filters, remembered table views and the blacklist), all ticked the first time and afterwards as they were left at the last OK; `Enter` confirms, `Esc` or a click outside cancels, the theme is always kept, so the page looks like a first visit (also after a reload)
+A row of filter inputs sits under the column headers (the `Filters` button hides it; `Clear Filters`, a button above the table while something narrows it, empties these filters and the search). Filters of different columns are combined with AND, the search box applies on top, and Copy Tickers and the exports use the filtered rows. Filters and type overrides are remembered in the browser. `Sticky #` (next to `Filters`, off by default, remembered in the browser) numbers the rows by their rank in the table sorted by the current column before the column filters, so a filtered fund keeps its rank and the numbers keep gaps; the sort, the search and the category and blacklist choices rank again. The catalog starts sorted by Net Assets, largest first, unavailable values sort last in both directions, and every export starts with the `#` column. The action buttons (Copy Tickers, Upload / Drop N-PORT XML, Export .csv, Export .txt, Clear, Blacklist) sit in the `☰ Actions` menu at the right end of the toolbar: `Enter`, `Space` or the down arrow opens it, the arrows move between the items, `Esc` or a click outside closes it. The 📖 button right before ☰ opens the Guide: how the page works and a reference of every column with its type badge and header tooltip, found by one search; ✕, `Esc` or a click on the dim page closes it. The red `Clear` item opens a dialog that lists what can be reset (the selection, searches, sort order, open tab, shown asset classes, shown columns, column filters and types, `Filters` on or off, `Sticky #`, remembered table views and the blacklist), all ticked the first time and afterwards as they were left at the last OK; `Enter` confirms, `Esc` or a click outside cancels, the theme is always kept, so the page looks like a first visit (also after a reload)
 
 Inside one filter: a space means AND, a comma means OR, a leading `!` means NOT, `?` matches an empty or unavailable value and `!?` a value that is there; a value that is unavailable matches only `?` and negated conditions. An unquoted space ends the value, so quote values that contain one (`>="2024-06-15 09:30"`)
 
@@ -32,8 +241,11 @@ Inside one filter: a space means AND, a comma means OR, a leading `!` means NOT,
 
 The `Columns` menu next to `Filters` lists every column of the ETF table from the first to the last, all of them shown by default, with a search box and the `All`, `Clear`, `Toggle` and `Reset` buttons. `Use` and `Ticker` are listed but locked. Hiding a column only removes it from the table: the filters, the sorting, the exports and Copy Tickers still use it. The choice is remembered in the browser (localStorage, never the data) and the menu is shown on the ETF catalog only
 
-The asset classes are one `Asset classes` multi-select next to the `All ETFs` pill instead of one tab per class: every class is selected by default (= all ETFs), `Only` or unchecking narrows the table, and the `All ETFs` pill is lit only while nothing narrows it (all or none of the classes checked); clicking the pill clears the selection. The choice is remembered in the browser (localStorage, never the data)
+When the brand has more than one asset class, they are one `Asset classes` multi-select next to the `All ETFs` pill: every class is selected by default (= all ETFs), `Only` or unchecking narrows the table, and the `All ETFs` pill is lit only while nothing narrows it (all or none of the classes checked); clicking the pill clears the selection. The choice is remembered in the browser (localStorage, never the data)
 
+[back to contents](#toc)
+
+<a id="updating-the-data"></a>
 ## Updating the static ARK Invest data
 
 Run the updater with Bun:
@@ -47,7 +259,10 @@ Run `bun scripts/update-data.ts -h` (or `--help`) to print every configuration v
 
 Defaults live in `scripts/update-data.config.json` (every control as a string). Explicit environment variables override the file; an `ARK_<KEY>` alias (for example `ARK_CONCURRENCY`) wins over the plain `<KEY>` when both are set. The **Update ARK Invest ETF data** GitHub Actions workflow uses the same `resolveControls` resolver: individual `workflow_dispatch` inputs are blank by default and inherit the file, the `advanced` input accepts a JSON object with any control, and the precedence is file defaults < advanced JSON < nonblank individual inputs < protected Actions variable/env. GitHub allows at most 25 inputs, so controls without an individual input (see the workflow) are set through `advanced` (for example `{"VERBOSE":"true"}`). Scheduled runs have no inputs and use the file defaults. The SEC contact comes from the environment (`SEC_UA` in your shell, the repository secret `SEC_UA` in the workflow), else from `~/.config/daggerok/sec-ua`, never from a repo file. An explicitly set environment variable wins even when empty (it clears the control), and invalid values fail with an error instead of falling back silently. All supplied filters use **AND** logic.
 
+<a id="data-sources"></a>
 ### Data sources
+
+The app reads the static feed `./api/ark`, built from: ark-funds.com ETF pages and per-fund overview, NAV-history and performance JSON - official NAV returns, expenses, net assets and whole-life NAV/market-price history - plus the official daily holdings CSV files, with SEC EDGAR N-PORT-P and Yahoo Finance as fallbacks
 
 | Block | Source |
 | --- | --- |
@@ -63,16 +278,17 @@ All issuer requests go directly to ark-funds.com with the plain User-Agent `dagg
 
 ARKB left ARK on 2026-12-14: the trust is now the 21Shares Bitcoin ETF and trades as TBIT ([8-K](https://www.sec.gov/Archives/edgar/data/1869699/000121390026129288/ea0315308-8k_21shares.htm)). The updater no longer requests it, its row keeps the last published data and carries the badge `Now TBIT since 2026-12-14`
 
+<a id="metrics"></a>
 ### Metrics and caveats
 
 Each fund carries a derived `metrics` object that powers the catalog columns shared with the sibling sites:
 
-- `ytd` / `tr1y` — official YTD and 1-year NAV returns → *YTD Return*, *TR 1Y*
-- `cagr3y` / `cagr5y` / `cagr10y` — published annualized 3Y/5Y/10Y figures → *CAGR 3Y/5Y/10Y*
-- `tr3y` / `tr5y` / `tr10y` — cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` → *TR 3Y/5Y/10Y*
-- `siAnn` — since-inception annualized → *SI Ann.*; only for funds at least one year old (and, for Yahoo-derived values, only when the history window reaches the first trade, so `HISTORY_RANGE=2y` never labels the window start as inception). Horizons longer than the fund's age (for example 3Y for a fund under three years old) are `null`: a fund younger than one year (calendar anniversary of its inception date, inclusive) publishes no 1-year or since-inception return, and no 3, 5 or 10-year one before those anniversaries, official, Yahoo-derived or retained alike
-- `dividendYield` — indicated yield (regular distributions of a year / last close) or trailing 12-month yield; `—` when no distributions are reported
-- `dividendYieldBasis` — short code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`. ARK publishes no distribution yield, so every ARK yield is an updater figure, never an official one. A retained yield keeps its code; a pre-existing row without one is derived from its `dividendYieldKind` text in `meta.json`:
+- `ytd` / `tr1y` - official YTD and 1-year NAV returns -> *YTD Return*, *TR 1Y*
+- `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
+- `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
+- `siAnn` - since-inception annualized -> *SI Ann.*; only for funds at least one year old (and, for Yahoo-derived values, only when the history window reaches the first trade, so `HISTORY_RANGE=2y` never labels the window start as inception). Horizons longer than the fund's age (for example 3Y for a fund under three years old) are `null`: a fund younger than one year (calendar anniversary of its inception date, inclusive) publishes no 1-year or since-inception return, and no 3, 5 or 10-year one before those anniversaries, official, Yahoo-derived or retained alike
+- `dividendYield` - indicated yield (regular distributions of a year / last close) or trailing 12-month yield; a dash when no distributions are reported
+- `dividendYieldBasis` - short code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`. ARK publishes no distribution yield, so every ARK yield is an updater figure, never an official one. A retained yield keeps its code; a pre-existing row without one is derived from its `dividendYieldKind` text in `meta.json`:
 
   | Code | Meaning for ARK |
   | --- | --- |
@@ -80,7 +296,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
   | `computed-trailing-12m` | sum of the last 12 months of Yahoo Finance distributions ÷ market price, used when the payment frequency cannot be inferred |
   | `null` | no yield |
 
-- `secYield` — 30-day SEC yield when published on the fund page; `null` otherwise (an honest null is never replaced by an older number)
+- `secYield` - 30-day SEC yield when published on the fund page; `null` otherwise (an honest null is never replaced by an older number)
 - Swing metrics (shared `swing` block, the formulas of the Stocks feed) from the Yahoo Finance daily closes since listing (chart API, split-adjusted, not dividend-adjusted; the published NAV and market price history is not split-adjusted), with the last close as the price. Read for every fund the run updates; a failed chart, or one that starts more than 31 days after the published history, keeps the published values; `null` (never `0`) when the history is too short:
   - `pctFrom52wHigh` - last close against the highest close of the last 52 weeks, in percent
   - `athPrice`, `athDate`, `athBasis` - highest close of the whole history, its date and the history it covers (`daily closes since <first date>`)
@@ -106,12 +322,12 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
   - `benchmarkAsOf` - last date the fund and SPY (else QQQ) have in common
 - Price ranges (shared `price-ranges` block, the rules of the Stocks feed and of the workspace pattern `price-ranges-feed`) in `api/ark/ranges.json`, not in `index.json`: per fund the lowest and highest daily close (split adjusted, not dividend adjusted) of nine windows `1W`, `1M`, `1Q`, `6M`, `1Y`, `2Y`, `3Y`, `5Y`, `10Y`, with the last close (`close`, `asOf`) and the first one (`since`), one fund per line. Read from the same Yahoo request as the swing metrics (no extra request). A window starts 7 days (1W) or 1 to 120 calendar months before the last close and includes that day; a window the fund is too young for is `null` in `low` and `high` (never a range since listing). A failed or truncated chart keeps the published entry, a fund without data has none, `generatedAt` moves only when a range moved
 - Candles (shared `candles` block, the rules of the Stocks feed and of the workspace pattern `candles-feed`) in `api/ark/candles.json`, not in `index.json`: per fund the last three candles (the one before the previous, the previous, the current) of `D`, `W`, `M`, `Q`, `Y` by daily closes (split adjusted, not dividend adjusted; a candle is `[start, low, high, close]`, a week starts on Monday, `null` for a period without bars) and the highest close before the previous and before the current month (`ath`), with the last close (`close`, `asOf`) and the first one (`since`), one fund per line. Read from the same Yahoo request as the swing metrics (no extra request). A failed or truncated chart keeps the published entry, a fund without data has none, `generatedAt` moves only when a candle moved
-- `returnsBasis` — always a non-empty label of how the returns were computed: official ARK Invest NAV total returns, Yahoo Finance adjusted close estimates, or the previous publication's label when both sources are down (never empty and never `-`). All return figures of a fund come from one source as a unit (no per-figure mixing): a figure ARK later nulls stays `null`
-- `performanceAsOf` — ISO `YYYY-MM-DD` date the returns are as of: the month-end date of the ark-funds.com performance table for official returns, the Yahoo close the derived returns end on (the last close at or before the month end); `null` when unknown. It is not the NAV date
+- `returnsBasis` - always a non-empty label of how the returns were computed: official ARK Invest NAV total returns, Yahoo Finance adjusted close estimates, or the previous publication's label when both sources are down (never empty and never `-`). All return figures of a fund come from one source as a unit (no per-figure mixing): a figure ARK later nulls stays `null`
+- `performanceAsOf` - ISO `YYYY-MM-DD` date the returns are as of: the month-end date of the ark-funds.com performance table for official returns, the Yahoo close the derived returns end on (the last close at or before the month end); `null` when unknown. It is not the NAV date
 - Every `metrics` object carries the full key set in a fixed order, with `returnsBasis` and `performanceAsOf` last; unavailable values are `null`
 
 - Official NAV returns come from ark-funds.com; market-price history and distribution-based yields come from Yahoo Finance and are estimates, not official figures
-- Unavailable values are shown as `—` and are never written as `0` (a missing N-PORT value, balance or weight is an empty cell)
+- Unavailable values are shown as a dash and are never written as `0` (a missing N-PORT value, balance or weight is an empty cell)
 - Dates such as `09/28/2026`, `Sep 28 2026` or `September 28, 2026` are read as plain calendar text, never through the local time zone, so local runs match CI
 - ARKVX (an interval fund) is excluded from the catalog; ARKY uses a structured-note holdings layout
 - The 14-fund catalog stays built in: the official ETF page lists only fund slugs (no names, CSV file names or trust data), so a new ARK fund cannot be fully described automatically. Each run reads the page and prints `NEW FUNDS (not in the ARK catalog): ...` for a fund listed there but missing from `ARK_FUNDS`, which must then be added by hand. After the index is written, `NEW FUNDS: A, B` names funds published for the first time (also when the first read failed and a later run succeeds) and `NEW FUNDS (not published yet): ...` new catalog funds whose first read failed; all of these lines are also appended to `$GITHUB_STEP_SUMMARY` under `### NEW FUNDS`. A catalog-only row whose ticker `ARK_FUNDS` no longer lists is dropped
@@ -121,11 +337,12 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - Each fund records its holdings source (official CSV or SEC EDGAR N-PORT-P fallback) and as-of date; a fund whose sources fail keeps its previously published data
 - SEC EDGAR N-PORT-P is read only when the CSV is unavailable or older than 7 days and `EDGAR_FALLBACK` is on: the filing must name the fund's own series (the series id SEC lists for the ticker under the fund's trust CIK, the fund name only when SEC lists none), the newest report period comes first, `primary_doc.xml` is read from the trust's own EDGAR folder, and it replaces the published holdings only when its report period is strictly newer than them (a current daily CSV sheet is always newer, so it is kept; an undated published sheet is kept too). N-PORT identifiers are the position's own (a derivative never takes its reference security's CUSIP or ticker), a ticker is set only for a U.S. equity traded in USD and never on two different securities, a missing weight is the filing's own value / net assets, and a missing value stays empty
 
+<a id="update-controls"></a>
 ### Update controls
 
 | Environment variable | Default | Meaning |
 | --- | --: | --- |
-| `MAX_FETCHES` | all | Batch size: with a positive value the updater continues after the committed cursor in `api/ark/update-state.json` (one cursor per filter scope, wrapping around the end of the candidate list; funds whose published figures cannot pass the data filters are not counted); empty or `0` is a full pass — every fund is refreshed in one run and the full-feed cursor is reset. A `TICKERS` run never deletes or overwrites the full-feed cursor. The run stops starting new funds after 25 minutes and still writes the index. |
+| `MAX_FETCHES` | all | Batch size: with a positive value the updater continues after the committed cursor in `api/ark/update-state.json` (one cursor per filter scope, wrapping around the end of the candidate list; funds whose published figures cannot pass the data filters are not counted); empty or `0` is a full pass - every fund is refreshed in one run and the full-feed cursor is reset. A `TICKERS` run never deletes or overwrites the full-feed cursor. The run stops starting new funds after 25 minutes and still writes the index. |
 | `REQUEST_SLEEP` | `1.5` | Minimum delay in seconds between request starts **within one worker**, including retries, for every provider (ark-funds.com, Azure holdings, Yahoo Finance, SEC EDGAR). Only the last-resort `r.jina.ai` fallback is additionally limited to one request every 3.2 seconds across all workers. |
 | `CONCURRENCY` | `2` | Number of independent fund workers. Each worker owns its request lane, so `CONCURRENCY=15` starts 15 funds at once and total run time shrinks roughly in proportion. |
 | `AUM` | `:` | Net Assets range. Each bound may be a USD amount or `K`/`M`/`B`/`T`, or one of `nano`, `micro`, `small`, `mid`, `large`. |
@@ -153,6 +370,7 @@ The data commit of the workflow (and of `investments/scripts/update-data.sh`) is
 
 The data schedule of the workflow: it starts every workday at 8:10 and 22:15, and on Saturday at 8:10 New York time, minutes computed for this repo from measured run times so that the data apps sharing a source start one after another instead of all at once. `scripts/slot-guard.ts` lets one successful run serve a slot (from one planned start to the next, read from the workflow's own cron lines): a late or second automatic start (the schedule, or a dispatch with `advanced` `{"starter":"..."}`) ends green in seconds, a manual run always runs. When every fund failed (the provider refused the runner), the workflow starts itself once more on a fresh runner (`advanced` `{"attempt":2}`), never more than once.
 
+<a id="examples"></a>
 ### Examples
 
 ```bash
@@ -164,9 +382,12 @@ AUM="1B:" TER=":0.75" bun scripts/update-data.ts
 PERFORMANCE_1Y="15:" bun scripts/update-data.ts
 ```
 
+[back to contents](#toc)
+
+<a id="verification"></a>
 ## TypeScript and verification
 
-The browser app is built with Parcel and Tailwind CSS v4: `src/index.html` carries the markup, `src/index.css` the styles and `src/main.tsx` is the TypeScript of the app, with no `tsconfig.json` needed. Bun runs TypeScript out of the box. GitHub Pages is deployed by `.github/workflows/github-pages.yml`.
+The browser app lives in `src/`: `index.html` is the markup, `index.css` Tailwind CSS 4 with the component styles, `main.tsx` the TypeScript app. Parcel bundles them into `dist/`. Bun runs TypeScript out of the box, so there is no `tsconfig.json` and no `typescript` package, and none is added. `.github/workflows/github-pages.yml` deploys `dist/` to GitHub Pages
 
 Verification before every publish:
 
@@ -177,8 +398,11 @@ bun build --target=bun scripts/update-data.ts --outfile=/dev/null
 git diff --check
 ```
 
-Config, README and `--help` parity, workflow shape and parser checks all run as part of `bun test`.
+`bun test` runs `scripts/update-data.test.ts`, small samples inside the file, and checks that the config file has exactly the controls of the updater. It does not check types
 
+[back to contents](#toc)
+
+<a id="brands-table"></a>
 ## Brands table
 
 | Brand | Where to get the data |
@@ -213,6 +437,9 @@ Config, README and `--help` parity, workflow shape and parser checks all run as 
 | **WisdomTree** | [wisdomtree.com](https://www.wisdomtree.com/investments) \| [WisdomTree](https://daggerok.github.io/WisdomTree/) |
 | **Xtrackers** | [etf.dws.com](https://etf.dws.com/en-us/etf-products/) \| [Xtrackers](https://daggerok.github.io/Xtrackers/) |
 
+[back to contents](#toc)
+
+<a id="sibling-applications"></a>
 ## Sibling applications
 
 | Application | Data provider | Repository |
@@ -247,8 +474,4 @@ Config, README and `--help` parity, workflow shape and parser checks all run as 
 | WisdomTree | WisdomTree product table + SEC EDGAR N-PORT-P + Yahoo Finance | [WisdomTree](https://github.com/daggerok/WisdomTree) |
 | Xtrackers | Official DWS catalog/US sitemap + PDP/XLSX + SEC N-PORT-P holdings fallback + Yahoo Finance daily prices/history/dividends | [Xtrackers](https://github.com/daggerok/Xtrackers) |
 
-## License
-
-[MIT](./LICENSE) - same as all sibling ETF repositories
-
-ARK®, ARK Invest® and the fund names/tickers referenced here are trademarks of ARK Investment Management LLC. This is an independent, unofficial tool; it is not affiliated with, endorsed by, or sponsored by ARK Investment Management LLC or ARK ETF Trust. All data is reproduced from ARK Invest's own public fund pages and downloads, public SEC EDGAR filings and Yahoo Finance for research purposes. All other trademarks, including index names, are the property of their respective owners.
+[back to contents](#toc)
