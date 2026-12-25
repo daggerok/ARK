@@ -745,8 +745,14 @@
       "Market Price": "19.37",
       "NAV": "19.41",
       "Premium/Discount": "-0.2061%"
+    },
+    {
+      "Date": "Dec 24 2026",
+      "Market Price": "19.39",
+      "NAV": "19.43",
+      "Premium/Discount": "-0.2059%"
     }
   ],
   "ticker": "ARKE",
-  "totalRows": 123
+  "totalRows": 124
 }

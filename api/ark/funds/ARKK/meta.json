@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "aum": "$5,837 Million",
   "aumValue": 5837000000,
   "category": "Thematic Equity",
-  "closePrice": "$76.74",
-  "closePriceValue": 76.74,
+  "closePrice": "$77.20",
+  "closePriceValue": 77.2,
   "dataFile": "funds/ARKK/meta.json",
   "distributions": {
     "dividend": "$0.3640",
@@ -48,9 +48,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkk",
-  "generatedAt": "2026-12-25T05:34:44Z",
+  "generatedAt": "2026-12-25T19:18:05Z",
   "history": {
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "headers": [
       "Date",
       "NAV",
@@ -65,7 +65,7 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3054
+    "totalRows": 3055
   },
   "holdings": {
     "asOfDate": "Dec 24 2026",
@@ -110,10 +110,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Innovation ETF",
-  "nav": "$76.76",
-  "navValue": 76.76,
-  "premiumDiscount": "-0.0261%",
-  "premiumDiscountValue": -0.0261,
+  "nav": "$77.17",
+  "navValue": 77.17,
+  "premiumDiscount": "0.0389%",
+  "premiumDiscountValue": 0.0389,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
