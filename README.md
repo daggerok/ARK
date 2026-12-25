@@ -51,15 +51,17 @@ Defaults live in `scripts/update-data.config.json` (every control as a string). 
 
 | Block | Source |
 | --- | --- |
-| Catalog (the 14 ARK ETFs) | `https://www.ark-funds.com/our-etfs/` (the official [ETF overview page](https://www.ark-funds.com/our-etfs/); ARKVX, an interval fund, is excluded) |
+| Catalog (13 ARK ETFs, plus ARKB with its last ARK data) | `https://www.ark-funds.com/our-etfs/` (the official [ETF overview page](https://www.ark-funds.com/our-etfs/); ARKVX, an interval fund, is excluded) |
 | Fund facts per fund | `https://www.ark-funds.com/api/fund/overview/{ID}` (the JSON behind each fund page, e.g. [ARKK](https://www.ark-funds.com/funds/arkk); the page ID is discovered from the page at run time) |
 | Holdings per fund | `https://assets.ark-funds.com/fund-documents/funds-etf-csv/{FUND}_HOLDINGS.csv` (the official daily holdings CSV linked from each fund page; ARKY uses a structured-note layout) |
 | Daily history | `https://www.ark-funds.com/api/fund/nav-historical-change/{ID}` (official NAV and market-price history) |
 | Returns | `https://www.ark-funds.com/api/fund/performance/{ID}` (official month-end and quarter-end NAV returns) |
 | Distributions | Yahoo Finance chart API dividend events (ARK publishes no dividend-history endpoint) |
-| Fallback | SEC EDGAR N-PORT-P (ARK ETF Trust, CIK 0001579982; Ark 21Shares Bitcoin ETF, CIK 0001869699) + Yahoo Finance chart API as fallbacks |
+| Fallback | SEC EDGAR N-PORT-P (ARK ETF Trust, CIK 0001579982; ARKB until 2026-12-14, CIK 0001869699) + Yahoo Finance chart API as fallbacks |
 
 All issuer requests go directly to ark-funds.com with the plain User-Agent `daggerok ETF feed` (the `SEC_UA` contact goes to sec.gov only). The site's Cloudflare WAF answers HTTP 403 to any User-Agent that contains a URL (the crawler-style `(+https://github.com/…)`) and challenges browser User-Agents sent from a non-browser TLS stack, so the updater deliberately uses neither. A first HTTP 403 is retried once directly (a transient WAF challenge may pass); if that is denied too, this very request and all remaining issuer requests go through the read-only `r.jina.ai` reader (one `[ issuer    ]` notice; that reader is limited to roughly 20 requests per minute, so proxied requests are spaced at least 3.2 seconds apart across the whole run and retried at most once). A previously published fund page ID is reused when the overview endpoint confirms it still answers for the same ticker, which skips the heaviest page download on repeat runs; IDs are never hard-coded. Holdings CSVs, SEC EDGAR and Yahoo Finance are always fetched directly. A fund is either fully refreshed or kept exactly as published: when a required source fails (official fund page, overview, NAV history, performance, holdings CSV, Yahoo chart) the fund's previous complete state stays untouched and the run reports it as failed. The workflow may therefore commit a partial run safely. A fund that has never been published is written best-effort from whatever sources answered, and so is a fund launched in the last 60 days with no official history published yet (the issuer has no NAV history for it in its first days, Capital-Group CGBI and CGMI in November 2026): its empty NAV history is not a failed source. A run in which every selected fund failed exits non-zero.
+
+ARKB left ARK on 2026-12-14: the trust is now the 21Shares Bitcoin ETF and trades as TBIT ([8-K](https://www.sec.gov/Archives/edgar/data/1869699/000121390026129288/ea0315308-8k_21shares.htm)). The updater no longer requests it, its row keeps the last published data and carries the badge `Now TBIT since 2026-12-14`
 
 ### Metrics and caveats
 
@@ -131,7 +133,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 | `DIVIDEND_YIELD` | `:` | Dividend-yield percentage range. |
 | `SEC_YIELD` | `:` | 30-day SEC yield percentage range. |
 | `CATEGORY` | all | Case-insensitive substring of the fund category, e.g. `Thematic`. |
-| `TICKERS` | all | Space-, comma- or semicolon-separated ticker allowlist, e.g. `ARKK ARKW ARKG ARKB`; a ticker that is neither in the ARK catalog nor a published fund is an error before any request (nothing is written). |
+| `TICKERS` | all | Space-, comma- or semicolon-separated ticker allowlist, e.g. `ARKK ARKW ARKG ARKX`; a ticker that is neither in the ARK catalog nor a published fund is an error before any request (nothing is written). |
 | `PERFORMANCE_YTD` / `_1Y` / `_3Y` / `_5Y` / `_10Y` | `:` | Official annualized NAV return ranges in %; a bounded range excludes funds without that figure. |
 | `TOTAL_RETURN_YTD` / `_1Y` / `_3Y` / `_5Y` / `_10Y` | `:` | Cumulative NAV total-return ranges in %; a bounded range excludes funds without that figure. |
 | `HOLDINGS_PAGE_SIZE` | `250` | Rows in each generated current-holdings JSON page. |
@@ -157,7 +159,7 @@ The data schedule of the workflow: it starts every workday at 8:10 and 22:15, an
 ./scripts/update-data.ts -l 3   # for tests: 3 funds, same as MAX_FETCHES=3
 MAX_FETCHES=3 bun scripts/update-data.ts
 CONCURRENCY=15 bun scripts/update-data.ts
-TICKERS="ARKK ARKW ARKG ARKB" bun scripts/update-data.ts
+TICKERS="ARKK ARKW ARKG ARKX" bun scripts/update-data.ts
 AUM="1B:" TER=":0.75" bun scripts/update-data.ts
 PERFORMANCE_1Y="15:" bun scripts/update-data.ts
 ```
