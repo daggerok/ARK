@@ -404,8 +404,15 @@ export const HOLDINGS_HEADERS = ['Name', 'Ticker', 'Identifier', 'Weight', 'Mark
 export const ARKY_HOLDINGS_HEADERS = ['Name', 'Ticker', 'Identifier', 'Weight', 'Market Value', 'Shares Held', 'Asset Category', 'Notional per Note'] as const;
 /** Funds whose holdings legitimately fail a holdingsGuard check (geared, futures, look-through, top-N lists): ticker, or '*' for every fund -> relaxed checks. */
 export const HOLDINGS_GUARD_RELAX: Record<string, string[]> = {};
-/** Funds the issuer closed, each confirmed from an SEC filing or the issuer notice (`source`): never fetched or guarded, last published data kept, index row marked closed. */
-export const CLOSED_FUNDS: ClosedFund[] = [];
+/** Funds the issuer closed or gave away, each confirmed from an SEC filing or the issuer notice (`source`): never fetched or guarded, last published data kept, index row marked closed. */
+export const CLOSED_FUNDS: ClosedFund[] = [
+  // not liquidated: the trust became 21Shares Bitcoin ETF, its shares trade as TBIT since this day (8-K, item 8.01)
+  { ticker: 'ARKB', closed: '2026-12-14', source: 'https://www.sec.gov/Archives/edgar/data/1869699/000121390026129288/ea0315308-8k_21shares.htm' },
+];
+/** Funds of CLOSED_FUNDS that trade on at another issuer: the new ticker (the badge says `Now <ticker>`, not `Closed`) and the new fund page. */
+export const RENAMED_FUNDS: Record<string, { renamedTo: string; fundPage: string }> = {
+  ARKB: { renamedTo: 'TBIT', fundPage: 'https://www.21shares.com/en-us/products-us/arkb' },
+};
 export const HISTORY_HEADERS = ['Date', 'NAV', 'Market Price', 'Premium/Discount'] as const;
 export const YAHOO_HISTORY_HEADERS = ['Date', 'Close', 'Adj Close', 'Volume'] as const;
 
@@ -3113,7 +3120,7 @@ export async function runUpdater(options: RunUpdaterOptions = {}): Promise<RunUp
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const dividendCharts = dividendsTap(rangeRows.fetchChart);
   const benchRows = benchmarkTap(dividendCharts.fetchChart, benchmarks);
-  const sortedEntries = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds([...indexEntries.values()].sort((a, b) => cleanText(a.ticker).localeCompare(cleanText(b.ticker))), CLOSED_FUNDS)), {
+  const sortedEntries = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds([...indexEntries.values()].sort((a, b) => cleanText(a.ticker).localeCompare(cleanText(b.ticker))), CLOSED_FUNDS).map((row) => ({ ...row, ...RENAMED_FUNDS[cleanText(row.ticker)] }))), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo ? [] : updatedTickers, previous: previousRows, concurrency: config.concurrency,
     onError: (ticker, error) => onNote(`[ ${'swing'.padEnd(9)} ] ${ticker}: ${error instanceof Error ? error.message : cleanText(error)}; published swing metrics kept`),

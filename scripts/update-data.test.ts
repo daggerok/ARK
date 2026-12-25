@@ -933,12 +933,28 @@ describe('pipeline 2', () => {
         const rows = JSON.parse(closed['/index.json']).funds;
         expect(rows).toHaveLength(14);
         expect(rows.find((row: any) => row.ticker === 'ARKK')).toMatchObject({ status: 'closed', closedDate: '2026-10-01', closedSource: entry.source, dataFile: 'funds/ARKK/meta.json' });
-        expect(rows.filter((row: any) => row.status === 'closed')).toHaveLength(1);
+        expect(rows.filter((row: any) => row.status === 'closed').map((row: any) => row.ticker)).toEqual(['ARKB', 'ARKK']);
         await main([], env, { apiRoot: root, clients, referenceDate: REF, ...quiet });
         expect(await snapshot()).toEqual(closed);
       } finally {
         CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
       }
+    });
+  });
+
+  test('ARKB left ARK and trades as TBIT: never requested, its row says renamed and links the new issuer', async () => {
+    await withTempRoot(async (root) => {
+      const calls: string[] = [];
+      const base = clientsFor({});
+      const record = (fetchOne: (url: string) => Promise<ReturnType<typeof respondWith>>) => async (url: string) => { calls.push(url); return fetchOne(url); };
+      const clients = { ...base, ark: record(base.ark), azure: record(base.azure), yahoo: record(base.yahoo), sec: record(base.sec) };
+      const report = await main([], { TICKERS: 'ARKB ARKK', EDGAR_FALLBACK: '0', REQUEST_SLEEP: '0' }, { apiRoot: root, clients, referenceDate: REF, ...quiet });
+      expect(calls.filter((url) => /arkb/i.test(url))).toEqual([]);
+      expect(report?.processedTickers).toEqual(['ARKK']);
+      expect(report?.failedTickers).toEqual([]);
+      const rows = JSON.parse(await readFile(join(root, 'index.json'), 'utf8')).funds;
+      expect(rows.find((row: any) => row.ticker === 'ARKB')).toMatchObject({ status: 'closed', closedDate: '2026-12-14', renamedTo: 'TBIT', fundPage: 'https://www.21shares.com/en-us/products-us/arkb' });
+      expect(rows.filter((row: any) => 'renamedTo' in row)).toHaveLength(1);
     });
   });
 
@@ -1057,9 +1073,9 @@ describe('pipeline 3', () => {
       const a = await batch({ MAX_FETCHES: '5' });
       const b = await batch({ MAX_FETCHES: '5' });
       const c = await batch({ MAX_FETCHES: '5' });
-      expect(c.selectedTickers).toHaveLength(5); // 14 funds: 5 + 5 + 5 wraps instead of a short last batch
+      expect(c.selectedTickers).toHaveLength(5); // 13 open funds: 5 + 5 + 5 wraps instead of a short last batch
       expect(new Set([...a.selectedTickers, ...b.selectedTickers]).size).toBe(10);
-      expect(c.selectedTickers.slice(4)).toEqual(a.selectedTickers.slice(0, 1));
+      expect(c.selectedTickers.slice(3)).toEqual(a.selectedTickers.slice(0, 2));
       const state = await readJson(join(root, 'update-state.json'));
       const fullScope = Object.keys(state.scopes)[0];
       await batch({ TICKERS: 'ARKK ARKY', MAX_FETCHES: '1' });
@@ -1076,10 +1092,10 @@ describe('pipeline 3', () => {
       let clock = 0;
       const base = clientsFor({});
       const clients = { ...base, ark: async (url: string) => { if (url.includes('/api/fund/overview/')) clock += 10_000; return base.ark(url); } };
-      const config = quietConfig({ MAX_FETCHES: '3', CONCURRENCY: '1', EDGAR_FALLBACK: '0', TICKERS: 'ARKK ARKB ARKQ' });
+      const config = quietConfig({ MAX_FETCHES: '3', CONCURRENCY: '1', EDGAR_FALLBACK: '0', TICKERS: 'ARKK ARKD ARKQ' });
       const report = await runUpdater({ config, apiRoot: root, clients, referenceDate: REF, runtime: { now: () => clock, sleep: async () => undefined }, deadlineMs: 5_000, ...quiet });
       expect(report.deadlineReached).toBe(true);
-      expect(report.processedTickers).toEqual(['ARKB', 'ARKK']); // ARKB fails fast, ARKK burns the budget, ARKQ is never started
+      expect(report.processedTickers).toEqual(['ARKD', 'ARKK']); // ARKD fails fast, ARKK burns the budget, ARKQ is never started
       expect(report.nextCursor).toBe(2);
       expect((await readJson(join(root, 'index.json'))).funds).toHaveLength(14);
     });
@@ -1263,7 +1279,7 @@ describe('pipeline 4', () => {
     await withTempRoot(async (root) => {
       await run(root, { TICKERS: 'ARKK', EDGAR_FALLBACK: '0' });
       const index = await readJson(join(root, 'index.json'));
-      index.funds = index.funds.filter((row: any) => !['ARKB', 'ARKY'].includes(row.ticker)); // two funds the feed never listed
+      index.funds = index.funds.filter((row: any) => !['ARKQ', 'ARKY'].includes(row.ticker)); // two funds the feed never listed
       await Bun.write(join(root, 'index.json'), JSON.stringify(index));
       process.env.GITHUB_STEP_SUMMARY = join(root, 'summary.md');
       const lines: string[] = [];
@@ -1271,13 +1287,13 @@ describe('pipeline 4', () => {
       console.log = (line: unknown) => { if (/^NEW FUNDS/.test(String(line))) lines.push(String(line)); };
       try {
         await run(root, { TICKERS: 'ARKK ARKY', EDGAR_FALLBACK: '0' });
-        expect(lines).toEqual(['NEW FUNDS: ARKY', 'NEW FUNDS (not published yet): ARKB']);
-        expect(await readFile(process.env.GITHUB_STEP_SUMMARY, 'utf8')).toBe('### NEW FUNDS\n\nNEW FUNDS: ARKY\nNEW FUNDS (not published yet): ARKB\n');
+        expect(lines).toEqual(['NEW FUNDS: ARKY', 'NEW FUNDS (not published yet): ARKQ']);
+        expect(await readFile(process.env.GITHUB_STEP_SUMMARY, 'utf8')).toBe('### NEW FUNDS\n\nNEW FUNDS: ARKY\nNEW FUNDS (not published yet): ARKQ\n');
         lines.length = 0;
         await run(root, { TICKERS: 'ARKK ARKY', EDGAR_FALLBACK: '0' });
         expect(lines).toEqual([]);
-        await run(root, { TICKERS: 'ARKB', EDGAR_FALLBACK: '0' });
-        expect(lines).toEqual(['NEW FUNDS: ARKB']);
+        await run(root, { TICKERS: 'ARKQ', EDGAR_FALLBACK: '0' });
+        expect(lines).toEqual(['NEW FUNDS: ARKQ']);
       } finally {
         console.log = log;
       }
@@ -1505,7 +1521,7 @@ describe('network 2', () => {
       await withTempRoot(async (root) => {
         let active = 0;
         let peak = 0;
-        const config = quietConfig({ TICKERS: 'ARKB ARKD ARKE ARKF ARKG ARKI', CONCURRENCY: String(concurrency), EDGAR_FALLBACK: '0' });
+        const config = quietConfig({ TICKERS: 'ARKD ARKE ARKF ARKG ARKI ARKK', CONCURRENCY: String(concurrency), EDGAR_FALLBACK: '0' });
         const clients = createRequestClients(config, {
           fetchImpl: async () => {
             peak = Math.max(peak, ++active);
