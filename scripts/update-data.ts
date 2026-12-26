@@ -4,10 +4,10 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 import { appendFile, mkdir, readFile, readdir, writeFile, rm, rename } from 'node:fs/promises';
 import { existsSync, readFileSync } from 'node:fs';
-import path from 'node:path';
+import * as path from 'node:path';
 import { AsyncLocalStorage } from 'node:async_hooks';
 
 // --- TLS trust store (identical in every ETF repo) ---
@@ -136,11 +136,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -323,7 +323,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -358,7 +358,7 @@ export const ARK_CATALOG_URL = `${ARK_SITE}/our-etfs/`;
 const SEC_FUND_TICKERS_URL = 'https://www.sec.gov/files/company_tickers_mf.json';
 const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json';
 const YAHOO_CHART_URL = 'https://query1.finance.yahoo.com/v8/finance/chart';
-const API_ROOT = path.join(path.dirname(outputFileURLToPath(import.meta.url)), '..', 'api', 'ark');
+const API_ROOT = path.join(__dirname, '..', 'api', 'ark');
 const INDEX_FILE = path.join(API_ROOT, 'index.json');
 const STATE_FILE = path.join(API_ROOT, 'update-state.json');
 const DEFAULT_HOLDINGS_PAGE_SIZE = 250;
@@ -712,7 +712,7 @@ export function parseArkHoldingsCsv(text: string, tickerValue: string, modifiedA
 
 export function parseArkCatalogHtml(html: string): ArkFund[] {
   const discovered = new Set<string>();
-  for (const match of String(html).matchAll(/\/funds\/([a-z0-9]+)/gi)) {
+  for (const match of Array.from(String(html).matchAll(/\/funds\/([a-z0-9]+)/gi))) {
     const ticker = String(match[1]).toUpperCase();
     if (ARK_FUND_BY_TICKER.has(ticker)) discovered.add(ticker);
   }
@@ -725,8 +725,8 @@ const NON_ETF_SLUGS: ReadonlySet<string> = new Set(['ARKVX']);
 /** Every `/funds/<slug>` on the official ETF page, upper-cased: the only official discovery source for ARK funds. */
 export function parseArkCatalogSlugs(html: string): string[] {
   const slugs = new Set<string>();
-  for (const match of String(html).matchAll(/\/funds\/([a-z]{3,6})(?![a-z0-9-])/gi)) slugs.add(String(match[1]).toUpperCase());
-  return [...slugs].sort();
+  for (const match of Array.from(String(html).matchAll(/\/funds\/([a-z]{3,6})(?![a-z0-9-])/gi))) slugs.add(String(match[1]).toUpperCase());
+  return Array.from(slugs).sort();
 }
 
 /** Tickers the official page lists that are neither in the built-in catalog nor a known non-ETF. */
@@ -745,7 +745,7 @@ function record(value: unknown): JsonRecord {
 
 function detailsItems(html: string): Map<string, string> {
   const items = new Map<string, string>();
-  for (const match of String(html).matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi)) {
+  for (const match of Array.from(String(html).matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/gi))) {
     const body = match[1];
     const span = /<span\b[^>]*>([\s\S]*?)<\/span>/i.exec(body);
     if (!span || span.index === undefined) continue;
@@ -802,14 +802,14 @@ export function parseArkNavHistory(payload: unknown): ArkDailyPoint[] {
       : null;
     byDate.set(date, { date, nav, marketPrice, premiumDiscount });
   }
-  return [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
+  return Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
 }
 
 function htmlTableRows(fragment: string): string[][] {
   const rows: string[][] = [];
-  for (const rowMatch of String(fragment).matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+  for (const rowMatch of Array.from(String(fragment).matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
     const cells: string[] = [];
-    for (const cellMatch of rowMatch[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)) cells.push(htmlText(cellMatch[1]));
+    for (const cellMatch of Array.from(rowMatch[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi))) cells.push(htmlText(cellMatch[1]));
     if (cells.length) rows.push(cells);
   }
   return rows;
@@ -1090,7 +1090,7 @@ export function formatDistributionFrequency(value: unknown): string {
 export function inferDistributionFrequency(exDates: string[], referenceDate = new Date()): string | null {
   const cutoff = new Date(referenceDate.getTime() - 400 * 86_400_000).toISOString().slice(0, 10);
   const through = referenceDate.toISOString().slice(0, 10);
-  const recent = [...new Set(exDates.map(toIsoDate).filter((date) => date && date >= cutoff && date <= through))].sort();
+  const recent = Array.from(new Set(exDates.map(toIsoDate).filter((date) => date && date >= cutoff && date <= through))).sort();
   if (!recent.length) return null;
   if (recent.length < 3) return 'Unknown';
   const gaps = recent.slice(1).map((date, index) => (Date.parse(date) - Date.parse(recent[index])) / 86_400_000).filter((gap) => gap > 0);
@@ -1350,7 +1350,7 @@ function parseReturnRanges(env: Record<string, string | undefined>, prefix: 'PER
 export function readConfig(env: Record<string, string | undefined> = process.env): UpdaterConfig {
   const tickers = envValue(env, 'TICKERS').split(/[\s,;]+/).map((value) => tickerOrBlank(value)).filter(Boolean);
   const unknown = tickers.filter((ticker) => !ARK_FUND_BY_TICKER.has(ticker));
-  if (unknown.length) throw new Error(`TICKERS contains unsupported ARK ETF(s): ${[...new Set(unknown)].join(', ')}`);
+  if (unknown.length) throw new Error(`TICKERS contains unsupported ARK ETF(s): ${Array.from(new Set(unknown)).join(', ')}`);
   return {
     concurrency: parsePositiveInt(envValue(env, 'CONCURRENCY'), DEFAULT_CONCURRENCY),
     requestSleepSeconds: parseNonNegativeDecimal(envValue(env, 'REQUEST_SLEEP'), DEFAULT_REQUEST_SLEEP),
@@ -2917,7 +2917,7 @@ function mergeCatalogEntries(previousRows: JsonRecord[], live: string[]): Map<st
 
 function sumIndexCounts(entries: Iterable<JsonRecord>, key: 'holdings' | 'history'): number {
   let total = 0;
-  for (const entry of entries) total += Math.max(0, numberOrNull(entry[key]) ?? 0);
+  for (const entry of Array.from(entries)) total += Math.max(0, numberOrNull(entry[key]) ?? 0);
   return total;
 }
 
@@ -3113,12 +3113,12 @@ export async function runUpdater(options: RunUpdaterOptions = {}): Promise<RunUp
     if (meta) await writeJsonIfChanged(metaPath, { ...meta, category });
   }
   // dataFile mirrors the files on disk: a row without funds/<T>/meta.json points nowhere.
-  for (const entry of indexEntries.values()) {
+  for (const entry of Array.from(indexEntries.values())) {
     const ticker = cleanText(entry.ticker);
     entry.dataFile = existsSync(path.join(apiRoot, 'funds', ticker, 'meta.json')) ? `funds/${ticker}/meta.json` : null;
   }
   // Every row (fresh, kept, unselected, legacy) carries the same key set, the code next to the yield it describes.
-  for (const entry of indexEntries.values()) entry.metrics = withYieldBasisKey(record(entry.metrics), apiRoot, cleanText(entry.ticker));
+  for (const entry of Array.from(indexEntries.values())) entry.metrics = withYieldBasisKey(record(entry.metrics), apiRoot, cleanText(entry.ticker));
   // the 52-week range of every row from its published history pages (shared range-52w block); the swing metrics from
   // the Yahoo daily closes of the funds this run updated, the others keep their published ones (shared swing block);
   // the dividend and the benchmark metrics and the price ranges of ranges.json and the candles of candles.json read the Yahoo daily chart of the swing request
@@ -3130,7 +3130,7 @@ export async function runUpdater(options: RunUpdaterOptions = {}): Promise<RunUp
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const dividendCharts = dividendsTap(rangeRows.fetchChart);
   const benchRows = benchmarkTap(dividendCharts.fetchChart, benchmarks);
-  const sortedEntries = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds([...indexEntries.values()].sort((a, b) => cleanText(a.ticker).localeCompare(cleanText(b.ticker))), CLOSED_FUNDS).map((row) => ({ ...row, ...RENAMED_FUNDS[cleanText(row.ticker)] }))), {
+  const sortedEntries = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds(Array.from(indexEntries.values()).sort((a, b) => cleanText(a.ticker).localeCompare(cleanText(b.ticker))), CLOSED_FUNDS).map((row): JsonRecord => ({ ...row, ...RENAMED_FUNDS[cleanText(row.ticker)] }))), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo ? [] : updatedTickers, previous: previousRows, concurrency: config.concurrency,
     onError: (ticker, error) => onNote(`[ ${'swing'.padEnd(9)} ] ${ticker}: ${error instanceof Error ? error.message : cleanText(error)}; published swing metrics kept`),
@@ -3199,7 +3199,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 export function resolveControls(
   file: unknown = {},
@@ -3271,7 +3271,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
   return report;
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch((error: unknown) => {
     const detail = error instanceof Error ? error.message : cleanText(error);
     console.error(`[ ${'error'.padEnd(9)} ] ${cleanText(detail)}`);

@@ -1,5 +1,6 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { mkdir, mkdtemp, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
@@ -251,7 +252,7 @@ beforeEach(() => {
   process.env.TZ = 'UTC';
 });
 afterEach(() => {
-  for (const [key, value] of savedEnv) { if (value === undefined) delete process.env[key]; else process.env[key] = value; }
+  for (const [key, value] of Array.from(savedEnv)) { if (value === undefined) delete process.env[key]; else process.env[key] = value; }
   globalThis.fetch = originalFetch;
   process.exitCode = 0;
 });
