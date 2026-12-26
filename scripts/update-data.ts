@@ -569,7 +569,7 @@ export function categoryForType(rawType: string, fallback: string): string {
   const type = cleanText(rawType).toLowerCase();
   if (/digital asset|bitcoin|crypto/.test(type)) return 'Digital Assets';
   if (/autocall|structured income|income etf/.test(type)) return 'Structured Income';
-  if (/buffer|defined outcome|di[e]?t/.test(type)) return 'Defined Outcome';
+  if (/buffer|defined outcome|\bdie?t\b/.test(type)) return 'Defined Outcome';
   return fallback;
 }
 
@@ -3102,6 +3102,16 @@ export async function runUpdater(options: RunUpdaterOptions = {}): Promise<RunUp
     nextCursor = total ? (startCursor + Math.min(nextFundIndex, selectedFunds.length)) % total : 0;
   }
 
+  // a closed fund is never fetched again, so its published category follows the list
+  for (const { ticker } of CLOSED_FUNDS) {
+    const category = ARK_FUNDS.find((fund) => fund.ticker === ticker)?.category;
+    const entry = indexEntries.get(ticker);
+    if (!category || !entry) continue;
+    entry.category = category;
+    const metaPath = path.join(apiRoot, 'funds', ticker, 'meta.json');
+    const meta = await readJsonRecord(metaPath);
+    if (meta) await writeJsonIfChanged(metaPath, { ...meta, category });
+  }
   // dataFile mirrors the files on disk: a row without funds/<T>/meta.json points nowhere.
   for (const entry of indexEntries.values()) {
     const ticker = cleanText(entry.ticker);
