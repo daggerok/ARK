@@ -30,7 +30,7 @@
       "asOfDate": "Dec 14 2026",
       "aum": "$1,570 Million",
       "aumValue": 1570000000,
-      "category": "Defined Outcome",
+      "category": "Digital Assets",
       "closePrice": "$15.40",
       "closePriceValue": 15.4,
       "closedDate": "2026-12-14",
@@ -1837,5 +1837,5 @@
       "ticker": "PRNT"
     }
   ],
-  "generatedAt": "2026-12-25T19:19:02Z"
+  "generatedAt": "2026-12-26T02:08:54Z"
 }
