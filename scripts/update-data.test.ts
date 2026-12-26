@@ -2,7 +2,7 @@
 /// <reference types="bun" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
-import { mkdir, mkdtemp, readFile, readdir, rm, stat } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, readdir, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
@@ -46,6 +46,7 @@ import {
   isCertError,
   isoStamp,
   jinaReaderUrl,
+  categoryForType,
   main,
   mergeHistoryRows,
   nportIsFresh,
@@ -939,6 +940,24 @@ describe('pipeline 2', () => {
       } finally {
         CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
       }
+    });
+  });
+
+  test('the DIET buffer word does not match inside another word', () => {
+    expect(categoryForType('Commodity Trust', 'Digital Assets')).toBe('Digital Assets');
+    expect(categoryForType('DIET Buffer', 'Equity')).toBe('Defined Outcome');
+    expect(categoryForType('Active DIET ETF', 'Equity')).toBe('Defined Outcome');
+  });
+
+  test('a closed fund takes its published category from the list, in the index row and in meta.json', async () => {
+    await withTempRoot(async (root) => {
+      await mkdir(join(root, 'funds', 'ARKB'), { recursive: true });
+      await writeFile(join(root, 'funds', 'ARKB', 'meta.json'), JSON.stringify({ ticker: 'ARKB', category: 'Defined Outcome' }));
+      await writeFile(join(root, 'index.json'), JSON.stringify({ funds: [{ ticker: 'ARKB', category: 'Defined Outcome', metrics: {} }] }));
+      await main([], { TICKERS: 'ARKK', EDGAR_FALLBACK: '0', REQUEST_SLEEP: '0' }, { apiRoot: root, clients: clientsFor({}), referenceDate: REF, ...quiet });
+      const rows = JSON.parse(await readFile(join(root, 'index.json'), 'utf8')).funds;
+      expect(rows.find((row: any) => row.ticker === 'ARKB').category).toBe('Digital Assets');
+      expect(JSON.parse(await readFile(join(root, 'funds', 'ARKB', 'meta.json'), 'utf8')).category).toBe('Digital Assets');
     });
   });
 
