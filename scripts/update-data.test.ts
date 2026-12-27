@@ -10,6 +10,7 @@ import {
   ARK_FUNDS,
   ARKY_HOLDINGS_HEADERS,
   CLOSED_FUNDS,
+  parse21SharesPage,
   CONTROL_NAMES,
   DEFAULT_SEC_UA,
   HOLDINGS_GUARD_RELAX,
@@ -313,10 +314,10 @@ describe('controls 2', () => {
 
   test('ranges and filters: exact parsing, AND semantics, a bounded return excludes funds without that figure', () => {
     const config = readConfig({
-      TICKERS: 'arkk, ARKY ARKB', CATEGORY: 'Equity', REQUEST_SLEEP: '2.25', CONCURRENCY: '3', MAX_FETCHES: '4',
+      TICKERS: 'arkk, ARKY TBIT', CATEGORY: 'Equity', REQUEST_SLEEP: '2.25', CONCURRENCY: '3', MAX_FETCHES: '4',
       AUM: '1B:', TER: ':0.75', PERFORMANCE_3Y: '10:30', TOTAL_RETURN_5Y: '-50:100', EDGAR_FALLBACK: '0',
     });
-    expect(config).toMatchObject({ tickers: ['ARKK', 'ARKY', 'ARKB'], category: 'Equity', requestSleepSeconds: 2.25, concurrency: 3, maxFetches: 4, edgarFallback: false });
+    expect(config).toMatchObject({ tickers: ['ARKK', 'ARKY', 'TBIT'], category: 'Equity', requestSleepSeconds: 2.25, concurrency: 3, maxFetches: 4, edgarFallback: false });
     expect(config.aumRange).toMatchObject({ min: 1_000_000_000, max: Number.POSITIVE_INFINITY });
     expect(config.terRange?.max).toBe(0.75);
     expect(config.performanceRanges['3Y']?.min).toBe(10);
@@ -346,7 +347,7 @@ describe('controls 2', () => {
 
 describe('parsing', () => {
   test('catalog: 14 official ETFs without ARKVX, supported paths only, page id parsed, unlisted funds detected', () => {
-    expect(ARK_FUNDS.map((fund) => fund.ticker)).toEqual(['ARKB', 'ARKD', 'ARKE', 'ARKF', 'ARKG', 'ARKI', 'ARKK', 'ARKQ', 'ARKT', 'ARKW', 'ARKX', 'ARKY', 'IZRL', 'PRNT']);
+    expect(ARK_FUNDS.map((fund) => fund.ticker)).toEqual(['ARKD', 'ARKE', 'ARKF', 'ARKG', 'ARKI', 'ARKK', 'ARKQ', 'ARKT', 'ARKW', 'ARKX', 'ARKY', 'IZRL', 'PRNT', 'TBIT']);
     const html = '<a href="/funds/arkk">ARKK</a><a href="/funds/arkvx">Venture</a><a href="/funds/arky/">ARKY</a><a href="/funds/arkz">ARKZ</a><a href="/funds/arkk">dup</a>';
     expect(parseArkCatalogHtml(html).map((fund) => fund.ticker)).toEqual(['ARKK', 'ARKY']);
     expect(parseArkCatalogHtml('<html>no ETF links</html>')).toEqual([]);
@@ -935,7 +936,7 @@ describe('pipeline 2', () => {
         const rows = JSON.parse(closed['/index.json']).funds;
         expect(rows).toHaveLength(14);
         expect(rows.find((row: any) => row.ticker === 'ARKK')).toMatchObject({ status: 'closed', closedDate: '2026-10-01', closedSource: entry.source, dataFile: 'funds/ARKK/meta.json' });
-        expect(rows.filter((row: any) => row.status === 'closed').map((row: any) => row.ticker)).toEqual(['ARKB', 'ARKK']);
+        expect(rows.filter((row: any) => row.status === 'closed').map((row: any) => row.ticker)).toEqual(['ARKK']);
         await main([], env, { apiRoot: root, clients, referenceDate: REF, ...quiet });
         expect(await snapshot()).toEqual(closed);
       } finally {
@@ -950,31 +951,43 @@ describe('pipeline 2', () => {
     expect(categoryForType('Active DIET ETF', 'Equity')).toBe('Defined Outcome');
   });
 
-  test('a closed fund takes its published category from the list, in the index row and in meta.json', async () => {
+  // the parts of https://www.21shares.com/en-us/products-us/tbit the parser reads (2026-12-24)
+  const tbitPage = '<meta content="Exchange-traded exposure to BTC. Expense ratio: 0.21%." name="description"/><script type="application/ld+json">'
+    + '{"identifier":[{"@type":"PropertyValue","name": "ISIN", "value": "US0409191022"},{"name": "CUSIP", "value": "409191022"},{"name": "Ticker", "value": "TBIT"}],"additionalProperty":[{"name": "Primary exchange", "value": "Cboe BZX Exchange, Inc."}]}</script>'
+    + '<div data-element="ki3-inception-date" class="info"><div>Inception Date</div><div>January 10, 2024</div></div><div data-element="ki3-sponsor" class="info"><div>21Shares US LLC.</div></div>'
+    + '<div data-element="ki3-nav-per-unit" class="info"><div>Nav per unit</div><div><div>$</div><div>16.02</div></div></div><div data-element="ki3-net-assets" class="info"><div>Net assets</div><div><div>$</div><div>1,243,735,525.24</div></div></div><div data-element="ki3-structure"></div>';
+
+  test('ARKB is TBIT now: the old row and files go in a full run, TBIT is read from its 21Shares page and Yahoo, never from ARK', async () => {
+    expect(parse21SharesPage(tbitPage)).toEqual({ nav: 16.02, overview: {
+      ticker: 'TBIT', netAssets: 1243735525.24, netAssetsText: '$1.24B', fundType: '', cusip: '409191022', isin: 'US0409191022', exchange: 'Cboe BZX',
+      inceptionDate: '2024-01-10', expenseRatio: 0.21, expenseRatioText: '0.21%', asOfDate: null, secYield: null } });
+    expect(parse21SharesPage('<html></html>').overview.ticker).toBeNull();
     await withTempRoot(async (root) => {
       await mkdir(join(root, 'funds', 'ARKB'), { recursive: true });
-      await writeFile(join(root, 'funds', 'ARKB', 'meta.json'), JSON.stringify({ ticker: 'ARKB', category: 'Defined Outcome' }));
-      await writeFile(join(root, 'index.json'), JSON.stringify({ funds: [{ ticker: 'ARKB', category: 'Defined Outcome', metrics: {} }] }));
-      await main([], { TICKERS: 'ARKK', EDGAR_FALLBACK: '0', REQUEST_SLEEP: '0' }, { apiRoot: root, clients: clientsFor({}), referenceDate: REF, ...quiet });
-      const rows = JSON.parse(await readFile(join(root, 'index.json'), 'utf8')).funds;
-      expect(rows.find((row: any) => row.ticker === 'ARKB').category).toBe('Digital Assets');
-      expect(JSON.parse(await readFile(join(root, 'funds', 'ARKB', 'meta.json'), 'utf8')).category).toBe('Digital Assets');
-    });
-  });
-
-  test('ARKB left ARK and trades as TBIT: never requested, its row says renamed and links the new issuer', async () => {
-    await withTempRoot(async (root) => {
+      await writeFile(join(root, 'funds', 'ARKB', 'meta.json'), JSON.stringify({ ticker: 'ARKB' }));
+      await writeFile(join(root, 'index.json'), JSON.stringify({ funds: [{ ticker: 'ARKB', dataFile: 'funds/ARKB/meta.json', metrics: {} }] }));
       const calls: string[] = [];
+      let page = tbitPage;
       const base = clientsFor({});
-      const record = (fetchOne: (url: string) => Promise<ReturnType<typeof respondWith>>) => async (url: string) => { calls.push(url); return fetchOne(url); };
+      const record = (fetchOne: (url: string) => Promise<ReturnType<typeof respondWith>>) => async (url: string) => { calls.push(url); return url.includes('21shares.com') ? respondWith(page, url) : fetchOne(url); };
       const clients = { ...base, ark: record(base.ark), azure: record(base.azure), yahoo: record(base.yahoo), sec: record(base.sec) };
-      const report = await main([], { TICKERS: 'ARKB ARKK', EDGAR_FALLBACK: '0', REQUEST_SLEEP: '0' }, { apiRoot: root, clients, referenceDate: REF, ...quiet });
-      expect(calls.filter((url) => /arkb/i.test(url))).toEqual([]);
-      expect(report?.processedTickers).toEqual(['ARKK']);
+      const go = (env: Record<string, string>) => main([], { EDGAR_FALLBACK: '1', REQUEST_SLEEP: '0', ...env }, { apiRoot: root, clients, referenceDate: REF, ...quiet });
+      const rows = async () => JSON.parse(await readFile(join(root, 'index.json'), 'utf8')).funds;
+      const report = await go({ TICKERS: 'TBIT' });
       expect(report?.failedTickers).toEqual([]);
-      const rows = JSON.parse(await readFile(join(root, 'index.json'), 'utf8')).funds;
-      expect(rows.find((row: any) => row.ticker === 'ARKB')).toMatchObject({ status: 'closed', closedDate: '2026-12-14', renamedTo: 'TBIT', fundPage: 'https://www.21shares.com/en-us/products-us/arkb' });
-      expect(rows.filter((row: any) => 'renamedTo' in row)).toHaveLength(1);
+      expect(calls.filter((url) => /arkb|sec\.gov/i.test(url))).toEqual([]);
+      const row = (await rows()).find((item: any) => item.ticker === 'TBIT');
+      expect(row).toMatchObject({ name: '21shares Bitcoin ETF', exchange: 'Cboe BZX', navValue: 16.02, aumValue: 1243735525.24, terValue: 0.21, inceptionDate: 'Jan 10 2024', holdings: 0, dataFile: 'funds/TBIT/meta.json' });
+      expect(row.history).toBeGreaterThan(0);
+      expect((await rows()).some((item: any) => item.ticker === 'ARKB')).toBe(true); // a run with TICKERS drops nothing
+      await go({});
+      expect((await rows()).map((item: any) => item.ticker)).not.toContain('ARKB');
+      expect(await readdir(join(root, 'funds'))).not.toContain('ARKB');
+      // a page without the facts keeps the published fund as it is
+      const before = await readFile(join(root, 'funds', 'TBIT', 'meta.json'), 'utf8');
+      page = '<html></html>';
+      expect((await go({ TICKERS: 'TBIT ARKK' }))?.failedTickers).toEqual(['TBIT']);
+      expect(await readFile(join(root, 'funds', 'TBIT', 'meta.json'), 'utf8')).toBe(before);
     });
   });
 
@@ -1085,7 +1098,7 @@ describe('pipeline 3', () => {
       const index = await readJson(join(root, 'index.json'));
       expect(index.funds).toHaveLength(14);
       expect(index.funds.find((row: any) => row.ticker === 'ARKQ')).toMatchObject({ name: 'Existing ARKQ record', category: 'Preserved', holdings: 4, history: 8, customTag: 'keep-me' });
-      expect(index.funds.find((row: any) => row.ticker === 'ARKB')).toMatchObject({ holdings: 0, history: 0 });
+      expect(index.funds.find((row: any) => row.ticker === 'TBIT')).toMatchObject({ holdings: 0, history: 0 });
       expect(await Bun.file(join(root, 'funds', 'ARKK', 'meta.json')).exists()).toBe(false);
     });
     await withTempRoot(async (root) => {
@@ -1093,9 +1106,9 @@ describe('pipeline 3', () => {
       const a = await batch({ MAX_FETCHES: '5' });
       const b = await batch({ MAX_FETCHES: '5' });
       const c = await batch({ MAX_FETCHES: '5' });
-      expect(c.selectedTickers).toHaveLength(5); // 13 open funds: 5 + 5 + 5 wraps instead of a short last batch
+      expect(c.selectedTickers).toHaveLength(5); // 14 funds: 5 + 5 + 5 wraps instead of a short last batch
       expect(new Set([...a.selectedTickers, ...b.selectedTickers]).size).toBe(10);
-      expect(c.selectedTickers.slice(3)).toEqual(a.selectedTickers.slice(0, 2));
+      expect(c.selectedTickers.slice(4)).toEqual(a.selectedTickers.slice(0, 1));
       const state = await readJson(join(root, 'update-state.json'));
       const fullScope = Object.keys(state.scopes)[0];
       await batch({ TICKERS: 'ARKK ARKY', MAX_FETCHES: '1' });
