@@ -1,0 +1,140 @@
+{
+  "asOfDate": "Dec 24 2026",
+  "aum": "$1.24B",
+  "aumValue": 1243735525.24,
+  "category": "Digital Assets",
+  "closePrice": "$16.44",
+  "closePriceValue": 16.44,
+  "dataFile": "funds/TBIT/meta.json",
+  "distributions": {
+    "dividend": "—",
+    "exDate": "—",
+    "frequency": "—",
+    "headers": [
+      "Ex-Date",
+      "Amount"
+    ],
+    "rows": [],
+    "source": "Yahoo Finance chart response contained no distribution events"
+  },
+  "exchange": "Cboe BZX",
+  "fundPage": "https://www.21shares.com/en-us/products-us/tbit",
+  "generatedAt": "2026-12-27T14:05:41Z",
+  "history": {
+    "asOfDate": "Dec 24 2026",
+    "headers": [
+      "Date",
+      "Close",
+      "Adj Close",
+      "Volume"
+    ],
+    "pageSize": 1000,
+    "pages": [
+      "history/001.json"
+    ],
+    "source": "Yahoo Finance daily adjusted-close fallback",
+    "totalRows": 742
+  },
+  "holdings": {
+    "asOfDate": "—",
+    "headers": [
+      "Name",
+      "Ticker",
+      "Identifier",
+      "Weight",
+      "Market Value",
+      "Shares Held",
+      "Asset Category"
+    ],
+    "pageSize": 250,
+    "pages": [],
+    "source": "unavailable",
+    "totalRows": 0
+  },
+  "identifiers": {
+    "cusip": "409191022",
+    "indexTicker": null,
+    "isin": "US0409191022"
+  },
+  "inceptionDate": "Jan 10 2024",
+  "metrics": {
+    "ytd": -33.54,
+    "tr1y": -35.97,
+    "tr3y": null,
+    "tr5y": null,
+    "tr10y": null,
+    "cagr3y": null,
+    "cagr5y": null,
+    "cagr10y": null,
+    "siAnn": 7.68,
+    "dividendYield": null,
+    "dividendYieldText": null,
+    "dividendYieldBasis": null,
+    "secYield": null,
+    "secYieldText": null,
+    "returnsBasis": "Yahoo Finance adjusted close total-return proxy (official ARK performance unavailable)",
+    "performanceAsOf": "2026-11-30"
+  },
+  "name": "21shares Bitcoin ETF",
+  "nav": "$16.02",
+  "navValue": 16.02,
+  "premiumDiscount": "—",
+  "premiumDiscountValue": null,
+  "returns": {
+    "monthEnd": {
+      "asOfDate": "Nov 30 2026",
+      "mo1": -24.11,
+      "mo3": -24.96,
+      "sinceInception": 7.68,
+      "sinceInceptionCumulative": 23.8,
+      "yr1": -35.97,
+      "yr10": null,
+      "yr3": null,
+      "yr5": null,
+      "ytd": -33.54
+    },
+    "quarterEnd": {
+      "asOfDate": "Sep 30 2026",
+      "mo1": 7.66,
+      "mo3": 42.29,
+      "sinceInception": 23.53,
+      "sinceInceptionCumulative": 77.61,
+      "yr1": -27.17,
+      "yr10": null,
+      "yr3": null,
+      "yr5": null,
+      "ytd": -4.65
+    }
+  },
+  "source": {
+    "catalogUrl": "https://www.ark-funds.com/our-etfs/",
+    "distributionsSource": "Yahoo Finance chart response contained no distribution events",
+    "edgarFiling": {},
+    "fundPage": "https://www.21shares.com/en-us/products-us/tbit",
+    "historyApi": null,
+    "historySource": "Yahoo Finance daily adjusted-close fallback",
+    "holdingsAsOfDate": null,
+    "holdingsCsv": null,
+    "holdingsDateBasis": "previously published metadata",
+    "holdingsSource": "unavailable",
+    "nportDoc": null,
+    "overviewApi": null,
+    "pageId": null,
+    "performanceApi": null,
+    "provider": "21Shares fund page + Yahoo Finance chart",
+    "trustCik": "0001869699",
+    "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/TBIT"
+  },
+  "ter": "0.21%",
+  "terValue": 0.21,
+  "ticker": "TBIT",
+  "yields": {
+    "dividendYield": null,
+    "dividendYieldBasis": null,
+    "dividendYieldKind": "not available from Yahoo Finance",
+    "dividendYieldText": null,
+    "secYield": null,
+    "secYieldKind": "not published by the issuer for this fund",
+    "secYieldText": null
+  }
+}
