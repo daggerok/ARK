@@ -798,11 +798,13 @@ export function parse21SharesPage(html: string): { overview: ArkOverview; nav: n
   const netAssets = dollars('ki3-net-assets');
   const fee = /Expense ratio:\s*(\d+(?:\.\d+)?)%/i.exec(html)?.[1] ?? null;
   const exchange = property('Primary exchange');
+  const isin = property('ISIN');
   return {
     nav: dollars('ki3-nav-per-unit'),
     overview: {
       ticker: property('Ticker')?.toUpperCase() ?? null, netAssets, netAssetsText: netAssets === null ? '' : formatMoney(netAssets), fundType: '',
-      cusip: property('CUSIP'), isin: property('ISIN'), exchange: exchange && /^Cboe BZX/i.test(exchange) ? 'Cboe BZX' : exchange,
+      // the page prints the CUSIP without its leading zero and with the check digit of the ISIN: a US ISIN holds the right one
+      cusip: /^US([0-9A-Z]{9})\d$/.exec(isin ?? '')?.[1] ?? null, isin, exchange: exchange && /^Cboe BZX/i.test(exchange) ? 'Cboe BZX' : exchange,
       inceptionDate: toIsoDate(/Inception Date\s+([A-Z][a-z]+ \d{1,2}, \d{4})/.exec(element('ki3-inception-date'))?.[1]) || null,
       expenseRatio: fee === null ? null : Number(fee), expenseRatioText: fee === null ? null : `${fee}%`, asOfDate: null, secYield: null,
     },

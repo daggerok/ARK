@@ -959,7 +959,7 @@ describe('pipeline 2', () => {
 
   test('ARKB is TBIT now: the old row and files go in a full run, TBIT is read from its 21Shares page and Yahoo, never from ARK', async () => {
     expect(parse21SharesPage(tbitPage)).toEqual({ nav: 16.02, overview: {
-      ticker: 'TBIT', netAssets: 1243735525.24, netAssetsText: '$1.24B', fundType: '', cusip: '409191022', isin: 'US0409191022', exchange: 'Cboe BZX',
+      ticker: 'TBIT', netAssets: 1243735525.24, netAssetsText: '$1.24B', fundType: '', cusip: '040919102', isin: 'US0409191022', exchange: 'Cboe BZX',
       inceptionDate: '2024-01-10', expenseRatio: 0.21, expenseRatioText: '0.21%', asOfDate: null, secYield: null } });
     expect(parse21SharesPage('<html></html>').overview.ticker).toBeNull();
     await withTempRoot(async (root) => {
