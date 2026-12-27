@@ -19,7 +19,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.21shares.com/en-us/products-us/tbit",
-  "generatedAt": "2026-12-27T14:05:41Z",
+  "generatedAt": "2026-12-27T14:10:54Z",
   "history": {
     "asOfDate": "Dec 24 2026",
     "headers": [
@@ -52,7 +52,7 @@
     "totalRows": 0
   },
   "identifiers": {
-    "cusip": "409191022",
+    "cusip": "040919102",
     "indexTicker": null,
     "isin": "US0409191022"
   },

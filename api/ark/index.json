@@ -1710,7 +1710,7 @@
       "category": "Digital Assets",
       "closePrice": "$16.44",
       "closePriceValue": 16.44,
-      "cusip": "409191022",
+      "cusip": "040919102",
       "dataFile": "funds/TBIT/meta.json",
       "distributions": {
         "dividend": "—",
@@ -1833,5 +1833,5 @@
       "ticker": "TBIT"
     }
   ],
-  "generatedAt": "2026-12-27T14:06:09Z"
+  "generatedAt": "2026-12-27T14:11:23Z"
 }
