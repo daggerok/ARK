@@ -350,6 +350,8 @@ export type ArkFund = {
   fundPage: string;
   holdingsCsv: string;
   trustCik: string;
+  /** The issuer page is on 21shares.com: facts from it, prices and history from Yahoo; it links no holdings file. Default: ARK. */
+  issuer?: '21shares';
 };
 
 const ASSETS = 'https://assets.ark-funds.com/fund-documents/funds-etf-csv';
@@ -382,7 +384,6 @@ type AumPreset = keyof typeof AUM_PRESETS;
 const AMOUNT_SUFFIXES: Record<string, number> = { K: 1e3, M: 1e6, B: 1e9, T: 1e12 };
 
 export const ARK_FUNDS: readonly ArkFund[] = [
-  { ticker: 'ARKB', name: 'ARK 21Shares Bitcoin ETF', category: 'Digital Assets', fundPage: `${ARK_SITE}/funds/arkb`, holdingsCsv: `${ASSETS}/ARK_21SHARES_BITCOIN_ETF_ARKB_HOLDINGS.csv`, trustCik: '0001869699' },
   { ticker: 'ARKD', name: 'ARK DIET Q1 Buffer ETF', category: 'Defined Outcome', fundPage: `${ARK_SITE}/funds/arkd`, holdingsCsv: `${ASSETS}/ARK_DIET_Q1_BUFFER_ETF_ARKD_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKE', name: 'ARK DIET Q3 Buffer ETF', category: 'Defined Outcome', fundPage: `${ARK_SITE}/funds/arke`, holdingsCsv: `${ASSETS}/ARK_DIET_Q3_BUFFER_ETF_ARKE_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'ARKF', name: 'ARK Blockchain & Fintech Innovation ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/arkf`, holdingsCsv: `${ASSETS}/ARK_BLOCKCHAIN_%26_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv`, trustCik: '0001579982' },
@@ -396,6 +397,8 @@ export const ARK_FUNDS: readonly ArkFund[] = [
   { ticker: 'ARKY', name: 'ARK Active Autocallable Income ETF', category: 'Structured Income', fundPage: `${ARK_SITE}/funds/arky`, holdingsCsv: `${ASSETS}/ARK_ACTIVE_AUTOCALLABLE_INCOME_ETF_ARKY_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'IZRL', name: 'ARK Israel Innovative Technology ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/izrl`, holdingsCsv: `${ASSETS}/ARK_ISRAEL_INNOVATIVE_TECHNOLOGY_ETF_IZRL_HOLDINGS.csv`, trustCik: '0001579982' },
   { ticker: 'PRNT', name: 'The 3D Printing ETF', category: 'Thematic Equity', fundPage: `${ARK_SITE}/funds/prnt`, holdingsCsv: `${ASSETS}/THE_3D_PRINTING_ETF_PRNT_HOLDINGS.csv`, trustCik: '0001579982' },
+  // the former ARKB: the same trust, sponsored by 21Shares, ARK is its sub-advisor (8-K in CLOSED_FUNDS)
+  { ticker: 'TBIT', name: '21shares Bitcoin ETF', category: 'Digital Assets', fundPage: 'https://www.21shares.com/en-us/products-us/tbit', holdingsCsv: '', trustCik: '0001869699', issuer: '21shares' },
 ];
 
 const ARK_FUND_BY_TICKER = new Map(ARK_FUNDS.map((fund) => [fund.ticker, fund]));
@@ -409,10 +412,8 @@ export const CLOSED_FUNDS: ClosedFund[] = [
   // not liquidated: the trust became 21Shares Bitcoin ETF, its shares trade as TBIT since this day (8-K, item 8.01)
   { ticker: 'ARKB', closed: '2026-12-14', source: 'https://www.sec.gov/Archives/edgar/data/1869699/000121390026129288/ea0315308-8k_21shares.htm' },
 ];
-/** Funds of CLOSED_FUNDS that trade on at another issuer: the new ticker (the badge says `Now <ticker>`, not `Closed`) and the new fund page. */
-export const RENAMED_FUNDS: Record<string, { renamedTo: string; fundPage: string }> = {
-  ARKB: { renamedTo: 'TBIT', fundPage: 'https://www.21shares.com/en-us/products-us/arkb' },
-};
+/** Funds of CLOSED_FUNDS that leave the feed for good: no index row, no files (owner 2026-12-27). A closed fund that is not here keeps its row. */
+export const REMOVED_FUNDS: string[] = ['ARKB'];
 export const HISTORY_HEADERS = ['Date', 'NAV', 'Market Price', 'Premium/Discount'] as const;
 export const YAHOO_HISTORY_HEADERS = ['Date', 'Close', 'Adj Close', 'Volume'] as const;
 
@@ -781,6 +782,30 @@ export function parseArkOverview(payload: unknown): ArkOverview {
     expenseRatioText: expenseText || null,
     asOfDate: dateMatch ? toIsoDate(dateMatch[1]) || null : null,
     secYield: numberOrNull(details.get('30 DAY SEC YIELD') || details.get('SEC YIELD') || ''),
+  };
+}
+
+/** The facts of a 21shares.com US product page: NAV and AUM from its key information, the identifiers from its JSON-LD. */
+export function parse21SharesPage(html: string): { overview: ArkOverview; nav: number | null } {
+  const property = (name: string): string | null => new RegExp(`"name":\\s*"${name}",\\s*"value":\\s*"([^"]+)"`).exec(html)?.[1] ?? null;
+  const element = (name: string): string => {
+    const at = html.indexOf(`data-element="${name}"`);
+    if (at < 0) return '';
+    const next = html.indexOf('data-element="', at + 14);
+    return cleanText(html.slice(html.indexOf('>', at) + 1, next < 0 ? at + 2000 : next).replace(/<[^>]*(?:>|$)/g, ' '));
+  };
+  const dollars = (name: string): number | null => { const text = /\$\s*([\d,]+(?:\.\d+)?)/.exec(element(name))?.[1]; return text ? Number(text.replace(/,/g, '')) : null; };
+  const netAssets = dollars('ki3-net-assets');
+  const fee = /Expense ratio:\s*(\d+(?:\.\d+)?)%/i.exec(html)?.[1] ?? null;
+  const exchange = property('Primary exchange');
+  return {
+    nav: dollars('ki3-nav-per-unit'),
+    overview: {
+      ticker: property('Ticker')?.toUpperCase() ?? null, netAssets, netAssetsText: netAssets === null ? '' : formatMoney(netAssets), fundType: '',
+      cusip: property('CUSIP'), isin: property('ISIN'), exchange: exchange && /^Cboe BZX/i.test(exchange) ? 'Cboe BZX' : exchange,
+      inceptionDate: toIsoDate(/Inception Date\s+([A-Z][a-z]+ \d{1,2}, \d{4})/.exec(element('ki3-inception-date'))?.[1]) || null,
+      expenseRatio: fee === null ? null : Number(fee), expenseRatioText: fee === null ? null : `${fee}%`, asOfDate: null, secYield: null,
+    },
   };
 }
 
@@ -1453,7 +1478,7 @@ Actions: file < advanced JSON < individual nonblank inputs. Range syntax is stri
 an empty side is unbounded.
 
 Examples:
-  TICKERS="ARKK ARKY ARKB" bun ./scripts/update-data.ts
+  TICKERS="ARKK ARKY TBIT" bun ./scripts/update-data.ts
   MAX_FETCHES=3 bun ./scripts/update-data.ts
   AUM="1B:" TER=":0.75" bun ./scripts/update-data.ts
 `;
@@ -2259,6 +2284,8 @@ type OfficialFundData = {
   monthEnd: ArkPerformance | null;
   quarterEnd: ArkPerformance | null;
   urls: ReturnType<typeof arkApiUrls> | null;
+  /** The NAV of the issuer page when it has no NAV history (21Shares). */
+  nav?: number | null;
 };
 
 function noteSourceFailure(onNote: (message: string) => void, source: string, ticker: string, error: unknown): void {
@@ -2275,6 +2302,13 @@ async function fetchOfficialFundData(
 ): Promise<OfficialFundData> {
   const empty: OfficialFundData = { pageId: null, overview: null, history: [], monthEnd: null, quarterEnd: null, urls: null };
   if (config.skipArk) return empty;
+  if (fund.issuer === '21shares') {
+    try {
+      const { overview, nav } = parse21SharesPage((await clients.azure(fund.fundPage)).text);
+      if (overview.ticker !== fund.ticker || overview.netAssets === null || nav === null) throw new Error(`the 21Shares page has no facts of ${fund.ticker}`);
+      return { ...empty, overview, nav };
+    } catch (error) { noteSourceFailure(onNote, 'issuer', fund.ticker, error); return empty; }
+  }
   const requestJson = async (url: string, label: string): Promise<unknown | null> => {
     try { return parseProviderJson((await clients.ark(url)).text); }
     catch (error) { noteSourceFailure(onNote, label, fund.ticker, error); return null; }
@@ -2448,7 +2482,7 @@ export async function updateArkFund(
     fetchOfficialFundData(fund, config, clients, onNote, stringField(previousSource, 'pageId') || null),
     fetchYahooFundData(fund, config, clients, referenceDate, onNote),
     (async (): Promise<ParsedHoldings | null> => {
-      if (config.skipArk) return null;
+      if (config.skipArk || !fund.holdingsCsv) return null;
       try {
         const response = await clients.azure(fund.holdingsCsv);
         const parsed = parseArkHoldingsCsv(response.text, fund.ticker, response.headers.get('last-modified') ?? '');
@@ -2492,7 +2526,7 @@ export async function updateArkFund(
     holdingsHeaders = csvResult.headers;
     holdingsAsOfDate = csvResult.asOfDate;
     holdingsSource = csvResult.sourceKind;
-  } else if (config.edgarFallback) {
+  } else if (config.edgarFallback && fund.holdingsCsv) {
     try {
       // the fund's own newest filing, used only when strictly newer than the published holdings (shared nport-reader block):
       // a current daily CSV is newer than any N-PORT report, so its published sheet is kept; a sheet left from a stale CSV is replaced
@@ -2509,7 +2543,7 @@ export async function updateArkFund(
       }
     } catch (error) { noteSourceFailure(onNote, 'edgar', fund.ticker, error); }
   }
-  if (!config.skipArk && !csvResult && !edgarFiling) failedSources.push('holdings CSV');
+  if (!config.skipArk && fund.holdingsCsv && !csvResult && !edgarFiling) failedSources.push('holdings CSV');
   if (!holdingsRows.length && previousHoldings.rows.length) {
     holdingsHeaders = previousHoldings.headers.length ? previousHoldings.headers : (fund.ticker === 'ARKY' ? ARKY_HOLDINGS_HEADERS : HOLDINGS_HEADERS);
     holdingsRows = holdingRowsFromStored(previousHoldings.rows, holdingsHeaders);
@@ -2522,7 +2556,8 @@ export async function updateArkFund(
   if (!holdingsAsOfDate) holdingsAsOfDate = toIsoDate(record(previousMeta?.holdings).asOfDate);
 
   if (!config.skipArk) {
-    if (!official.pageId) failedSources.push('issuer fund page');
+    if (fund.issuer === '21shares') { if (!official.overview) failedSources.push('issuer fund page'); }
+    else if (!official.pageId) failedSources.push('issuer fund page');
     else {
       if (!official.overview) failedSources.push('overview');
       if (!official.history.length) {
@@ -2646,7 +2681,7 @@ export async function updateArkFund(
   const returns: JsonRecord = { monthEnd: youngRow(chosenReturns.monthEnd), quarterEnd: youngRow(chosenReturns.quarterEnd) };
   const pricePoint = official.history.length ? official.history[official.history.length - 1] : null;
   const yahooPoint = yahooPoints.length ? yahooPoints[yahooPoints.length - 1] : null;
-  const navValue = pricePoint?.nav ?? numberField(previousEntry, 'navValue') ?? numberField(record(previousMeta), 'navValue');
+  const navValue = pricePoint?.nav ?? official.nav ?? numberField(previousEntry, 'navValue') ?? numberField(record(previousMeta), 'navValue');
   const closePriceValue = pricePoint?.marketPrice ?? yahoo?.regularMarketPrice ?? yahooPoint?.close ?? numberField(previousEntry, 'closePriceValue') ?? numberField(record(previousMeta), 'closePriceValue');
   const premiumDiscountValue = pricePoint?.premiumDiscount ?? numberField(previousEntry, 'premiumDiscountValue') ?? numberField(record(previousMeta), 'premiumDiscountValue');
   const distributions = distributionData(yahoo, previousCombined, referenceDate, closePriceValue);
@@ -2678,7 +2713,7 @@ export async function updateArkFund(
   const manifestAsOfHoldings = holdingsAsOfDate || toIsoDate(stringField(record(previousMeta?.holdings), 'asOfDate'));
   const manifestAsOfHistory = historyAsOfDate || toIsoDate(stringField(record(previousMeta?.history), 'asOfDate'));
   const sourceProvider = [
-    overview ? 'ARK Invest official fund API' : '',
+    overview ? (fund.issuer === '21shares' ? '21Shares fund page' : 'ARK Invest official fund API') : '',
     csvResult ? 'ARK Invest Azure holdings CSV' : '',
     official.history.length ? 'ARK Invest official NAV history' : '',
     yahoo ? 'Yahoo Finance chart' : '',
@@ -2691,7 +2726,7 @@ export async function updateArkFund(
     fundPage: fund.fundPage,
     pageId: official.pageId || stringField(previousSource, 'pageId') || null,
     catalogUrl: ARK_CATALOG_URL,
-    holdingsCsv: fund.holdingsCsv,
+    holdingsCsv: fund.holdingsCsv || null,
     holdingsAsOfDate: holdingsAsOfDate || null,
     holdingsDateBasis: csvResult
       ? (fund.ticker === 'ARKY' ? 'Azure Last-Modified HTTP header (ARKY CSV omits a date column)' : 'official holdings CSV date column')
@@ -2743,7 +2778,7 @@ export async function updateArkFund(
       secYield,
       secYieldText: metrics.secYieldText,
       secYieldKind: overview?.secYield === null || overview?.secYield === undefined
-        ? stringField(record(previousMeta?.yields), 'secYieldKind', 'not published by ARK for this fund')
+        ? stringField(record(previousMeta?.yields), 'secYieldKind', 'not published by the issuer for this fund')
         : 'ARK Invest official fund-page 30-day SEC yield',
     },
     source,
@@ -3102,16 +3137,6 @@ export async function runUpdater(options: RunUpdaterOptions = {}): Promise<RunUp
     nextCursor = total ? (startCursor + Math.min(nextFundIndex, selectedFunds.length)) % total : 0;
   }
 
-  // a closed fund is never fetched again, so its published category follows the list
-  for (const { ticker } of CLOSED_FUNDS) {
-    const category = ARK_FUNDS.find((fund) => fund.ticker === ticker)?.category;
-    const entry = indexEntries.get(ticker);
-    if (!category || !entry) continue;
-    entry.category = category;
-    const metaPath = path.join(apiRoot, 'funds', ticker, 'meta.json');
-    const meta = await readJsonRecord(metaPath);
-    if (meta) await writeJsonIfChanged(metaPath, { ...meta, category });
-  }
   // dataFile mirrors the files on disk: a row without funds/<T>/meta.json points nowhere.
   for (const entry of Array.from(indexEntries.values())) {
     const ticker = cleanText(entry.ticker);
@@ -3130,7 +3155,7 @@ export async function runUpdater(options: RunUpdaterOptions = {}): Promise<RunUp
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const dividendCharts = dividendsTap(rangeRows.fetchChart);
   const benchRows = benchmarkTap(dividendCharts.fetchChart, benchmarks);
-  const sortedEntries = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds(Array.from(indexEntries.values()).sort((a, b) => cleanText(a.ticker).localeCompare(cleanText(b.ticker))), CLOSED_FUNDS).map((row): JsonRecord => ({ ...row, ...RENAMED_FUNDS[cleanText(row.ticker)] }))), {
+  const sortedEntries = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds(withoutRemovedFunds(Array.from(indexEntries.values()).sort((a, b) => cleanText(a.ticker).localeCompare(cleanText(b.ticker))), previousRows, { full: !config.tickers.length, removed: REMOVED_FUNDS }), CLOSED_FUNDS)), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo ? [] : updatedTickers, previous: previousRows, concurrency: config.concurrency,
     onError: (ticker, error) => onNote(`[ ${'swing'.padEnd(9)} ] ${ticker}: ${error instanceof Error ? error.message : cleanText(error)}; published swing metrics kept`),
@@ -3157,6 +3182,7 @@ export async function runUpdater(options: RunUpdaterOptions = {}): Promise<RunUp
   await writeJsonIfChanged(indexPath, indexDocument);
   await writePriceRanges(apiRoot, sortedEntries, { rows: config.skipYahoo ? {} : rangeRows.seen, onError: (ticker, error) => onNote(`[ ${'ranges'.padEnd(9)} ] ${ticker}: ${benchErrorText(error)}; published price ranges kept`) });
   await writeCandles(apiRoot, sortedEntries, { rows: config.skipYahoo ? {} : candleRows.seen, onError: (ticker, error) => onNote(`[ ${'candles'.padEnd(9)} ] ${ticker}: ${benchErrorText(error)}; published candles kept`) });
+  await deleteRemovedFunds(apiRoot, sortedEntries, REMOVED_FUNDS); // removed-funds block
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as
   await reportStaleNav(sortedEntries); // stale-nav block: a brand whose newest NAV date stands still is a warning in the run
   // pending; a fund the official page lists that ARK_FUNDS lacks is named too, it has to be added to the catalog by hand
@@ -6765,3 +6791,35 @@ export async function reportStaleNav(rows: ReadonlyArray<StaleNavRow>, now?: Dat
   }
 }
 // </stale-nav>
+
+// <removed-funds> shared block of .claude/tools/etfs/etf-std/removed-funds.block.ts, applied by apply-block.ts: never edit it in one repo
+/**
+ * The index rows without the `removed` funds and without the `unlaunched` ones that have no data yet (such a fund appears by itself
+ * once its first data is published). A run with TICKERS keeps what is published. Both lists are proven by hand, so no cap is needed.
+ */
+export function withoutRemovedFunds<T extends object>(rows: ReadonlyArray<T>, previous: ReadonlyArray<object>, options: { full: boolean; removed: ReadonlyArray<string>; unlaunched?: ReadonlyArray<string> }): T[] {
+  const tickerOf = (row: object): string => String((row as { ticker?: unknown }).ticker);
+  const published = previous.map(tickerOf);
+  const out: string[] = [];
+  const kept = rows.filter((row) => {
+    const ticker = tickerOf(row);
+    const gone = options.removed.indexOf(ticker) >= 0 || ((options.unlaunched ?? []).indexOf(ticker) >= 0 && !(row as { dataFile?: unknown }).dataFile);
+    if (!gone || (!options.full && published.indexOf(ticker) >= 0)) return true;
+    if (published.indexOf(ticker) >= 0) out.push(ticker);
+    return false;
+  });
+  if (out.length) console.log(`REMOVED FUNDS: ${out.sort().join(', ')}`);
+  return kept;
+}
+
+/** Deletes funds/<T>/ of the removed funds that have no index row any more. */
+export async function deleteRemovedFunds(feedRoot: URL | string, rows: ReadonlyArray<object>, removed: ReadonlyArray<string>): Promise<void> {
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const root = feedRoot instanceof URL ? new URL(feedRoot.href.replace(/\/?$/, '/')) : new URL(pathToFileURL(String(feedRoot).replace(/\/?$/, '/')).href);
+  const listed = rows.map((row) => String((row as { ticker?: unknown }).ticker));
+  for (const ticker of removed) {
+    if (listed.indexOf(ticker) < 0 && /^[A-Z0-9][A-Z0-9.-]*$/.test(ticker)) await fs.rm(new URL(`funds/${ticker}/`, root), { recursive: true, force: true });
+  }
+}
+// </removed-funds>
