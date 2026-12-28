@@ -19,7 +19,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkd",
-  "generatedAt": "2026-12-27T03:13:22Z",
+  "generatedAt": "2026-12-28T23:19:41Z",
   "history": {
     "asOfDate": "Dec 24 2026",
     "headers": [
@@ -36,7 +36,7 @@
     "totalRows": 247
   },
   "holdings": {
-    "asOfDate": "Dec 24 2026",
+    "asOfDate": "Dec 28 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -51,7 +51,7 @@
       "holdings/001.json"
     ],
     "source": "official ARK daily holdings CSV",
-    "totalRows": 4
+    "totalRows": 5
   },
   "identifiers": {
     "cusip": "00214Q864",
@@ -115,7 +115,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arkd",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1012?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-24",
+    "holdingsAsOfDate": "2026-12-28",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_DIET_Q1_BUFFER_ETF_ARKD_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
