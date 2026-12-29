@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 24 2026",
+  "asOfDate": "Dec 28 2026",
   "aum": "$50.7 Million",
   "aumValue": 50700000,
   "category": "Thematic Equity",
-  "closePrice": "$22.62",
-  "closePriceValue": 22.62,
+  "closePrice": "$22.52",
+  "closePriceValue": 22.52,
   "dataFile": "funds/PRNT/meta.json",
   "distributions": {
     "dividend": "$0.1180",
@@ -52,9 +52,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/prnt",
-  "generatedAt": "2026-12-28T23:20:35Z",
+  "generatedAt": "2026-12-29T10:54:43Z",
   "history": {
-    "asOfDate": "Dec 24 2026",
+    "asOfDate": "Dec 28 2026",
     "headers": [
       "Date",
       "NAV",
@@ -68,10 +68,10 @@
       "history/003.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 2625
+    "totalRows": 2626
   },
   "holdings": {
-    "asOfDate": "Dec 28 2026",
+    "asOfDate": "Dec 29 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -113,10 +113,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "The 3D Printing ETF",
-  "nav": "$22.63",
-  "navValue": 22.63,
-  "premiumDiscount": "-0.0442%",
-  "premiumDiscountValue": -0.0442,
+  "nav": "$22.73",
+  "navValue": 22.73,
+  "premiumDiscount": "-0.9239%",
+  "premiumDiscountValue": -0.9239,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -150,7 +150,7 @@
     "fundPage": "https://www.ark-funds.com/funds/prnt",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1005?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-28",
+    "holdingsAsOfDate": "2026-12-29",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/THE_3D_PRINTING_ETF_PRNT_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
