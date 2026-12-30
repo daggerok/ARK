@@ -4471,8 +4471,14 @@
       "Close": "15.87",
       "Date": "Dec 29 2026",
       "Volume": "740400"
+    },
+    {
+      "Adj Close": "16.02",
+      "Close": "16.02",
+      "Date": "Dec 30 2026",
+      "Volume": "574695"
     }
   ],
   "ticker": "TBIT",
-  "totalRows": 744
+  "totalRows": 745
 }
