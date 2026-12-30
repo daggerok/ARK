@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 28 2026",
+  "asOfDate": "Dec 29 2026",
   "aum": "$122.4 Million",
   "aumValue": 122400000,
   "category": "Thematic Equity",
-  "closePrice": "$27.55",
-  "closePriceValue": 27.55,
+  "closePrice": "$27.54",
+  "closePriceValue": 27.54,
   "dataFile": "funds/IZRL/meta.json",
   "distributions": {
     "dividend": "$0.5010",
@@ -44,9 +44,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/izrl",
-  "generatedAt": "2026-12-29T10:54:34Z",
+  "generatedAt": "2026-12-30T10:41:16Z",
   "history": {
-    "asOfDate": "Dec 28 2026",
+    "asOfDate": "Dec 29 2026",
     "headers": [
       "Date",
       "NAV",
@@ -60,10 +60,10 @@
       "history/003.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 2277
+    "totalRows": 2278
   },
   "holdings": {
-    "asOfDate": "Dec 29 2026",
+    "asOfDate": "Dec 30 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -105,10 +105,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Israel Innovative Technology ETF",
-  "nav": "$27.62",
-  "navValue": 27.62,
-  "premiumDiscount": "-0.2534%",
-  "premiumDiscountValue": -0.2534,
+  "nav": "$27.66",
+  "navValue": 27.66,
+  "premiumDiscount": "-0.4338%",
+  "premiumDiscountValue": -0.4338,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -142,7 +142,7 @@
     "fundPage": "https://www.ark-funds.com/funds/izrl",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1006?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-29",
+    "holdingsAsOfDate": "2026-12-30",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_ISRAEL_INNOVATIVE_TECHNOLOGY_ETF_IZRL_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",
