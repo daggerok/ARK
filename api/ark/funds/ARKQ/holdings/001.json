@@ -14,333 +14,333 @@
     {
       "Asset Category": "Equity",
       "Identifier": "88160R101",
-      "Market Value": "$208,387,184.64",
+      "Market Value": "$209,478,933.90",
       "Name": "TESLA INC",
-      "Shares Held": "542,336",
+      "Shares Held": "540,535",
       "Ticker": "TSLA",
-      "Weight": "13.15%"
+      "Weight": "13.39%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "84615Q103",
-      "Market Value": "$178,518,261.00",
+      "Market Value": "$173,894,620.00",
       "Name": "SPACE EXPLORATION TECH CORP",
-      "Shares Held": "1,155,458",
+      "Shares Held": "1,151,620",
       "Ticker": "SPCX",
-      "Weight": "11.27%"
+      "Weight": "11.11%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "50077B207",
-      "Market Value": "$77,827,352.43",
+      "Market Value": "$77,966,970.21",
       "Name": "KRATOS DEFENSE & SECURITY",
-      "Shares Held": "2,421,134",
+      "Shares Held": "2,413,091",
       "Ticker": "KTOS",
-      "Weight": "4.91%"
+      "Weight": "4.98%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "773121108",
-      "Market Value": "$68,062,737.57",
+      "Market Value": "$70,702,453.80",
       "Name": "ROCKET LAB CORP",
-      "Shares Held": "1,268,171",
+      "Shares Held": "1,322,530",
       "Ticker": "RKLB",
-      "Weight": "4.30%"
+      "Weight": "4.52%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "023135106",
-      "Market Value": "$64,529,576.82",
+      "Market Value": "$63,810,634.24",
       "Name": "AMAZON.COM INC",
-      "Shares Held": "235,518",
+      "Shares Held": "234,736",
       "Ticker": "AMZN",
+      "Weight": "4.08%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "69608A108",
+      "Market Value": "$63,730,149.80",
+      "Name": "PALANTIR TECHNOLOGIES INC-A",
+      "Shares Held": "299,315",
+      "Ticker": "PLTR",
       "Weight": "4.07%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "02079K107",
-      "Market Value": "$63,070,864.50",
+      "Market Value": "$62,111,871.29",
       "Name": "ALPHABET INC-CL C",
-      "Shares Held": "223,854",
+      "Shares Held": "223,111",
       "Ticker": "GOOG",
-      "Weight": "3.98%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "69608A108",
-      "Market Value": "$62,624,061.36",
-      "Name": "PALANTIR TECHNOLOGIES INC-A",
-      "Shares Held": "300,312",
-      "Ticker": "PLTR",
-      "Weight": "3.95%"
+      "Weight": "3.97%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "67066G104",
-      "Market Value": "$62,348,669.78",
+      "Market Value": "$60,615,878.40",
       "Name": "NVIDIA CORP",
-      "Shares Held": "444,998",
+      "Shares Held": "443,520",
       "Ticker": "NVDA",
-      "Weight": "3.94%"
+      "Weight": "3.87%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "008073108",
-      "Market Value": "$58,895,654.31",
+      "Market Value": "$58,901,523.24",
       "Name": "AEROVIRONMENT INC",
-      "Shares Held": "459,297",
+      "Shares Held": "457,772",
       "Ticker": "AVAV",
-      "Weight": "3.72%"
+      "Weight": "3.76%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "502431109",
-      "Market Value": "$56,964,744.48",
+      "Market Value": "$57,204,696.21",
       "Name": "L3HARRIS TECHNOLOGIES INC",
-      "Shares Held": "208,022",
+      "Shares Held": "207,331",
       "Ticker": "LHX",
-      "Weight": "3.60%"
+      "Weight": "3.66%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "880770102",
-      "Market Value": "$49,428,531.29",
+      "Market Value": "$48,564,488.52",
       "Name": "TERADYNE INC",
-      "Shares Held": "224,359",
+      "Shares Held": "223,614",
       "Ticker": "TER",
-      "Weight": "3.12%"
+      "Weight": "3.10%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "007903107",
-      "Market Value": "$46,321,384.00",
+      "Market Value": "$45,790,293.90",
       "Name": "ADVANCED MICRO DEVICES",
-      "Shares Held": "97,120",
+      "Shares Held": "96,798",
       "Ticker": "AMD",
-      "Weight": "2.92%"
+      "Weight": "2.93%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "03703U107",
-      "Market Value": "$41,664,926.92",
+      "Market Value": "$42,363,554.66",
       "Name": "ANTHROPIC PBC-CL A",
-      "Shares Held": "277,138",
+      "Shares Held": "276,218",
       "Ticker": "ANT",
-      "Weight": "2.63%"
+      "Weight": "2.71%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "244199105",
-      "Market Value": "$41,658,843.90",
+      "Market Value": "$40,859,592.54",
       "Name": "DEERE & CO",
-      "Shares Held": "65,490",
+      "Shares Held": "65,273",
       "Ticker": "DE",
-      "Weight": "2.63%"
+      "Weight": "2.61%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "874039100",
-      "Market Value": "$40,366,694.52",
+      "Market Value": "$40,090,643.06",
       "Name": "TAIWAN SEMICONDUCTOR-SP ADR",
-      "Shares Held": "117,828",
+      "Shares Held": "117,437",
       "Ticker": "TSM",
-      "Weight": "2.55%"
+      "Weight": "2.56%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "896239100",
-      "Market Value": "$37,152,902.05",
+      "Market Value": "$36,574,580.80",
       "Name": "TRIMBLE INC",
-      "Shares Held": "642,895",
+      "Shares Held": "640,760",
       "Ticker": "TRMB",
-      "Weight": "2.35%"
+      "Weight": "2.34%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "03945R102",
-      "Market Value": "$35,771,790.34",
+      "Market Value": "$34,032,360.18",
       "Name": "ARCHER AVIATION INC-A",
-      "Shares Held": "12,507,619",
+      "Shares Held": "12,466,066",
       "Ticker": "ACHR",
-      "Weight": "2.26%"
+      "Weight": "2.17%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "11135F101",
-      "Market Value": "$33,448,229.10",
+      "Market Value": "$32,977,836.54",
       "Name": "BROADCOM INC",
-      "Shares Held": "84,045",
+      "Shares Held": "83,766",
       "Ticker": "AVGO",
       "Weight": "2.11%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "46120E602",
-      "Market Value": "$30,072,759.66",
+      "Market Value": "$29,783,657.28",
       "Name": "INTUITIVE SURGICAL INC",
-      "Shares Held": "69,534",
+      "Shares Held": "69,303",
       "Ticker": "ISRG",
       "Weight": "1.90%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "87151X101",
-      "Market Value": "$29,702,479.05",
+      "Market Value": "$29,078,903.07",
       "Name": "SYMBOTIC INC",
-      "Shares Held": "908,055",
+      "Shares Held": "905,039",
       "Ticker": "SYM",
-      "Weight": "1.88%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "46125A100",
-      "Market Value": "$28,915,999.00",
-      "Name": "INTUITIVE MACHINES INC",
-      "Shares Held": "3,102,575",
-      "Ticker": "LUNR",
-      "Weight": "1.83%"
+      "Weight": "1.86%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "500458401",
-      "Market Value": "$28,777,931.80",
+      "Market Value": "$28,802,490.92",
       "Name": "KOMATSU LTD -SPONS ADR",
-      "Shares Held": "753,349",
+      "Shares Held": "750,847",
       "Ticker": "KMTUY",
-      "Weight": "1.82%"
+      "Weight": "1.84%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "05605H100",
-      "Market Value": "$27,053,673.81",
+      "Market Value": "$26,527,976.16",
       "Name": "BWX TECHNOLOGIES INC",
-      "Shares Held": "194,393",
+      "Shares Held": "193,748",
       "Ticker": "BWXT",
-      "Weight": "1.71%"
+      "Weight": "1.70%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "46125A100",
+      "Market Value": "$24,960,290.67",
+      "Name": "INTUITIVE MACHINES INC",
+      "Shares Held": "2,721,951",
+      "Ticker": "LUNR",
+      "Weight": "1.59%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "25809K105",
-      "Market Value": "$24,930,548.28",
+      "Market Value": "$24,555,830.20",
       "Name": "DOORDASH INC - A",
-      "Shares Held": "142,934",
+      "Shares Held": "142,460",
       "Ticker": "DASH",
       "Weight": "1.57%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "149123101",
-      "Market Value": "$23,050,480.00",
+      "Market Value": "$22,585,306.68",
       "Name": "CATERPILLAR INC",
-      "Shares Held": "39,470",
+      "Shares Held": "39,339",
       "Ticker": "CAT",
-      "Weight": "1.46%"
+      "Weight": "1.44%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "13321L108",
-      "Market Value": "$21,812,393.05",
+      "Market Value": "$21,474,296.96",
       "Name": "CAMECO CORP",
-      "Shares Held": "329,045",
+      "Shares Held": "327,952",
       "Ticker": "CCJ",
-      "Weight": "1.38%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "051774107",
-      "Market Value": "$18,632,667.44",
-      "Name": "AURORA INNOVATION INC",
-      "Shares Held": "5,385,164",
-      "Ticker": "AUR",
-      "Weight": "1.18%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "G65163100",
-      "Market Value": "$18,350,672.89",
-      "Name": "JOBY AVIATION INC",
-      "Shares Held": "5,381,429",
-      "Ticker": "JOBY",
-      "Weight": "1.16%"
+      "Weight": "1.37%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "M3760D101",
-      "Market Value": "$18,138,816.20",
+      "Market Value": "$18,321,647.13",
       "Name": "ELBIT SYSTEMS LTD",
-      "Shares Held": "21,572",
+      "Shares Held": "21,501",
       "Ticker": "ESLT",
-      "Weight": "1.15%"
+      "Weight": "1.17%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "051774107",
+      "Market Value": "$17,738,840.57",
+      "Name": "AURORA INNOVATION INC",
+      "Shares Held": "5,367,274",
+      "Ticker": "AUR",
+      "Weight": "1.13%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "G65163100",
+      "Market Value": "$17,753,353.81",
+      "Name": "JOBY AVIATION INC",
+      "Shares Held": "5,363,551",
+      "Ticker": "JOBY",
+      "Weight": "1.13%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "98386P102",
-      "Market Value": "$18,241,353.60",
+      "Market Value": "$17,445,501.00",
       "Name": "X-ENERGY INC",
-      "Shares Held": "1,676,595",
+      "Shares Held": "1,671,025",
       "Ticker": "XE",
-      "Weight": "1.15%"
+      "Weight": "1.11%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "871607107",
-      "Market Value": "$12,586,442.72",
+      "Market Value": "$12,298,279.13",
       "Name": "SYNOPSYS INC",
-      "Shares Held": "29,992",
+      "Shares Held": "29,893",
       "Ticker": "SNPS",
       "Weight": "0.79%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "02156V109",
-      "Market Value": "$12,389,499.36",
+      "Market Value": "$11,872,241.10",
       "Name": "OKLO INC",
-      "Shares Held": "612,432",
+      "Shares Held": "610,398",
       "Ticker": "OKLO",
-      "Weight": "0.78%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "950915108",
-      "Market Value": "$11,733,650.52",
-      "Name": "WERIDE INC-ADR",
-      "Shares Held": "3,822,036",
-      "Ticker": "WRD",
-      "Weight": "0.74%"
-    },
-    {
-      "Asset Category": "Equity",
-      "Identifier": "500081104",
-      "Market Value": "$11,608,934.40",
-      "Name": "KODIAK AI INC",
-      "Shares Held": "8,292,096",
-      "Ticker": "KDK",
-      "Weight": "0.73%"
+      "Weight": "0.76%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "056752108",
-      "Market Value": "$11,217,108.08",
+      "Market Value": "$10,938,916.95",
       "Name": "BAIDU INC - SPON ADR",
-      "Shares Held": "188,872",
+      "Shares Held": "188,245",
       "Ticker": "BIDU",
-      "Weight": "0.71%"
+      "Weight": "0.70%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "950915108",
+      "Market Value": "$10,970,896.32",
+      "Name": "WERIDE INC-ADR",
+      "Shares Held": "3,809,339",
+      "Ticker": "WRD",
+      "Weight": "0.70%"
+    },
+    {
+      "Asset Category": "Equity",
+      "Identifier": "500081104",
+      "Market Value": "$10,661,266.92",
+      "Name": "KODIAK AI INC",
+      "Shares Held": "8,264,548",
+      "Ticker": "KDK",
+      "Weight": "0.68%"
     },
     {
       "Asset Category": "Equity",
       "Identifier": "732908108",
-      "Market Value": "$8,361,677.43",
+      "Market Value": "$8,005,323.48",
       "Name": "PONY AI INC",
-      "Shares Held": "2,997,017",
+      "Shares Held": "2,987,061",
       "Ticker": "PONY",
-      "Weight": "0.53%"
+      "Weight": "0.51%"
     },
     {
       "Asset Category": "Cash & Equivalents",
       "Identifier": "X9USDGSFT",
-      "Market Value": "$1,482,405.63",
+      "Market Value": "$1,476,176.02",
       "Name": "GOLDMAN FS TRSY OBLIG INST 468",
-      "Shares Held": "1,482,406",
+      "Shares Held": "1,476,176",
       "Ticker": "",
       "Weight": "0.09%"
     }

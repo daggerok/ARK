@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 29 2026",
+  "asOfDate": "Dec 30 2026",
   "aum": "$1,631 Million",
   "aumValue": 1631000000,
   "category": "Thematic Equity",
-  "closePrice": "$146.84",
-  "closePriceValue": 146.84,
+  "closePrice": "$146.02",
+  "closePriceValue": 146.02,
   "dataFile": "funds/ARKW/meta.json",
   "distributions": {
     "dividend": "$2.3520",
@@ -44,9 +44,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.ark-funds.com/funds/arkw",
-  "generatedAt": "2026-12-30T10:41:07Z",
+  "generatedAt": "2026-12-31T10:47:55Z",
   "history": {
-    "asOfDate": "Dec 29 2026",
+    "asOfDate": "Dec 30 2026",
     "headers": [
       "Date",
       "NAV",
@@ -61,10 +61,10 @@
       "history/004.json"
     ],
     "source": "official ARK Invest daily NAV and market-price history API",
-    "totalRows": 3080
+    "totalRows": 3081
   },
   "holdings": {
-    "asOfDate": "Dec 30 2026",
+    "asOfDate": "Dec 31 2026",
     "headers": [
       "Name",
       "Ticker",
@@ -106,10 +106,10 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "ARK Next Generation Technology ETF",
-  "nav": "$146.68",
-  "navValue": 146.68,
-  "premiumDiscount": "0.1091%",
-  "premiumDiscountValue": 0.1091,
+  "nav": "$146.04",
+  "navValue": 146.04,
+  "premiumDiscount": "-0.0137%",
+  "premiumDiscountValue": -0.0137,
   "returns": {
     "monthEnd": {
       "asOfDate": "Nov 30 2026",
@@ -143,7 +143,7 @@
     "fundPage": "https://www.ark-funds.com/funds/arkw",
     "historyApi": "https://www.ark-funds.com/api/fund/nav-historical-change/1002?headingText=NAV+Historical+Change&overviewText=NAV+and+Market+Price",
     "historySource": "official ARK Invest daily NAV and market-price history API",
-    "holdingsAsOfDate": "2026-12-30",
+    "holdingsAsOfDate": "2026-12-31",
     "holdingsCsv": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_NEXT_GENERATION_TECHNOLOGY_ETF_ARKW_HOLDINGS.csv",
     "holdingsDateBasis": "official holdings CSV date column",
     "holdingsSource": "official ARK daily holdings CSV",

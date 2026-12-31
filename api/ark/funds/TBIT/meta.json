@@ -1,10 +1,10 @@
 {
   "asOfDate": "Dec 30 2026",
-  "aum": "$1.25B",
-  "aumValue": 1250437540.81,
+  "aum": "$1.23B",
+  "aumValue": 1230561423.8,
   "category": "Digital Assets",
-  "closePrice": "$16.02",
-  "closePriceValue": 16.02,
+  "closePrice": "$15.98",
+  "closePriceValue": 15.98,
   "dataFile": "funds/TBIT/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,7 +19,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.21shares.com/en-us/products-us/tbit",
-  "generatedAt": "2026-12-30T20:13:03Z",
+  "generatedAt": "2026-12-31T10:48:07Z",
   "history": {
     "asOfDate": "Dec 30 2026",
     "headers": [
@@ -76,8 +76,8 @@
     "performanceAsOf": "2026-11-30"
   },
   "name": "21shares Bitcoin ETF",
-  "nav": "$16.11",
-  "navValue": 16.11,
+  "nav": "$16.01",
+  "navValue": 16.01,
   "premiumDiscount": "—",
   "premiumDiscountValue": null,
   "returns": {
