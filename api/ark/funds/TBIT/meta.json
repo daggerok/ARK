@@ -1,10 +1,10 @@
 {
-  "asOfDate": "Dec 30 2026",
+  "asOfDate": "Dec 31 2026",
   "aum": "$1.23B",
   "aumValue": 1230561423.8,
   "category": "Digital Assets",
-  "closePrice": "$15.98",
-  "closePriceValue": 15.98,
+  "closePrice": "$16.29",
+  "closePriceValue": 16.29,
   "dataFile": "funds/TBIT/meta.json",
   "distributions": {
     "dividend": "—",
@@ -19,9 +19,9 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.21shares.com/en-us/products-us/tbit",
-  "generatedAt": "2026-12-31T10:48:07Z",
+  "generatedAt": "2026-12-31T20:31:30Z",
   "history": {
-    "asOfDate": "Dec 30 2026",
+    "asOfDate": "Dec 31 2026",
     "headers": [
       "Date",
       "Close",
@@ -33,7 +33,7 @@
       "history/001.json"
     ],
     "source": "Yahoo Finance daily adjusted-close fallback",
-    "totalRows": 745
+    "totalRows": 746
   },
   "holdings": {
     "asOfDate": "—",
