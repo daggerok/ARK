@@ -14,7 +14,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "88160R101",
-      "Market Value": "$643,120,304.76",
+      "Market Value": "$643,120,304.80",
       "Name": "TESLA INC",
       "Shares Held": "1,659,494",
       "Ticker": "TSLA",
@@ -41,7 +41,7 @@
     {
       "Asset Category": "Other",
       "Identifier": "PPOPENAIC",
-      "Market Value": "$252,456,045.85",
+      "Market Value": "$252,456,045.90",
       "Name": "OPENAI GROUP PBC SERIES C",
       "Shares Held": "254,476",
       "Ticker": "",
@@ -50,7 +50,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "03703U107",
-      "Market Value": "$240,250,884.23",
+      "Market Value": "$240,250,884.20",
       "Name": "ANTHROPIC PBC-CL A",
       "Shares Held": "1,566,479",
       "Ticker": "ANT",
@@ -86,7 +86,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "69608A108",
-      "Market Value": "$166,116,564.36",
+      "Market Value": "$166,116,564.40",
       "Name": "PALANTIR TECHNOLOGIES INC-A",
       "Shares Held": "780,183",
       "Ticker": "PLTR",
@@ -95,7 +95,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "82509L107",
-      "Market Value": "$166,388,496.02",
+      "Market Value": "$166,388,496.00",
       "Name": "SHOPIFY INC - CLASS A",
       "Shares Held": "945,067",
       "Ticker": "SHOP",
@@ -104,7 +104,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "88025U109",
-      "Market Value": "$159,920,030.16",
+      "Market Value": "$159,920,030.20",
       "Name": "10X GENOMICS INC-CLASS A",
       "Shares Held": "2,222,964",
       "Ticker": "TXG",
@@ -113,7 +113,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "21873S108",
-      "Market Value": "$148,776,671.16",
+      "Market Value": "$148,776,671.20",
       "Name": "COREWEAVE INC-CL A",
       "Shares Held": "2,764,338",
       "Ticker": "CRWV",
@@ -122,7 +122,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "15675D103",
-      "Market Value": "$146,564,188.32",
+      "Market Value": "$146,564,188.30",
       "Name": "CEREBRAS SYSTEMS INC - A",
       "Shares Held": "1,283,624",
       "Ticker": "CBRS",
@@ -131,7 +131,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "007903107",
-      "Market Value": "$141,160,485.25",
+      "Market Value": "$141,160,485.30",
       "Name": "ADVANCED MICRO DEVICES",
       "Shares Held": "298,405",
       "Ticker": "AMD",
@@ -140,7 +140,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "852234103",
-      "Market Value": "$138,095,552.21",
+      "Market Value": "$138,095,552.20",
       "Name": "BLOCK INC",
       "Shares Held": "1,905,029",
       "Ticker": "XYZ",
@@ -149,7 +149,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "770700102",
-      "Market Value": "$138,384,060.92",
+      "Market Value": "$138,384,060.90",
       "Name": "ROBINHOOD MARKETS INC - A",
       "Shares Held": "1,969,039",
       "Ticker": "HOOD",
@@ -167,7 +167,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "023135106",
-      "Market Value": "$126,183,234.88",
+      "Market Value": "$126,183,234.90",
       "Name": "AMAZON.COM INC",
       "Shares Held": "464,182",
       "Ticker": "AMZN",
@@ -176,7 +176,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "45826J105",
-      "Market Value": "$110,707,671.32",
+      "Market Value": "$110,707,671.30",
       "Name": "INTELLIA THERAPEUTICS INC",
       "Shares Held": "11,690,356",
       "Ticker": "NTLA",
@@ -185,7 +185,7 @@
     {
       "Asset Category": "Equity",
       "Identifier": "30303M102",
-      "Market Value": "$110,916,514.34",
+      "Market Value": "$110,916,514.30",
       "Name": "META PLATFORMS INC-CLASS A",
       "Shares Held": "157,286",
       "Ticker": "META",

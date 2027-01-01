@@ -19,7 +19,7 @@
   },
   "exchange": "Cboe BZX",
   "fundPage": "https://www.21shares.com/en-us/products-us/tbit",
-  "generatedAt": "2026-12-31T20:31:30Z",
+  "generatedAt": "2027-01-01T10:59:36Z",
   "history": {
     "asOfDate": "Dec 31 2026",
     "headers": [
@@ -58,22 +58,22 @@
   },
   "inceptionDate": "Jan 10 2024",
   "metrics": {
-    "ytd": -33.54,
-    "tr1y": -35.97,
+    "ytd": -43.9,
+    "tr1y": -43.9,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
     "cagr3y": null,
     "cagr5y": null,
     "cagr10y": null,
-    "siAnn": 7.68,
+    "siAnn": 1.49,
     "dividendYield": null,
     "dividendYieldText": null,
     "dividendYieldBasis": null,
     "secYield": null,
     "secYieldText": null,
     "returnsBasis": "Yahoo Finance adjusted close total-return proxy (official ARK performance unavailable)",
-    "performanceAsOf": "2026-11-30"
+    "performanceAsOf": "2026-12-31"
   },
   "name": "21shares Bitcoin ETF",
   "nav": "$16.01",
@@ -82,28 +82,28 @@
   "premiumDiscountValue": null,
   "returns": {
     "monthEnd": {
-      "asOfDate": "Nov 30 2026",
-      "mo1": -24.11,
-      "mo3": -24.96,
-      "sinceInception": 7.68,
-      "sinceInceptionCumulative": 23.8,
-      "yr1": -35.97,
+      "asOfDate": "Dec 31 2026",
+      "mo1": -18.67,
+      "mo3": -41.93,
+      "sinceInception": 1.49,
+      "sinceInceptionCumulative": 4.49,
+      "yr1": -43.9,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -33.54
+      "ytd": -43.9
     },
     "quarterEnd": {
-      "asOfDate": "Sep 30 2026",
-      "mo1": 7.66,
-      "mo3": 42.29,
-      "sinceInception": 23.53,
-      "sinceInceptionCumulative": 77.61,
-      "yr1": -27.17,
+      "asOfDate": "Dec 31 2026",
+      "mo1": -18.67,
+      "mo3": -41.93,
+      "sinceInception": 1.49,
+      "sinceInceptionCumulative": 4.49,
+      "yr1": -43.9,
       "yr10": null,
       "yr3": null,
       "yr5": null,
-      "ytd": -4.65
+      "ytd": -43.9
     }
   },
   "source": {
